@@ -15,7 +15,7 @@ SkillTrends 是一个专门用于追踪 GitHub 上 Agent Skills 生态的开源�
 
 ### 功能特性
 
-- **三维度排名** — 按 Stars、Forks、日增速度三个维度实时排名
+- **综合分排名** — 四维加权（星数 0.45 / 日增 0.25 / Fork 0.20 / 新鲜度 0.10），同时保留 Stars、Forks、日增三维切换
 - **解决什么问题** — 每个 skill 用 1–3 句说清它解决什么问题（基于 README 原文抽取，可查看依据片段与置信度）
 - **全文搜索** — 支持按仓库名、描述、Topic 搜索
 - **分类浏览** — 10 大分类（Coding & Dev / AI & ML / DevOps / Web / Mobile 等）
@@ -56,9 +56,10 @@ python3 -m http.server 3000 -d docs
 ```
 docs/data/skills.json
 {
-  "meta": { "updatedAt": "...", "version": "1.0" },
+  "meta": { "updatedAt": "...", "version": "1.1", "compositeWeights": {...} },
   "stats": { "totalSkills": 450, "totalStars": 4788595, ... },
   "categories": [ { "name": "Coding & Dev", "count": 323, ... } ],
+  "comprehensive": [ ... ],   // Top 50 by compositeScore（默认排序）
   "mostStarred": [ ... ],   // Top 50 by stars
   "mostDownloaded": [ ... ],  // Top 50 by forks
   "risingFast": [ ... ],      // Top 50 by starsPerDay
@@ -78,6 +79,29 @@ docs/data/skills.json
 **抽取原则：只从 README 原文抽句，不做自由生成。** 优先取 What / Why / Features / Use cases 等章节里的句子，并对定义句（`X is a ...`）加权。README 不可用、为空、或置信度低于 `0.35` 时，回退为仓库 `description` 原文并标记 `description_fallback`，绝不编造。
 
 > 说明：`ai_summary` 是字段命名约定（表示"由 README 内容得出"），实现为**零依赖的规则抽取**，不调用任何大模型。抽取结果会缓存到 `data/problem-cache.json`，以 `pushedAt` 判断失效，README 未更新时不重复请求，节省 API 额度。
+
+### 综合分口径
+
+```
+compositeScore = 0.45×norm(log10(stars+1))
+               + 0.25×norm(starsPerDay)
+               + 0.20×norm(log10(forks+1))
+               + 0.10×recencyScore
+```
+
+| 字段 | 含义 |
+|---|---|
+| `compositeScore` | 0–1，四维加权综合分 |
+| `compositeUnknown` | 缺失的维度名数组，如 `["starsPerDay"]` |
+
+**两个关键处理：**
+
+1. **各维度先做 min-max 归一化。** 若直接相加，`log10(1M)≈6` 而 `log10(100)≈2`，光 stars 一项就能拉开 1.8 分，其余三项加起来不到 1，"四维"会退化成"单维 stars 榜"。
+2. **缺失指标降权，不填 0。** 公式实际为 `Σ(w_i × norm_i) / Σ(有效 w_i)`，即剔除缺失维度后对剩余权重重新归一，缺一项不会把总分直接砍掉 25%。
+
+`recencyScore` 用 `pushedAt`（最后一次 push，代表代码还活着）而非 `updatedAt`（会被 star 变化触发），一年内线性衰减到 0。
+
+算法有 6 条单元测试覆盖（`scripts/composite-score.test.mjs`），跑法：`node --test scripts/composite-score.test.mjs`。
 
 ### 自动采集
 
