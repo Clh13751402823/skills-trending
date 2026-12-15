@@ -16,6 +16,7 @@ SkillTrends 是一个专门用于追踪 GitHub 上 Agent Skills 生态的开源�
 ### 功能特性
 
 - **三维度排名** — 按 Stars、Forks、日增速度三个维度实时排名
+- **解决什么问题** — 每个 skill 用 1–3 句说清它解决什么问题（基于 README 原文抽取，可查看依据片段与置信度）
 - **全文搜索** — 支持按仓库名、描述、Topic 搜索
 - **分类浏览** — 10 大分类（Coding & Dev / AI & ML / DevOps / Web / Mobile 等）
 - **趋势可视化** — Canvas 绘制的 30 天 Stars 增长曲线
@@ -64,6 +65,19 @@ docs/data/skills.json
   "allSkills": [ ... ]        // 全量仓库数据
 }
 ```
+
+每个仓库对象除原有字段外，还包含 `problemSolved` 四个字段：
+
+| 字段 | 含义 |
+|---|---|
+| `problemSolved` | 1–3 句、≤120 字，回答"这个 skill 解决什么问题" |
+| `problemSolvedSource` | `ai_summary`（由 README 原文抽取）或 `description_fallback`（回退到仓库描述） |
+| `sourceSnippet` | 生成摘要所依据的 README 原文片段，≤300 字 |
+| `confidence` | 0–1，抽取置信度；低于阈值时回退 |
+
+**抽取原则：只从 README 原文抽句，不做自由生成。** 优先取 What / Why / Features / Use cases 等章节里的句子，并对定义句（`X is a ...`）加权。README 不可用、为空、或置信度低于 `0.35` 时，回退为仓库 `description` 原文并标记 `description_fallback`，绝不编造。
+
+> 说明：`ai_summary` 是字段命名约定（表示"由 README 内容得出"），实现为**零依赖的规则抽取**，不调用任何大模型。抽取结果会缓存到 `data/problem-cache.json`，以 `pushedAt` 判断失效，README 未更新时不重复请求，节省 API 额度。
 
 ### 自动采集
 

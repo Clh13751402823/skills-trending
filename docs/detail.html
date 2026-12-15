@@ -93,6 +93,38 @@ body {
 .gh-btn:hover { border-color: var(--accent-blue); }
 .gh-btn svg { width: 18px; height: 18px; }
 
+/* Problem solved block */
+.solved-block {
+  background: linear-gradient(135deg, rgba(63,185,80,0.08), rgba(88,166,255,0.05));
+  border: 1px solid rgba(63,185,80,0.25); border-radius: 10px;
+  padding: 18px 20px; margin-bottom: 24px;
+}
+.solved-label {
+  font-size: 12px; font-weight: 600; color: var(--accent-green);
+  text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 8px;
+  display: flex; align-items: center; gap: 8px;
+}
+.solved-label .fb-badge {
+  text-transform: none; letter-spacing: 0; font-size: 10px; padding: 1px 6px;
+  border-radius: 4px; color: var(--text-muted); background: var(--bg-surface-2);
+  border: 1px solid var(--border); font-weight: 500;
+}
+.solved-text { font-size: 16px; line-height: 1.65; color: var(--text-primary); }
+.solved-src { margin-top: 12px; }
+.solved-src summary {
+  font-size: 12px; color: var(--text-muted); cursor: pointer; user-select: none;
+  list-style: none;
+}
+.solved-src summary::-webkit-details-marker { display: none; }
+.solved-src summary::before { content: '▸ '; }
+.solved-src[open] summary::before { content: '▾ '; }
+.solved-src-body {
+  margin-top: 8px; padding: 12px 14px; border-radius: 8px;
+  background: var(--bg-surface-2); border: 1px solid var(--border);
+  font-size: 12.5px; color: var(--text-secondary); line-height: 1.65;
+}
+.solved-conf { font-size: 11px; color: var(--text-muted); font-family: var(--font-mono); margin-left: 6px; }
+
 /* Metrics Grid */
 .metrics-grid {
   display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px;
@@ -240,6 +272,10 @@ var I18N = {
     metricSday: 'Stars / 天', metricSdaySub: '日均 Stars',
     metricLang: '语言', metricLangSub: '主要语言',
     readmeTitle: 'README', readmeNA: 'README 不可用',
+    solvedTitle: '解决什么问题',
+    solvedFb: '来自仓库描述',
+    solvedSrc: '查看 README 依据',
+    solvedConf: '置信度',
   },
   en: {
     detailTitle: 'Skill Detail — SkillTrends',
@@ -263,6 +299,10 @@ var I18N = {
     metricSday: 'Stars / Day', metricSdaySub: 'Average daily stars',
     metricLang: 'Language', metricLangSub: 'Primary language',
     readmeTitle: 'README', readmeNA: 'README unavailable',
+    solvedTitle: 'What it solves',
+    solvedFb: 'from repo description',
+    solvedSrc: 'View README source',
+    solvedConf: 'confidence',
   }
 };
 
@@ -342,6 +382,24 @@ function renderAll(skill) {
       t('viewOnGH') +
     '</a>' +
   '</div>';
+
+  // Problem solved
+  if (skill.problemSolved) {
+    var isFb = skill.problemSolvedSource === 'description_fallback';
+    var fbBadge = isFb ? '<span class="fb-badge">' + t('solvedFb') + '</span>' : '';
+    var confTxt = (!isFb && typeof skill.confidence === 'number')
+      ? '<span class="solved-conf">' + t('solvedConf') + ' ' + skill.confidence.toFixed(2) + '</span>' : '';
+    var srcHtml = '';
+    if (!isFb && skill.sourceSnippet) {
+      srcHtml = '<details class="solved-src"><summary>' + t('solvedSrc') + '</summary>' +
+        '<div class="solved-src-body">' + esc(skill.sourceSnippet) + '</div></details>';
+    }
+    html += '<div class="solved-block">' +
+      '<div class="solved-label">' + t('solvedTitle') + fbBadge + confTxt + '</div>' +
+      '<div class="solved-text">' + esc(skill.problemSolved) + '</div>' +
+      srcHtml +
+    '</div>';
+  }
 
   // Metrics
   html += '<div class="metrics-grid">' +

@@ -113,6 +113,15 @@ body {
 .col-name { min-width: 0; }
 .col-name-main { font-size: 14px; font-weight: 600; color: var(--accent-blue); margin-bottom: 3px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .col-name-desc { font-size: 12px; color: var(--text-secondary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.col-name-solved {
+  font-size: 12px; color: var(--accent-green); line-height: 1.4; margin-top: 4px;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.col-name-solved .fb-badge {
+  display: inline-block; margin-right: 4px; padding: 0 5px; border-radius: 3px;
+  font-size: 10px; font-weight: 600; color: var(--text-muted);
+  background: var(--bg-surface-2); border: 1px solid var(--border); vertical-align: 1px;
+}
 .col-stars, .col-forks, .col-growth { font-family: var(--font-mono); font-size: 13px; }
 .col-stars { color: var(--accent-gold); }
 .col-forks { color: var(--accent-blue); }
@@ -225,6 +234,7 @@ var I18N = {
     noResults: '没有匹配的技能', tryOther: '试试调整搜索词或筛选条件',
     colRank: '排名', colName: '仓库', colStars: 'Stars', colForks: 'Forks', colGrowth: '日增',
     prev: '上一页', next: '下一页',
+    fbBadge: '描述',
     footer: 'SkillTrends © 2026 · 数据来源 GitHub API',
   },
   en: {
@@ -239,6 +249,7 @@ var I18N = {
     noResults: 'No matching skills', tryOther: 'Try adjusting your search or filters',
     colRank: 'Rank', colName: 'Repository', colStars: 'Stars', colForks: 'Forks', colGrowth: 'Daily',
     prev: 'Prev', next: 'Next',
+    fbBadge: 'desc',
     footer: 'SkillTrends © 2026 · Data from GitHub API',
   }
 };
@@ -365,11 +376,19 @@ function renderTable() {
     var rank = start + i + 1;
     var badgeClass = rank <= 3 ? colorMap[currentTab] : 'dim';
     var daily = s.starsPerDay ? '+' + fmtStars(s.starsPerDay) : '—';
+    // problemSolved：fallback 时加轻量标记，且不重复展示 description
+    var solved = '';
+    if (s.problemSolved) {
+      var fb = s.problemSolvedSource === 'description_fallback'
+        ? '<span class="fb-badge">' + t('fbBadge') + '</span>' : '';
+      solved = '<div class="col-name-solved">' + fb + esc(s.problemSolved) + '</div>';
+    }
     html += '<a class="ranking-row" href="detail.html?id=' + encodeURIComponent(s.fullName) + '">' +
       '<div class="col-rank"><div class="col-rank-badge ' + badgeClass + '">' + rank + '</div></div>' +
       '<div class="col-name">' +
         '<div class="col-name-main">' + esc(s.fullName) + '</div>' +
         '<div class="col-name-desc">' + esc(s.description || '') + '</div>' +
+        solved +
       '</div>' +
       '<div class="col-stars">★ ' + fmtStars(s.stars) + '</div>' +
       '<div class="col-forks">⇣ ' + fmtStars(s.forks) + '</div>' +

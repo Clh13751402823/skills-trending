@@ -12,11 +12,15 @@
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
+import { solveProblem } from "./problem-solver.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const DATA_DIR = path.join(ROOT, "data");
 const HISTORY_DIR = path.join(DATA_DIR, "history");
+// problemSolved 缓存：按 fullName → { pushedAt, problemSolved, ... }
+// 用 pushedAt 做失效判断，README 没更新就不重复请求，省 API 额度。
+const PROBLEM_CACHE_FILE = path.join(DATA_DIR, "problem-cache.json");
 
 const TOKEN = process.env.GITHUB_TOKEN || "";
 
@@ -86,18 +90,103 @@ async function getRepo(owner, repo) {
   return res.json();
 }
 
-async function getReadmeSummary(owner, repo) {
+async function getReadme(owner, repo) {
+  // 拉完整 README 原文（不再截 800 字，抽取模块需要完整上下文）
   try {
     const url = `https://api.github.com/repos/${owner}/${repo}/readme`;
-    const res = await fetch(url, { headers: { ...getHeaders(), Accept: "application/vnd.github.v3+json" } });
-    if (!res.ok) return null;
+    const res = await fetch(url, { headers: getHeaders() });
+    if (!res.ok) return null; // 404 / 403 / 空仓库 → null，交给回退逻辑
     const data = await res.json();
-    // content is base64 encoded
     const content = Buffer.from(data.content || "", "base64").toString("utf-8");
-    return content.slice(0, 800).replace(/\n+/g, " ").trim();
+    if (!content || !content.trim()) return null;
+    // 上限 200KB，防超大 README 拖慢流程（正常 README 远小于此）
+    return content.slice(0, 200000);
   } catch {
     return null;
   }
+}
+
+// ============================================================
+// 2.5 problemSolved 抽取（带缓存）
+// ============================================================
+
+function loadProblemCache() {
+  try {
+    if (fs.existsSync(PROBLEM_CACHE_FILE)) {
+      return JSON.parse(fs.readFileSync(PROBLEM_CACHE_FILE, "utf-8"));
+    }
+  } catch {
+    console.warn("  ⚠ problem-cache.json 解析失败，忽略缓存");
+  }
+  return {};
+}
+
+function saveProblemCache(cache) {
+  if (!fs.existsSync(DATA_DIR)) fs.mkdirSync(DATA_DIR, { recursive: true });
+  fs.writeFileSync(PROBLEM_CACHE_FILE, JSON.stringify(cache, null, 2));
+}
+
+/**
+ * 给 skills 数组补 problemSolved 四字段。
+ * - 缓存命中（pushedAt 未变）→ 直接复用，不消耗 API
+ * - 未命中 → 拉 README，调 solveProblem
+ * - 失败/空 → solveProblem 内部回退 description_fallback
+ */
+async function enrichProblemSolved(skills) {
+  console.log("🧩 生成 problemSolved（基于 README 原文抽取）...");
+  const cache = loadProblemCache();
+  let hit = 0, fetched = 0, failed = 0;
+
+  for (let i = 0; i < skills.length; i++) {
+    const s = skills[i];
+    const key = s.fullName;
+    const cached = cache[key];
+
+    // 缓存命中：README 未更新（pushedAt 相同）且有有效结果
+    if (cached && cached.pushedAt === s.pushedAt && cached.problemSolved !== undefined) {
+      s.problemSolved = cached.problemSolved;
+      s.problemSolvedSource = cached.problemSolvedSource;
+      s.sourceSnippet = cached.sourceSnippet;
+      s.confidence = cached.confidence;
+      hit++;
+      continue;
+    }
+
+    const [owner, repo] = key.split("/");
+    let readme = null;
+    try {
+      readme = await getReadme(owner, repo);
+    } catch {
+      readme = null;
+    }
+
+    const result = solveProblem(readme, s.description);
+    s.problemSolved = result.problemSolved;
+    s.problemSolvedSource = result.problemSolvedSource;
+    s.sourceSnippet = result.sourceSnippet;
+    s.confidence = result.confidence;
+
+    if (readme) fetched++;
+    else failed++;
+
+    cache[key] = {
+      pushedAt: s.pushedAt,
+      problemSolved: result.problemSolved,
+      problemSolvedSource: result.problemSolvedSource,
+      sourceSnippet: result.sourceSnippet,
+      confidence: result.confidence,
+    };
+
+    // 控制速率：认证 100ms，免认证 800ms
+    if (i < skills.length - 1) await sleep(TOKEN ? 100 : 800);
+  }
+
+  saveProblemCache(cache);
+  const fallbackCount = skills.filter((s) => s.problemSolvedSource === "description_fallback").length;
+  console.log(
+    `  ✓ 缓存命中 ${hit} | 新抓取 ${fetched} | README 不可用 ${failed} | 回退 ${fallbackCount}`
+  );
+  return skills;
 }
 
 // ============================================================
@@ -351,13 +440,15 @@ function generateOutput(skills) {
       newThisWeek: skills.filter((s) => s.ageDays < 7).length,
     },
     categories,
-    mostStarred: byStars.slice(0, 50).map(formatSkill),
-    mostDownloaded: byDownloads.slice(0, 50).map(formatSkill),
-    risingFast: byRising.slice(0, 50).map(formatSkill),
-    awesomeLists: awesomeLists.slice(0, 10).map(formatSkill),
-    official: official.slice(0, 10).map(formatSkill),
-    community: community.slice(0, 10).map(formatSkill),
-    allSkills: byStars.map(formatSkill),
+    // 榜单数组：snippet 截断到 120 字控制体积
+    mostStarred: byStars.slice(0, 50).map((s) => formatSkill(s, 120)),
+    mostDownloaded: byDownloads.slice(0, 50).map((s) => formatSkill(s, 120)),
+    risingFast: byRising.slice(0, 50).map((s) => formatSkill(s, 120)),
+    awesomeLists: awesomeLists.slice(0, 10).map((s) => formatSkill(s, 120)),
+    official: official.slice(0, 10).map((s) => formatSkill(s, 120)),
+    community: community.slice(0, 10).map((s) => formatSkill(s, 120)),
+    // allSkills：保留完整 300 字 sourceSnippet
+    allSkills: byStars.map((s) => formatSkill(s, 300)),
   };
 
   // 确保目录存在
@@ -388,7 +479,12 @@ function generateOutput(skills) {
   return summary;
 }
 
-function formatSkill(s) {
+function formatSkill(s, snippetMax = 300) {
+  // snippetMax：榜单数组传 120 控制体积，allSkills 传 300 保留完整依据
+  let snippet = s.sourceSnippet || "";
+  if (snippet.length > snippetMax) {
+    snippet = snippet.slice(0, snippetMax).replace(/[,，;；、\s]+$/, "") + "…";
+  }
   return {
     fullName: s.fullName,
     url: s.url,
@@ -406,6 +502,11 @@ function formatSkill(s) {
     license: s.license,
     homepage: s.homepage,
     readmeApiUrl: `https://api.github.com/repos/${s.fullName}/readme`,
+    // —— 第二步新增字段 ——
+    problemSolved: s.problemSolved || "",
+    problemSolvedSource: s.problemSolvedSource || "description_fallback",
+    sourceSnippet: snippet,
+    confidence: s.confidence ?? 0,
   };
 }
 
@@ -442,6 +543,9 @@ async function main() {
 
   // 3. 计算趋势
   const skills = computeStats(Array.from(discovered.values()));
+
+  // 3.5 基于 README 抽取 problemSolved（带缓存，失败回退 description）
+  await enrichProblemSolved(skills);
 
   // 4. 生成输出
   const summary = generateOutput(skills);

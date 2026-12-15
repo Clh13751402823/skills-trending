@@ -471,7 +471,13 @@ async function refreshData() {
         createdAt: r.created_at,
         ageDays: Math.floor((Date.now() - new Date(r.created_at)) / 86400000),
         starsPerDay: Math.round((r.stargazers_count || 0) / Math.max(1, Math.floor((Date.now() - new Date(r.created_at)) / 86400000))),
-        category: classifySkill(r)
+        category: classifySkill(r),
+        // 浏览器端无法抓 README 抽取，只能回退为 description 原文，
+        // 与采集脚本的字段保持一致，避免导出时丢失。
+        problemSolved: r.description || '',
+        problemSolvedSource: 'description_fallback',
+        sourceSnippet: '',
+        confidence: 0
       };
     });
 

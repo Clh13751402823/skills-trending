@@ -169,7 +169,17 @@ body {
 .card-desc {
   font-size: 13px; color: var(--text-secondary); line-height: 1.5;
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
-  margin-bottom: 12px; min-height: 39px;
+  margin-bottom: 8px; min-height: 39px;
+}
+.card-solved {
+  font-size: 12.5px; color: var(--accent-green); line-height: 1.5;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  margin-bottom: 12px; min-height: 37px;
+}
+.card-solved .fb-badge {
+  display: inline-block; margin-right: 4px; padding: 0 5px; border-radius: 3px;
+  font-size: 10px; font-weight: 600; color: var(--text-muted);
+  background: var(--bg-surface-2); border: 1px solid var(--border); vertical-align: 1px;
 }
 .card-footer { display: flex; align-items: center; justify-content: space-between; }
 .card-tags { display: flex; gap: 4px; flex-wrap: wrap; }
@@ -367,6 +377,7 @@ var I18N = {
     footer: 'SkillTrends © 2026 · 数据来源 GitHub API',
     colAwesome: '精选列表', colOfficial: '官方', colCommunity: '社区',
     navDetail: '详情',
+    fbBadge: '描述',
   },
   en: {
     pageTitle: 'SkillTrends — Discover the Hottest Agent Skills on GitHub',
@@ -386,6 +397,7 @@ var I18N = {
     footer: 'SkillTrends © 2026 · Data from GitHub API',
     colAwesome: 'Awesome List', colOfficial: 'Official', colCommunity: 'Community',
     navDetail: 'Detail',
+    fbBadge: 'desc',
   }
 };
 
@@ -473,6 +485,12 @@ function renderSkills(type) {
     var initial = (s.fullName[0] || 's').toUpperCase();
     var growthLabel = s.starsPerDay ? '+' + fmtStars(s.starsPerDay) + '/day' : '—';
     var desc = s.description || '';
+    var solved = '';
+    if (s.problemSolved) {
+      var fb = s.problemSolvedSource === 'description_fallback'
+        ? '<span class="fb-badge">' + t('fbBadge') + '</span>' : '';
+      solved = '<div class="card-solved">' + fb + esc(s.problemSolved) + '</div>';
+    }
     return '<a href="detail.html?id=' + encodeURIComponent(s.fullName) + '" class="skill-card ' + cardClass[type] + '">' +
       '<div class="card-header">' +
         '<div class="card-avatar ' + avatarMap[type] + '">' + esc(initial) + '</div>' +
@@ -487,6 +505,7 @@ function renderSkills(type) {
         '<div class="metric metric-growth"><span class="metric-icon">▲</span><span>' + growthLabel + '</span></div>' +
       '</div>' +
       '<div class="card-desc">' + esc(desc) + '</div>' +
+      solved +
       '<div class="card-footer">' +
         '<div class="card-tags">' + (s.topics || []).slice(0, 2).map(function(t2) { return '<span class="tag ' + avatarMap[type] + '">' + esc(t2) + '</span>'; }).join('') + '</div>' +
         '<div class="card-sparkline">' + createSparkline(s.starsPerDay || 10, colorMap[type]) + '</div>' +
