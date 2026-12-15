@@ -89,6 +89,13 @@ body {
 .trend-tab.stars.active { box-shadow: inset 0 0 0 1px var(--accent-gold); color: var(--accent-gold); }
 .trend-tab.downloads.active { box-shadow: inset 0 0 0 1px var(--accent-blue); color: var(--accent-blue); }
 .trend-tab.rising.active { box-shadow: inset 0 0 0 1px var(--accent-orange); color: var(--accent-orange); }
+.trend-tab.composite.active { box-shadow: inset 0 0 0 1px var(--accent-purple); color: var(--accent-purple); }
+.formula-note {
+  font-size: 12px; color: var(--text-muted); margin: -6px 0 14px;
+  padding: 8px 12px; background: var(--bg-surface); border: 1px solid var(--border);
+  border-radius: 6px; line-height: 1.6;
+}
+.formula-note b { color: var(--accent-purple); font-weight: 600; }
 
 /* Table */
 .ranking-table {
@@ -96,7 +103,7 @@ body {
   border-radius: 10px; overflow: hidden;
 }
 .ranking-row {
-  display: grid; grid-template-columns: 50px 1fr 90px 90px 100px 60px;
+  display: grid; grid-template-columns: 50px 1fr 90px 90px 100px 80px 60px;
   align-items: center; padding: 14px 18px; gap: 12px;
   border-bottom: 1px solid var(--border); text-decoration: none; color: inherit;
   transition: background 0.15s;
@@ -126,10 +133,12 @@ body {
 .col-stars { color: var(--accent-gold); }
 .col-forks { color: var(--accent-blue); }
 .col-growth { color: var(--accent-green); }
+.col-score { font-family: var(--font-mono); font-size: 13px; font-weight: 600; color: var(--accent-purple); }
 .col-rank-badge { width: 28px; height: 28px; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 800; color: #fff; margin: 0 auto; }
 .col-rank-badge.gold { background: var(--accent-gold); }
 .col-rank-badge.blue { background: var(--accent-blue); }
 .col-rank-badge.orange { background: var(--accent-orange); }
+.col-rank-badge.purple { background: var(--accent-purple); }
 .col-rank-badge.dim { background: var(--bg-surface-2); color: var(--text-muted); }
 
 /* Pagination */
@@ -202,11 +211,14 @@ footer { border-top: 1px solid var(--border); padding: 24px; text-align: center;
 
   <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
     <div class="trend-tabs">
-      <button class="trend-tab stars active" data-type="stars" data-i18n="tabStars">Stars 榜</button>
+      <button class="trend-tab composite active" data-type="composite" data-i18n="tabComposite">综合分榜</button>
+      <button class="trend-tab stars" data-type="stars" data-i18n="tabStars">Stars 榜</button>
       <button class="trend-tab downloads" data-type="downloads" data-i18n="tabDownloads">下载榜</button>
       <button class="trend-tab rising" data-type="rising" data-i18n="tabRising">上升榜</button>
     </div>
   </div>
+
+  <div class="formula-note" id="formulaNote"></div>
 
   <div class="ranking-table" id="tableContainer">
     <div class="loading-state"><div class="spinner"></div><p data-i18n="loading">加载中...</p></div>
@@ -231,6 +243,9 @@ var I18N = {
     allCats: '全部分类', allLangs: '全部语言',
     results: '条结果', loading: '加载中...', loadFailed: '加载失败',
     tabStars: 'Stars 榜', tabDownloads: '下载榜', tabRising: '上升榜',
+    tabComposite: '综合分榜',
+    formulaNote: '综合分 = 0.45×星数 + 0.25×日增速度 + 0.20×Fork + 0.10×新鲜度（各维度先归一化；缺失指标按剩余权重重新归一，不填 0）',
+    colScore: '综合分',
     noResults: '没有匹配的技能', tryOther: '试试调整搜索词或筛选条件',
     colRank: '排名', colName: '仓库', colStars: 'Stars', colForks: 'Forks', colGrowth: '日增',
     prev: '上一页', next: '下一页',
@@ -246,6 +261,9 @@ var I18N = {
     allCats: 'All Categories', allLangs: 'All Languages',
     results: 'results', loading: 'Loading...', loadFailed: 'Failed to load',
     tabStars: 'Most Starred', tabDownloads: 'Most Downloaded', tabRising: 'Rising Fast',
+    tabComposite: 'Comprehensive',
+    formulaNote: 'Score = 0.45×stars + 0.25×stars/day + 0.20×forks + 0.10×recency (each normalized; missing metrics are re-weighted, not zero-filled)',
+    colScore: 'Score',
     noResults: 'No matching skills', tryOther: 'Try adjusting your search or filters',
     colRank: 'Rank', colName: 'Repository', colStars: 'Stars', colForks: 'Forks', colGrowth: 'Daily',
     prev: 'Prev', next: 'Next',
@@ -276,6 +294,7 @@ function setLang(lang) {
   document.title = I18N[lang].pageTitle;
   // 重新渲染 select 的 options
   if (DATA) renderFilters();
+  if (typeof renderFormulaNote === 'function') renderFormulaNote();
   renderTable();
 }
 
@@ -298,7 +317,7 @@ function applyI18n() {
 // 数据 + 状态
 // ============================================================
 var DATA = null;
-var currentTab = 'stars';
+var currentTab = 'composite';
 var currentRankings = {};
 var filtered = [];
 var page = 1;
@@ -352,7 +371,7 @@ function renderFilters() {
 function renderTable() {
   var start = (page - 1) * perPage;
   var slice = filtered.slice(start, start + perPage);
-  var colorMap = { stars: 'gold', downloads: 'blue', rising: 'orange' };
+  var colorMap = { stars: 'gold', downloads: 'blue', rising: 'orange', composite: 'purple' };
   var html = '';
 
   html += '<a class="ranking-row header">' +
@@ -361,6 +380,7 @@ function renderTable() {
     '<div class="col-stars">' + t('colStars') + '</div>' +
     '<div class="col-forks">' + t('colForks') + '</div>' +
     '<div class="col-growth">' + t('colGrowth') + '</div>' +
+    '<div class="col-score">' + t('colScore') + '</div>' +
     '<div class="col-rank">·</div>' +
   '</a>';
 
@@ -393,6 +413,7 @@ function renderTable() {
       '<div class="col-stars">★ ' + fmtStars(s.stars) + '</div>' +
       '<div class="col-forks">⇣ ' + fmtStars(s.forks) + '</div>' +
       '<div class="col-growth">' + daily + '</div>' +
+      '<div class="col-score">' + (typeof s.compositeScore === 'number' ? s.compositeScore.toFixed(3) : '—') + '</div>' +
       '<div class="col-rank">›</div>' +
     '</a>';
   });
@@ -430,11 +451,24 @@ function switchTab(type) {
   currentTab = type;
   document.querySelectorAll('.trend-tab').forEach(function(t2) { t2.classList.remove('active'); });
   document.querySelector('.trend-tab[data-type="' + type + '"]').classList.add('active');
+  // 口径说明只在综合分榜显示
+  var note = document.getElementById('formulaNote');
+  if (note) note.style.display = (type === 'composite') ? 'block' : 'none';
   applyFilters();
+}
+
+function renderFormulaNote() {
+  var el = document.getElementById('formulaNote');
+  if (!el) return;
+  var zh = '综合分 = <b>0.45</b>×星数 + <b>0.25</b>×日增速度 + <b>0.20</b>×Fork + <b>0.10</b>×新鲜度（各维度先归一化；缺失指标按剩余权重重新归一，不填 0）';
+  var en = 'Score = <b>0.45</b>×stars + <b>0.25</b>×stars/day + <b>0.20</b>×forks + <b>0.10</b>×recency (each normalized; missing metrics re-weighted, not zero-filled)';
+  el.innerHTML = currentLang === 'zh' ? zh : en;
+  el.style.display = (currentTab === 'composite') ? 'block' : 'none';
 }
 
 function init() {
   applyI18n();
+  renderFormulaNote();
 
   fetch('data/skills.json')
     .then(function(res) {
@@ -443,6 +477,7 @@ function init() {
     })
     .then(function(data) {
       DATA = data;
+      currentRankings.composite = data.comprehensive || [];
       currentRankings.stars = data.mostStarred;
       currentRankings.downloads = data.mostDownloaded;
       currentRankings.rising = data.risingFast;

@@ -13,6 +13,7 @@ import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 import { solveProblem } from "./problem-solver.js";
+import { computeAllComposite, WEIGHTS } from "./composite-score.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -382,20 +383,25 @@ function computeStats(repos) {
 function generateOutput(skills) {
   console.log("\n📦 生成输出文件...");
 
+  // 综合分：需要全体参与归一化，先算再排序
+  const withComposite = computeAllComposite(skills);
+  console.log(`  ✓ 综合分计算完成（有效权重 ${Object.values(WEIGHTS).reduce((a, b) => a + b, 0)}）`);
+
   // 排序
-  const byStars = [...skills].sort((a, b) => b.stars - a.stars);
-  const byRising = [...skills]
+  const byStars = [...withComposite].sort((a, b) => b.stars - a.stars);
+  const byComposite = [...withComposite].sort((a, b) => b.compositeScore - a.compositeScore);
+  const byRising = [...withComposite]
     .filter((s) => s.stars > 50)
     .sort((a, b) => b.starsPerDay - a.starsPerDay);
 
   // Most Downloaded: 优先有 homepage/npm 链接的，按 stars 排
-  const byDownloads = [...skills]
+  const byDownloads = [...withComposite]
     .filter((s) => s.forks > 10)
     .sort((a, b) => b.forks - a.forks);
 
   // 分类统计
   const categoryMap = {};
-  for (const s of skills) {
+  for (const s of withComposite) {
     if (!categoryMap[s.category]) categoryMap[s.category] = [];
     categoryMap[s.category].push(s);
   }
@@ -427,19 +433,23 @@ function generateOutput(skills) {
   const summary = {
     meta: {
       updatedAt: new Date().toISOString(),
-      version: "1.0",
+      version: "1.1",
       source: "GitHub Search API",
       authenticated: !!TOKEN,
+      // 综合分口径（前端据此展示说明文字）
+      compositeWeights: WEIGHTS,
     },
     stats: {
-      totalSkills: skills.length,
-      totalStars: skills.reduce((s, r) => s + r.stars, 0),
-      totalForks: skills.reduce((s, r) => s + r.forks, 0),
+      totalSkills: withComposite.length,
+      totalStars: withComposite.reduce((s, r) => s + r.stars, 0),
+      totalForks: withComposite.reduce((s, r) => s + r.forks, 0),
       categories: categories.length,
       collections: awesomeLists.length + official.length + community.length,
-      newThisWeek: skills.filter((s) => s.ageDays < 7).length,
+      newThisWeek: withComposite.filter((s) => s.ageDays < 7).length,
     },
     categories,
+    // 综合分榜：默认排序维度
+    comprehensive: byComposite.slice(0, 50).map((s) => formatSkill(s, 120)),
     // 榜单数组：snippet 截断到 120 字控制体积
     mostStarred: byStars.slice(0, 50).map((s) => formatSkill(s, 120)),
     mostDownloaded: byDownloads.slice(0, 50).map((s) => formatSkill(s, 120)),
@@ -507,6 +517,9 @@ function formatSkill(s, snippetMax = 300) {
     problemSolvedSource: s.problemSolvedSource || "description_fallback",
     sourceSnippet: snippet,
     confidence: s.confidence ?? 0,
+    // —— 第三步新增字段 ——
+    compositeScore: s.compositeScore ?? 0,
+    compositeUnknown: s.compositeUnknown || [],
   };
 }
 

@@ -271,6 +271,7 @@ var I18N = {
     metricAge: '仓库年龄', metricAgeSub: '创建至今',
     metricSday: 'Stars / 天', metricSdaySub: '日均 Stars',
     metricLang: '语言', metricLangSub: '主要语言',
+    metricComposite: '综合分', metricCompositeSub: '四维加权（0–1）',
     readmeTitle: 'README', readmeNA: 'README 不可用',
     solvedTitle: '解决什么问题',
     solvedFb: '来自仓库描述',
@@ -298,6 +299,7 @@ var I18N = {
     metricAge: 'Repo Age', metricAgeSub: 'Days since creation',
     metricSday: 'Stars / Day', metricSdaySub: 'Average daily stars',
     metricLang: 'Language', metricLangSub: 'Primary language',
+    metricComposite: 'Score', metricCompositeSub: '4-dim weighted (0–1)',
     readmeTitle: 'README', readmeNA: 'README unavailable',
     solvedTitle: 'What it solves',
     solvedFb: 'from repo description',
@@ -408,6 +410,7 @@ function renderAll(skill) {
     '<div class="metric-card"><div class="metric-card-label">' + t('metricGrowth') + '</div><div class="metric-card-value green">' + growth + '</div><div class="metric-card-sub">' + t('metricGrowthSub') + '</div></div>' +
     '<div class="metric-card"><div class="metric-card-label">' + t('metricAge') + '</div><div class="metric-card-value orange">' + (skill.ageDays || '—') + 'd</div><div class="metric-card-sub">' + t('metricAgeSub') + '</div></div>' +
     '<div class="metric-card"><div class="metric-card-label">' + t('metricSday') + '</div><div class="metric-card-value" style="color:var(--accent-purple)">' + (skill.starsPerDay ? fmtStars(skill.starsPerDay) : '—') + '</div><div class="metric-card-sub">' + t('metricSdaySub') + '</div></div>' +
+    '<div class="metric-card"><div class="metric-card-label">' + t('metricComposite') + '</div><div class="metric-card-value" style="color:var(--accent-purple)">' + (typeof skill.compositeScore === 'number' ? skill.compositeScore.toFixed(3) : '—') + '</div><div class="metric-card-sub">' + t('metricCompositeSub') + '</div></div>' +
     '<div class="metric-card"><div class="metric-card-label">' + t('metricLang') + '</div><div class="metric-card-value" style="color:var(--text-primary);font-size:20px;">' + esc(skill.language || 'N/A') + '</div><div class="metric-card-sub">' + t('metricLangSub') + '</div></div>' +
   '</div>';
 

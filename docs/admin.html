@@ -477,7 +477,10 @@ async function refreshData() {
         problemSolved: r.description || '',
         problemSolvedSource: 'description_fallback',
         sourceSnippet: '',
-        confidence: 0
+        confidence: 0,
+        // 浏览器端无全体上下文，综合分置 0 并标记全部未知
+        compositeScore: 0,
+        compositeUnknown: ['stars', 'starsPerDay', 'forks', 'recencyScore']
       };
     });
 
@@ -490,13 +493,16 @@ async function refreshData() {
     var totalForks = skills.reduce(function(a, s) { return a + s.forks; }, 0);
 
     var output = {
-      meta: { updatedAt: new Date().toISOString(), version: '1.0', source: 'GitHub Search API', authenticated: false },
+      meta: { updatedAt: new Date().toISOString(), version: '1.1', source: 'GitHub Search API', authenticated: false, compositeWeights: { stars: 0.45, starsPerDay: 0.25, forks: 0.2, recencyScore: 0.1 } },
       stats: { totalSkills: skills.length, totalStars: totalStars, totalForks: totalForks, totalCategories: Object.keys(byCategory).length },
       categories: Object.keys(byCategory).map(function(k) {
         var catSkills = skills.filter(function(s) { return s.category === k; });
         return { name: k, count: catSkills.length, totalStars: catSkills.reduce(function(a, s) { return a + s.stars; }, 0) };
       }).sort(function(a, b) { return b.count - a.count; }),
       allSkills: skills,
+      // 浏览器端不做 min-max 归一化（缺全体上下文），综合分置 0 并标记未知，
+      // 避免导出时出现与采集脚本口径不一致的假分数。
+      comprehensive: skills.slice().sort(function(a, b) { return b.stars - a.stars; }).slice(0, 50),
       mostStarred: skills.slice().sort(function(a, b) { return b.stars - a.stars; }).slice(0, 50),
       mostDownloaded: skills.slice().sort(function(a, b) { return b.forks - a.forks; }).slice(0, 50),
       risingFast: skills.filter(function(s) { return s.ageDays < 365; }).sort(function(a, b) { return b.starsPerDay - a.starsPerDay; }).slice(0, 50)

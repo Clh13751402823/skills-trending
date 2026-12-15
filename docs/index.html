@@ -133,6 +133,7 @@ body {
 .trend-tab.stars.active { box-shadow: inset 0 0 0 1px var(--accent-gold); color: var(--accent-gold); }
 .trend-tab.downloads.active { box-shadow: inset 0 0 0 1px var(--accent-blue); color: var(--accent-blue); }
 .trend-tab.rising.active { box-shadow: inset 0 0 0 1px var(--accent-orange); color: var(--accent-orange); }
+.trend-tab.composite.active { box-shadow: inset 0 0 0 1px var(--accent-purple); color: var(--accent-purple); }
 
 /* Skill Grid */
 .skills-grid {
@@ -147,6 +148,7 @@ body {
 .skill-card.stars-card:hover { border-color: var(--accent-gold); box-shadow: 0 8px 24px -8px rgba(227,179,65,0.3); }
 .skill-card.downloads-card:hover { border-color: var(--accent-blue); box-shadow: 0 8px 24px -8px rgba(88,166,255,0.3); }
 .skill-card.rising-card:hover { border-color: var(--accent-orange); box-shadow: 0 8px 24px -8px rgba(247,129,102,0.3); }
+.skill-card.composite-card:hover { border-color: var(--accent-purple); box-shadow: 0 8px 24px -8px rgba(163,113,247,0.3); }
 .card-header { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
 .card-avatar {
   width: 36px; height: 36px; border-radius: 8px;
@@ -156,6 +158,7 @@ body {
 .card-avatar.gold { background: linear-gradient(135deg, #e3b341, #d29922); }
 .card-avatar.blue { background: linear-gradient(135deg, #58a6ff, #388bfd); }
 .card-avatar.orange { background: linear-gradient(135deg, #f78166, #db5827); }
+.card-avatar.purple { background: linear-gradient(135deg, #a371f7, #7c4dff); }
 .card-meta { flex: 1; min-width: 0; }
 .card-name { font-size: 14px; font-weight: 600; margin-bottom: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .card-name a { color: var(--accent-blue); text-decoration: none; }
@@ -302,7 +305,8 @@ footer { border-top: 1px solid var(--border); padding: 24px; text-align: center;
         <div class="section-sub" data-i18n="trendsSub">按 Stars、下载量、上升速度三个维度排名</div>
       </div>
       <div class="trend-tabs">
-        <button class="trend-tab stars active" data-type="stars" data-i18n="tabStars">Stars 榜</button>
+        <button class="trend-tab composite active" data-type="composite" data-i18n="tabComposite">综合分榜</button>
+        <button class="trend-tab stars" data-type="stars" data-i18n="tabStars">Stars 榜</button>
         <button class="trend-tab downloads" data-type="downloads" data-i18n="tabDownloads">下载榜</button>
         <button class="trend-tab rising" data-type="rising" data-i18n="tabRising">上升榜</button>
       </div>
@@ -310,6 +314,7 @@ footer { border-top: 1px solid var(--border); padding: 24px; text-align: center;
     <div class="skills-grid" id="skillsGrid">
       <div class="loading-state"><div class="spinner"></div><p data-i18n="loading">加载中...</p></div>
     </div>
+    <div id="compositeNote" style="display:none;font-size:12px;color:var(--text-muted);margin-top:14px;line-height:1.6;"></div>
   </section>
 
   <section class="section">
@@ -367,8 +372,9 @@ var I18N = {
     heroSub: '追踪 Stars、下载量、增长率三个维度的热门 Skills 仓库，覆盖 Claude、MCP、AI Agent 全生态',
     searchPlaceholder: '搜索技能名称、描述、主题...',
     statSkills: 'Skills', statStars: '总 Stars', statForks: '总 Forks', statCats: '分类',
-    trendsTitle: '趋势榜单', trendsSub: '按 Stars、下载量、上升速度三个维度排名',
-    tabStars: 'Stars 榜', tabDownloads: '下载榜', tabRising: '上升榜',
+    trendsTitle: '趋势榜单', trendsSub: '按综合分、Stars、下载量、上升速度四个维度排名',
+    tabStars: 'Stars 榜', tabDownloads: '下载榜', tabRising: '上升榜', tabComposite: '综合分榜',
+    compositeNote: '综合分 = 0.45×星数 + 0.25×日增速度 + 0.20×Fork + 0.10×新鲜度，各维度先归一化；缺失指标按剩余权重重新归一，不填 0。',
     catTitle: '分类浏览', catSub: '按领域探索 Skills',
     growthTitle: '生态增长', growthSub: '基于 stars/天反推的 30 天增长曲线',
     chartTitle: 'Stars 增长趋势', totalStars: '总 Stars', newSkills: '新增 Skills',
@@ -387,8 +393,9 @@ var I18N = {
     heroSub: 'Track trending Skills repositories by Stars, downloads, and growth rate. Covering Claude, MCP, and the AI Agent ecosystem.',
     searchPlaceholder: 'Search skills, descriptions, topics...',
     statSkills: 'Skills', statStars: 'Total Stars', statForks: 'Total Forks', statCats: 'Categories',
-    trendsTitle: 'Trending Rankings', trendsSub: 'Ranked by stars, downloads, and rising velocity',
-    tabStars: 'Most Starred', tabDownloads: 'Most Downloaded', tabRising: 'Rising Fast',
+    trendsTitle: 'Trending Rankings', trendsSub: 'Ranked by composite score, stars, downloads, and rising velocity',
+    tabStars: 'Most Starred', tabDownloads: 'Most Downloaded', tabRising: 'Rising Fast', tabComposite: 'Comprehensive',
+    compositeNote: 'Score = 0.45×stars + 0.25×stars/day + 0.20×forks + 0.10×recency, each normalized; missing metrics are re-weighted, not zero-filled.',
     catTitle: 'Browse by Category', catSub: 'Explore skills by domain',
     growthTitle: 'Ecosystem Growth', growthSub: '30-day growth curve derived from stars/day',
     chartTitle: 'Stars Growth Trend', totalStars: 'Total Stars', newSkills: 'New Skills',
@@ -432,7 +439,7 @@ function setLang(lang) {
 // 数据
 // ============================================================
 var DATA = null;
-var currentTab = 'stars';
+var currentTab = 'composite';
 var currentRankings = {};
 
 function fmtStars(n) {
@@ -476,10 +483,10 @@ function createSparkline(perDay, color) {
 function renderSkills(type) {
   currentTab = type;
   var grid = document.getElementById('skillsGrid');
-  var colorMap = { stars: '#e3b341', downloads: '#58a6ff', rising: '#f78166' };
-  var avatarMap = { stars: 'gold', downloads: 'blue', rising: 'orange' };
-  var cardClass = { stars: 'stars-card', downloads: 'downloads-card', rising: 'rising-card' };
-  var list = currentRankings[type] || DATA.mostStarred;
+  var colorMap = { stars: '#e3b341', downloads: '#58a6ff', rising: '#f78166', composite: '#a371f7' };
+  var avatarMap = { stars: 'gold', downloads: 'blue', rising: 'orange', composite: 'purple' };
+  var cardClass = { stars: 'stars-card', downloads: 'downloads-card', rising: 'rising-card', composite: 'composite-card' };
+  var list = currentRankings[type] || DATA.comprehensive || DATA.mostStarred;
 
   var html = list.slice(0, 12).map(function(s, idx) {
     var initial = (s.fullName[0] || 's').toUpperCase();
@@ -514,6 +521,17 @@ function renderSkills(type) {
   }).join('');
 
   grid.innerHTML = html;
+
+  // 综合分口径说明只在综合分榜显示
+  var note = document.getElementById('compositeNote');
+  if (note) {
+    if (type === 'composite') {
+      note.textContent = t('compositeNote');
+      note.style.display = 'block';
+    } else {
+      note.style.display = 'none';
+    }
+  }
 }
 
 function renderCategories() {
@@ -682,11 +700,12 @@ function init() {
     })
     .then(function(data) {
       DATA = data;
+      currentRankings.composite = data.comprehensive || [];
       currentRankings.stars = data.mostStarred;
       currentRankings.downloads = data.mostDownloaded;
       currentRankings.rising = data.risingFast;
       updateStats();
-      renderSkills('stars');
+      renderSkills(currentTab);
       renderCategories();
       renderCollections();
       setTimeout(drawGrowthChart, 80);
