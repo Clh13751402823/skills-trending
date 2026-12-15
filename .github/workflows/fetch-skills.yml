@@ -58,4 +58,18 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/ docs/data/
           git diff --staged --quiet || git commit -m "🤖 Update skills data [automated]"
-          git push
+          # 先拉后推：手动提交或另一轮 workflow 同时推过代码时，
+          # 直接 git push 会被 rejected(fetch first) 整轮失败。
+          # 用 pull --rebase 把本轮数据提交叠到远端最新之上，再推。
+          # 失败重试 3 次（间隔递增），覆盖竞态窗口。
+          for i in 1 2 3; do
+            if git pull --rebase --autostash origin main && git push; then
+              echo "✅ 数据已推送（第 $i 次尝试）"
+              exit 0
+            fi
+            echo "⚠ 第 $i 次推送失败，等待后重试..."
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 5))
+          done
+          echo "❌ 三次推送均失败，请检查远端状态"
+          exit 1
