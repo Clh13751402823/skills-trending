@@ -173,6 +173,46 @@ body {
   line-height: 1.7;
 }
 .help-box strong { color: var(--accent-blue); }
+
+/* ============================================================
+   移动端适配（iPhone 13 Pro Max = 428px 起测）
+   后台原本无任何媒体查询，.cat-row 写死 480px 会在手机上溢出
+   ============================================================ */
+@media (max-width: 768px) {
+  .nav { padding: 10px 12px; gap: 8px; }
+  .nav-logo { font-size: 15px; gap: 5px; }
+  .nav-logo-icon { width: 22px; height: 22px; font-size: 12px; }
+  .nav-links { gap: 0; flex-wrap: wrap; justify-content: flex-end; }
+  .nav-link { padding: 5px 7px; font-size: 12px; }
+  .lang-btn { padding: 4px 6px; font-size: 11px; }
+  .container { padding: 16px 12px; }
+  .page-title { font-size: 20px; }
+  .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .stat-card { padding: 14px 12px; }
+  .stat-value { font-size: 22px; }
+  .section { padding: 16px 12px; }
+  .section-title { font-size: 16px; }
+  /* 分类行：4 列改 2 行堆叠，避免固定 480px 宽度溢出。
+     注意 DOM 结构是 4 个子元素：cat-name / 进度条包裹层 / cat-count / cat-stars，
+     进度条外面还有一层 div，所以用 nth-child 定位包裹层，不能直接选 .progress-bar。 */
+  .cat-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 4px 10px; padding: 10px; font-size: 13px;
+  }
+  .cat-row > .cat-name { grid-column: 1 / -1; }
+  .cat-row > div:nth-child(2) { grid-column: 1 / -1; margin-top: 2px; }
+  .cat-row > .cat-count { text-align: left; }
+  .cat-row > .cat-stars { text-align: right; }
+  .log-output { padding: 10px; font-size: 11px; max-height: 220px; }
+  .btn { padding: 8px 12px; font-size: 12px; }
+}
+
+@media (max-width: 400px) {
+  .nav-link { padding: 4px 5px; font-size: 11px; }
+  .stats-grid { grid-template-columns: minmax(0, 1fr); }
+  .status-banner { padding: 12px; }
+  .section { padding: 12px 10px; }
+}
 .help-box code {
   background: var(--bg-primary); padding: 2px 6px; border-radius: 3px;
   font-size: 12px; color: var(--accent-gold);
