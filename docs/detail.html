@@ -217,11 +217,17 @@ footer { border-top: 1px solid var(--border); padding: 20px 24px; text-align: ce
   .lang-switch { margin-left: 4px; }
   /* 导航栏：小屏下压缩，避免语言按钮被切 */
   .top-nav { padding: 0 10px; gap: 8px; }
-  .nav-logo { font-size: 16px; gap: 5px; }
+  .nav-logo { font-size: 16px; gap: 5px; min-height: 44px; }
   .nav-logo svg { width: 22px; height: 22px; }
   .nav-links { gap: 0; }
-  .nav-link { padding: 6px 7px; font-size: 13px; }
-  .lang-btn { padding: 5px 7px; font-size: 11px; }
+  /* 触控目标 ≥44px */
+  .nav-link { padding: 6px 7px; font-size: 13px; display: flex; align-items: center; min-height: 44px; }
+  .lang-btn { padding: 5px 7px; font-size: 11px; min-height: 44px; }
+  .lang-switch { align-items: stretch; }
+  /* 面包屑链接太矮点不准，加大点击区 */
+  .breadcrumb a { display: inline-block; padding: 12px 0; min-height: 44px; box-sizing: border-box; }
+  /* 仓库标题链接（27px）同样需要更大点击区 */
+  .repo-title a { display: inline-block; padding: 6px 0; }
   /* 7 个指标卡：手机上 2 列，避免 1 列要滑很久 */
   .metrics-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; padding: 24px 0; }
   .metric-card { padding: 14px 12px; }
