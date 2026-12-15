@@ -1,18 +1,30 @@
-name: Daily Skill Data Fetch
+name: Skill Data Fetch (every 2 hours)
 
 on:
   schedule:
-    # 每天 UTC 0:00 运行（北京时间 8:00）
-    - cron: "0 0 * * *"
-  workflow_dispatch: # 允许手动触发
+    # 每 2 小时整点跑一次。
+    # GitHub Actions 的 cron 一律按 UTC 计算，不认本地时区。
+    # 北京时间 = UTC+8，所以 UTC 00/02/04… 对应北京 08/10/12…（偶数点）。
+    # 另外 GitHub 不保证准点：高峰期常延迟 5–30 分钟，偶发更久；延迟的任务不会补跑。
+    - cron: "0 */2 * * *"
+  workflow_dispatch: # 保留手动触发入口
 
-# 授予 GITHUB_TOKEN 写权限，否则 git push 会失败
+# 授予 GITHUB_TOKEN 写权限，否则 git push 回仓库会失败
 permissions:
   contents: write
+
+# 串行化：上一轮还没 push 完时不要并发起第二轮，否则 git push 会因远端更新而失败。
+# 用 cancel-in-progress: false 让后到的排队等待，而不是掐掉正在跑的那一轮。
+concurrency:
+  group: fetch-skills-data
+  cancel-in-progress: false
 
 jobs:
   fetch:
     runs-on: ubuntu-latest
+    # 卡死时兜底，避免一个挂住的 run 长期占住 concurrency 队列。
+    # 正常一轮（12 次搜索 + 15 个种子）约 1–3 分钟，30 分钟余量足够。
+    timeout-minutes: 30
 
     steps:
       - name: Checkout

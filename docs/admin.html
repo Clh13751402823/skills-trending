@@ -223,7 +223,7 @@ body {
       <button class="btn btn-secondary" onclick="downloadData()">
         <span data-i18n="btnDownload">下载数据 JSON</span>
       </button>
-      <button class="btn btn-secondary" onclick="window.open('https://github.com/tomatolei/github-skills-trending/actions', '_blank')">
+      <button class="btn btn-secondary" onclick="window.open('https://github.com/Clh13751402823/skills-trending/actions', '_blank')">
         <span data-i18n="btnActions">GitHub Actions</span>
       </button>
     </div>
@@ -277,7 +277,7 @@ body {
       <p data-i18n="help1Desc">点击上方"立即更新数据"按钮，从你的浏览器直接调用 GitHub API。适合快速验证，免费额度 <code>60 次/小时</code>，可能受速率限制。</p>
 
       <p style="margin-top: 12px;"><strong data-i18n="help2Title">方式 2: GitHub Actions 定时任务（推荐）</strong></p>
-      <p data-i18n="help2Desc">代码已配置 <code>.github/workflows/fetch-skills.yml</code>，<code>UTC 0 点</code>自动跑一次。点击上方 "GitHub Actions" 按钮可手动触发 workflow，认证后可达 <code>5000 次/小时</code>。</p>
+      <p data-i18n="help2Desc">代码已配置 <code>.github/workflows/fetch-skills.yml</code>，每 <code>2 小时</code>（UTC 整点，不保证准点）自动跑一次。点击上方 "GitHub Actions" 按钮可手动触发 workflow，认证后可达 <code>5000 次/小时</code>。</p>
 
       <p style="margin-top: 12px;"><strong data-i18n="help3Title">方式 3: 本地命令行</strong></p>
       <p data-i18n="help3Desc">克隆代码后执行：<br><code>cd github-skills-trending && node scripts/fetch-skills.js</code><br>需要设置环境变量 <code>GITHUB_TOKEN</code> 以获得更高 API 额度。</p>
@@ -305,7 +305,7 @@ var I18N = {
     help1Title: '方式 1: 浏览器端立即更新',
     help1Desc: '点击上方"立即更新数据"按钮，从你的浏览器直接调用 GitHub API。适合快速验证，免费额度 60 次/小时，可能受速率限制。',
     help2Title: '方式 2: GitHub Actions 定时任务（推荐）',
-    help2Desc: '代码已配置 .github/workflows/fetch-skills.yml，UTC 0 点自动跑一次。点击上方 "GitHub Actions" 按钮可手动触发 workflow，认证后可达 5000 次/小时。',
+    help2Desc: '代码已配置 .github/workflows/fetch-skills.yml，每 2 小时（UTC 整点，不保证准点）自动跑一次。点击上方 "GitHub Actions" 按钮可手动触发 workflow，认证后可达 5000 次/小时。',
     help3Title: '方式 3: 本地命令行',
     help3Desc: '克隆代码后执行：cd github-skills-trending && node scripts/fetch-skills.js。需要设置环境变量 GITHUB_TOKEN 以获得更高 API 额度。',
     help4Title: '方式 4: Vercel/CloudStudio Cron',
@@ -326,7 +326,7 @@ var I18N = {
     help1Title: 'Option 1: Refresh from Browser',
     help1Desc: 'Click "Refresh Data Now" above to call GitHub API directly from your browser. Good for quick tests, free tier 60 req/hour, may hit rate limits.',
     help2Title: 'Option 2: GitHub Actions Cron (Recommended)',
-    help2Desc: 'Code includes .github/workflows/fetch-skills.yml, runs daily at UTC 0:00. Click "GitHub Actions" above to manually trigger; authenticated tier reaches 5000 req/hour.',
+    help2Desc: 'Code includes .github/workflows/fetch-skills.yml, runs every 2 hours at UTC (may be delayed). Click "GitHub Actions" above to manually trigger; authenticated tier reaches 5000 req/hour.',
     help3Title: 'Option 3: Local CLI',
     help3Desc: 'After cloning: cd github-skills-trending && node scripts/fetch-skills.js. Set GITHUB_TOKEN env var for higher rate limits.',
     help4Title: 'Option 4: Vercel/CloudStudio Cron',

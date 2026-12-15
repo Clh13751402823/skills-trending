@@ -32,7 +32,7 @@ SkillTrends 是一个专门用于追踪 GitHub 上 Agent Skills 生态的开源�
 | 图表 | Canvas API 自绘（无 Chart.js） |
 | 数据 | GitHub Search API（免 Token 60次/h，认证后 5000次/h） |
 | 部署 | 静态站点，Vercel / GitHub Pages / 任意静态托管 |
-| 自动化 | GitHub Actions 每日 UTC 0:00 自动采集 |
+| 自动化 | GitHub Actions，每 2 小时（UTC 整点）自动采集 |
 
 ### 本地运行
 
@@ -67,9 +67,15 @@ docs/data/skills.json
 
 ### 自动采集
 
-项目已配置 GitHub Actions（`.github/workflows/fetch-skills.yml`），每天 UTC 0:00 自动运行采集脚本并将结果 commit 回仓库。
+项目已配置 GitHub Actions（`.github/workflows/fetch-skills.yml`），每 2 小时自动运行采集脚本，并把更新后的数据 commit 回仓库。
 
-手动触发：进入仓库 **Actions** 标签页 → 选择 **Fetch Skills Data** → **Run workflow**
+手动触发：进入仓库 **Actions** 标签页 → 选择 **Skill Data Fetch (every 2 hours)** → **Run workflow**
+
+#### 关于定时，有三件事要知道
+
+1. **cron 用 UTC，不认本地时区。** 配置写的是 `0 */2 * * *`，即 UTC 的 00:00、02:00、04:00…… 北京时间是 UTC+8，所以对应北京时间的 08:00、10:00、12:00……（偶数整点）。
+2. **GitHub 不保证准点。** 高峰期普遍延迟 5–30 分钟，偶发延迟更久；被延迟的任务不会补跑，也不会累计。所以"每 2 小时"是平均节奏，不是精确到分的承诺。
+3. **日内历史快照只保留最后一次。** `data/history/` 按日期命名（`YYYY-MM-DD.json`），一天内跑 12 次会互相覆盖，只留下当天最后一轮。增长率仍是"今天 vs 昨天"的口径，日内波动不单独留存。
 
 ### 部署
 
@@ -113,7 +119,7 @@ SkillTrends is an open-source project dedicated to tracking the Agent Skills eco
 | Charts | Canvas API (no Chart.js) |
 | Data | GitHub Search API (60 req/h unauthenticated, 5000 req/h authenticated) |
 | Deployment | Static site — Vercel / GitHub Pages / any static host |
-| Automation | GitHub Actions, daily at UTC 0:00 |
+| Automation | GitHub Actions, every 2 hours at UTC |
 
 ### Run Locally
 
@@ -148,9 +154,15 @@ docs/data/skills.json
 
 ### Automated Data Collection
 
-The project includes a GitHub Actions workflow (`.github/workflows/fetch-skills.yml`) that runs daily at UTC 0:00 to collect fresh data and auto-commit results back to the repository.
+The project includes a GitHub Actions workflow (`.github/workflows/fetch-skills.yml`) that runs every 2 hours to collect fresh data and auto-commit the results back to the repository.
 
-Manual trigger: Go to **Actions** tab → select **Fetch Skills Data** → **Run workflow**
+Manual trigger: Go to the **Actions** tab → select **Skill Data Fetch (every 2 hours)** → **Run workflow**
+
+#### Three things to know about the schedule
+
+1. **Cron is UTC, not local time.** The schedule is `0 */2 * * *`, i.e. UTC 00:00, 02:00, 04:00… Beijing time is UTC+8, so these land at 08:00, 10:00, 12:00… local time.
+2. **GitHub does not guarantee on-time execution.** Delays of 5–30 minutes are normal at peak, occasionally longer. Delayed runs are not back-filled or accumulated, so "every 2 hours" describes the average cadence, not a minute-accurate promise.
+3. **Only the last intraday snapshot survives.** `data/history/` is named by date (`YYYY-MM-DD.json`), so the 12 runs per day overwrite each other and only the final run of the day is kept. Growth rate stays a day-over-day comparison; intraday movement is not retained separately.
 
 ### Deployment
 
