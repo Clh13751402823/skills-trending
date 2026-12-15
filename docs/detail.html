@@ -215,6 +215,27 @@ footer { border-top: 1px solid var(--border); padding: 20px 24px; text-align: ce
   .repo-title { font-size: 20px; }
   .repo-header { flex-direction: column; }
   .lang-switch { margin-left: 4px; }
+  /* 导航栏：小屏下压缩，避免语言按钮被切 */
+  .top-nav { padding: 0 10px; gap: 8px; }
+  .nav-logo { font-size: 16px; gap: 5px; }
+  .nav-logo svg { width: 22px; height: 22px; }
+  .nav-links { gap: 0; }
+  .nav-link { padding: 6px 7px; font-size: 13px; }
+  .lang-btn { padding: 5px 7px; font-size: 11px; }
+  /* 7 个指标卡：手机上 2 列，避免 1 列要滑很久 */
+  .metrics-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; padding: 24px 0; }
+  .metric-card { padding: 14px 12px; }
+  .metric-card-value { font-size: 20px; }
+  .metric-card-value[style*="font-size:20px"] { font-size: 16px !important; }
+  .solved-block { padding: 14px 14px; }
+  .solved-text { font-size: 15px; }
+  .chart-canvas-wrap { height: 220px; }
+  .similar-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 380px) {
+  .metric-card-value { font-size: 17px; }
+  .metrics-grid { gap: 8px; }
 }
 </style>
 </head>
