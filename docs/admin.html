@@ -341,7 +341,7 @@ var I18N = {
     lastUpdate: '最后更新', dataStatus: '数据状态',
     btnRefresh: '立即更新数据', btnDownload: '下载数据 JSON', btnActions: 'GitHub Actions',
     totalSkills: '总技能数', totalStars: '总星数', totalForks: '总 Forks', totalCategories: '分类数',
-    totalSkillsSub: 'repositories', totalStarsSub: 'GitHub stars', totalForksSub: 'forks', totalCategoriesSub: 'categories',
+    totalSkillsSub: '个仓库', totalStarsSub: 'GitHub 星标', totalForksSub: '次复刻', totalCategoriesSub: '个分类',
     logTitle: '更新日志', catTitle: '分类分布', helpTitle: '数据采集说明',
     loading: '加载中...', logIdle: '等待操作...',
     fresh: '✓ 数据新鲜', stale: '⚠ 数据已过时',
@@ -380,6 +380,7 @@ var I18N = {
 
 var currentLang = localStorage.getItem('skilltrends_lang') || 'zh';
 var t = function(key) { return I18N[currentLang][key] || key; };
+var L = function(zh, en) { return currentLang === 'zh' ? zh : en; };
 var DATA = null;
 var SEARCH_QUERIES = [
   { q: 'topic:claude-skills+stars:>50', label: 'Claude Skills' },
@@ -595,7 +596,7 @@ function loadData() {
   fetch('data/skills.json')
     .then(function(r) { return r.json(); })
     .then(function(d) { DATA = d; renderAll(); })
-    .catch(function(e) { log('Failed to load data: ' + e.message, 'error'); });
+    .catch(function(e) { log(L('加载数据失败: ', 'Failed to load data: ') + e.message, 'error'); });
 }
 
 function renderAll() {

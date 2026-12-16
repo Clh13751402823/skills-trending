@@ -444,6 +444,7 @@ var I18N = {
 
 var currentLang = localStorage.getItem('skilltrends_lang') || 'zh';
 var t = function(key) { return I18N[currentLang][key] || key; };
+var L = function(zh, en) { return currentLang === 'zh' ? zh : en; };
 
 function setLang(lang) {
   currentLang = lang;
@@ -548,7 +549,7 @@ function renderSkills(type) {
 
   var html = list.slice(0, 12).map(function(s, idx) {
     var initial = (s.fullName[0] || 's').toUpperCase();
-    var growthLabel = s.starsPerDay ? '+' + fmtStars(s.starsPerDay) + '/day' : '—';
+    var growthLabel = s.starsPerDay ? '+' + fmtStars(s.starsPerDay) + L('/天', '/day') : '—';
     var desc = zhText(s, 'description');
     var solved = '';
     var solvedText = zhText(s, 'problemSolved');

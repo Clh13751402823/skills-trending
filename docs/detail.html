@@ -366,6 +366,7 @@ function applyI18n() {
 }
 
 var t = function(key) { return I18N[currentLang][key] || key; };
+var L = function(zh, en) { return currentLang === 'zh' ? zh : en; };
 
 // ============================================================
 // 数据与工具
@@ -415,7 +416,7 @@ function renderAll(skill) {
 
   var author = skill.fullName.split('/')[0];
   var initial = (author[0] || 's').toUpperCase();
-  var growth = skill.starsPerDay ? '+' + fmtStars(skill.starsPerDay) + '/day' : '—';
+  var growth = skill.starsPerDay ? '+' + fmtStars(skill.starsPerDay) + L('/天', '/day') : '—';
   var topics = (skill.topics || []).slice(0, 6);
 
   var html = '';
@@ -425,7 +426,7 @@ function renderAll(skill) {
     '<div class="repo-avatar">' + esc(initial) + '</div>' +
     '<div class="repo-info-main">' +
       '<div class="repo-title"><a href="' + esc(skill.url) + '" target="_blank">' + esc(skill.fullName) + '</a></div>' +
-      '<div class="repo-sub">@' + esc(author) + ' · ' + esc(skill.language || 'Unknown') + ' · ' + esc(catZh(skill.category || 'Other')) + ' · ' + t('license') + ': ' + esc(skill.license || 'N/A') + '</div>' +
+      '<div class="repo-sub">@' + esc(author) + ' · ' + esc(skill.language || L('未知', 'Unknown')) + ' · ' + esc(catZh(skill.category || 'Other')) + ' · ' + t('license') + ': ' + esc(skill.license || L('无', 'N/A')) + '</div>' +
       '<div class="repo-desc-full">' + esc(zhText(skill, 'description')) + '</div>' +
       '<div class="repo-topics">' + topics.map(function(t2) { return '<span class="topic-tag">' + esc(t2) + '</span>'; }).join('') + '</div>' +
     '</div>' +
@@ -458,10 +459,10 @@ function renderAll(skill) {
     '<div class="metric-card"><div class="metric-card-label">' + t('metricStars') + '</div><div class="metric-card-value gold">' + fmtStars(skill.stars) + '</div><div class="metric-card-sub">' + t('metricStarsSub') + '</div></div>' +
     '<div class="metric-card"><div class="metric-card-label">' + t('metricForks') + '</div><div class="metric-card-value blue">' + fmtStars(skill.forks) + '</div><div class="metric-card-sub">' + t('metricForksSub') + '</div></div>' +
     '<div class="metric-card"><div class="metric-card-label">' + t('metricGrowth') + '</div><div class="metric-card-value green">' + growth + '</div><div class="metric-card-sub">' + t('metricGrowthSub') + '</div></div>' +
-    '<div class="metric-card"><div class="metric-card-label">' + t('metricAge') + '</div><div class="metric-card-value orange">' + (skill.ageDays || '—') + 'd</div><div class="metric-card-sub">' + t('metricAgeSub') + '</div></div>' +
+    '<div class="metric-card"><div class="metric-card-label">' + t('metricAge') + '</div><div class="metric-card-value orange">' + (skill.ageDays || '—') + L(' 天', 'd') + '</div><div class="metric-card-sub">' + t('metricAgeSub') + '</div></div>' +
     '<div class="metric-card"><div class="metric-card-label">' + t('metricSday') + '</div><div class="metric-card-value" style="color:var(--accent-purple)">' + (skill.starsPerDay ? fmtStars(skill.starsPerDay) : '—') + '</div><div class="metric-card-sub">' + t('metricSdaySub') + '</div></div>' +
     '<div class="metric-card"><div class="metric-card-label">' + t('metricComposite') + '</div><div class="metric-card-value" style="color:var(--accent-purple)">' + (typeof skill.compositeScore === 'number' ? skill.compositeScore.toFixed(3) : '—') + '</div><div class="metric-card-sub">' + t('metricCompositeSub') + '</div></div>' +
-    '<div class="metric-card"><div class="metric-card-label">' + t('metricLang') + '</div><div class="metric-card-value" style="color:var(--text-primary);font-size:20px;">' + esc(skill.language || 'N/A') + '</div><div class="metric-card-sub">' + t('metricLangSub') + '</div></div>' +
+    '<div class="metric-card"><div class="metric-card-label">' + t('metricLang') + '</div><div class="metric-card-value" style="color:var(--text-primary);font-size:20px;">' + esc(skill.language || L('无', 'N/A')) + '</div><div class="metric-card-sub">' + t('metricLangSub') + '</div></div>' +
   '</div>';
 
   // Chart
@@ -535,9 +536,9 @@ function fetchReadme(skill) {
       if (skill.description) fallback += '<p>' + esc(zhText(skill, 'description')) + '</p>';
       if (skill.homepage) fallback += '<p><a href="' + esc(skill.homepage) + '" target="_blank">Homepage</a></p>';
       if (skill.topics && skill.topics.length > 0) {
-        fallback += '<p>Topics: ' + skill.topics.map(function(t2) { return '<code>' + esc(t2) + '</code>'; }).join(' ') + '</p>';
+        fallback += '<p>' + L('主题', 'Topics') + ': ' + skill.topics.map(function(t2) { return '<code>' + esc(t2) + '</code>'; }).join(' ') + '</p>';
       }
-      el.innerHTML = fallback || '<p data-i18n="readmeNA">README unavailable</p>';
+      el.innerHTML = fallback || '<p data-i18n="readmeNA">' + L('README 不可用', 'README unavailable') + '</p>';
       applyI18n();
     });
 }
