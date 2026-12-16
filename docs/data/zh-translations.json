@@ -1699,5 +1699,9 @@
   "mustafayilmazart/kesif-claude-skills": {
     "description": "14 个生产就绪的 Claude Code 技能——TTS、视频、NotebookLM、YouTube、token 优化、提示词工程。",
     "problemSolved": "一个提升生产力的精炼 Claude Code 技能集——作者在自己的工作流中内部使用过。"
+  },
+  "Aaryan1524/Visualize": {
+    "description": "一个 Agent 技能，把一句话请求变成一步步的可视化讲解：一张对照运行模型检查过的图、一个解释它的声音，以及一个能预测和练习的读者。",
+    "problemSolved": "探索一个 3D 剖视图或触觉图，然后在同一份离线文件里跟随引导式讲解。"
   }
 }
