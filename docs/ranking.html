@@ -372,6 +372,22 @@ function zhText(s, field) {
   var entry = ZH_TRANSLATIONS[s.fullName];
   return (entry && entry[field]) || s[field] || '';
 }
+/* 分类名中文映射；没有就退回英文 */
+var CAT_ZH = {
+  'Coding & Dev': '编码与开发',
+  'AI & ML': 'AI 与机器学习',
+  'Other': '其他',
+  'DevOps & Infra': 'DevOps 与基础设施',
+  'Data & Analytics': '数据与分析',
+  'Design & Creative': '设计与创意',
+  'Web & API': 'Web 与 API',
+  'Knowledge & Docs': '知识与文档',
+  'Productivity': '效率工具'
+};
+function catZh(name) {
+  if (currentLang !== 'zh') return name;
+  return CAT_ZH[name] || name;
+}
 function getParam(name) { return new URLSearchParams(window.location.search).get(name); }
 
 function applyFilters() {
@@ -401,7 +417,7 @@ function renderFilters() {
   var cats = [].concat(DATA.categories.map(function(c) { return c.name; })).sort();
   var langs = [].concat(DATA.allSkills.map(function(s) { return s.language; }).filter(Boolean).filter(function(v, i, a) { return a.indexOf(v) === i; })).sort();
 
-  catSel.innerHTML = '<option value="">' + t('allCats') + '</option>' + cats.map(function(c) { return '<option value="' + esc(c) + '">' + esc(c) + '</option>'; }).join('');
+  catSel.innerHTML = '<option value="">' + t('allCats') + '</option>' + cats.map(function(c) { return '<option value="' + esc(c) + '">' + esc(catZh(c)) + '</option>'; }).join('');
   langSel.innerHTML = '<option value="">' + t('allLangs') + '</option>' + langs.map(function(l) { return '<option value="' + esc(l) + '">' + esc(l) + '</option>'; }).join('');
 
   if (prevCat) catSel.value = prevCat;

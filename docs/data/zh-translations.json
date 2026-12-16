@@ -1703,5 +1703,9 @@
   "Aaryan1524/Visualize": {
     "description": "一个 Agent 技能，把一句话请求变成一步步的可视化讲解：一张对照运行模型检查过的图、一个解释它的声音，以及一个能预测和练习的读者。",
     "problemSolved": "探索一个 3D 剖视图或触觉图，然后在同一份离线文件里跟随引导式讲解。"
+  },
+  "doorlessai/explainer-video": {
+    "description": "用纯 Three.js 和 Canvas 代码复刻 100 多个爆款 YouTube 3D 与动画频道（Vox、Kurzgesagt、Fern、3Blue1Brown 等）的视觉风格，AI 视频成本近乎为 0。适用于 Claude Code、Codex、Antigravity 和 Cursor。",
+    "problemSolved": "支持多语言界面：EN · 简中 · 日本語 · 한국어 · FR · PT-BR · TR · ID · ES。"
   }
 }

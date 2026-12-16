@@ -389,6 +389,22 @@ function zhText(s, field) {
   var entry = ZH_TRANSLATIONS[s.fullName];
   return (entry && entry[field]) || s[field] || '';
 }
+/* 分类名中文映射；没有就退回英文 */
+var CAT_ZH = {
+  'Coding & Dev': '编码与开发',
+  'AI & ML': 'AI 与机器学习',
+  'Other': '其他',
+  'DevOps & Infra': 'DevOps 与基础设施',
+  'Data & Analytics': '数据与分析',
+  'Design & Creative': '设计与创意',
+  'Web & API': 'Web 与 API',
+  'Knowledge & Docs': '知识与文档',
+  'Productivity': '效率工具'
+};
+function catZh(name) {
+  if (currentLang !== 'zh') return name;
+  return CAT_ZH[name] || name;
+}
 function getParam(name) {
   return new URLSearchParams(window.location.search).get(name);
 }
@@ -409,7 +425,7 @@ function renderAll(skill) {
     '<div class="repo-avatar">' + esc(initial) + '</div>' +
     '<div class="repo-info-main">' +
       '<div class="repo-title"><a href="' + esc(skill.url) + '" target="_blank">' + esc(skill.fullName) + '</a></div>' +
-      '<div class="repo-sub">@' + esc(author) + ' · ' + esc(skill.language || 'Unknown') + ' · ' + esc(skill.category || 'Other') + ' · ' + t('license') + ': ' + esc(skill.license || 'N/A') + '</div>' +
+      '<div class="repo-sub">@' + esc(author) + ' · ' + esc(skill.language || 'Unknown') + ' · ' + esc(catZh(skill.category || 'Other')) + ' · ' + t('license') + ': ' + esc(skill.license || 'N/A') + '</div>' +
       '<div class="repo-desc-full">' + esc(zhText(skill, 'description')) + '</div>' +
       '<div class="repo-topics">' + topics.map(function(t2) { return '<span class="topic-tag">' + esc(t2) + '</span>'; }).join('') + '</div>' +
     '</div>' +

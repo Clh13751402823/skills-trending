@@ -493,6 +493,22 @@ function zhText(s, field) {
   var entry = ZH_TRANSLATIONS[s.fullName];
   return (entry && entry[field]) || s[field] || '';
 }
+/* 分类名中文映射；没有就退回英文 */
+var CAT_ZH = {
+  'Coding & Dev': '编码与开发',
+  'AI & ML': 'AI 与机器学习',
+  'Other': '其他',
+  'DevOps & Infra': 'DevOps 与基础设施',
+  'Data & Analytics': '数据与分析',
+  'Design & Creative': '设计与创意',
+  'Web & API': 'Web 与 API',
+  'Knowledge & Docs': '知识与文档',
+  'Productivity': '效率工具'
+};
+function catZh(name) {
+  if (currentLang !== 'zh') return name;
+  return CAT_ZH[name] || name;
+}
 function debounce(fn, ms) {
   var timer;
   return function() {
@@ -546,7 +562,7 @@ function renderSkills(type) {
         '<div class="card-avatar ' + avatarMap[type] + '">' + esc(initial) + '</div>' +
         '<div class="card-meta">' +
           '<div class="card-name">' + esc(s.fullName) + '</div>' +
-          '<div class="card-author">' + esc(s.language || '—') + ' · ' + esc(s.category || 'Other') + '</div>' +
+          '<div class="card-author">' + esc(s.language || '—') + ' · ' + esc(catZh(s.category || 'Other')) + '</div>' +
         '</div>' +
         '<div class="card-rank">#' + (idx + 1) + '</div>' +
       '</div>' +
@@ -583,8 +599,8 @@ function renderCategories() {
   grid.innerHTML = DATA.categories.map(function(c) {
     return '<a href="ranking.html?cat=' + encodeURIComponent(c.name) + '" class="category-card">' +
       '<div class="category-icon">📂</div>' +
-      '<div class="category-name">' + esc(c.name) + '</div>' +
-      '<div class="category-count">' + c.count.toLocaleString() + ' skills · ' + fmtStars(c.totalStars) + ' stars</div>' +
+      '<div class="category-name">' + esc(catZh(c.name)) + '</div>' +
+      '<div class="category-count">' + c.count.toLocaleString() + ' 个技能 · ' + fmtStars(c.totalStars) + ' 星</div>' +
       '<div class="category-top">' + (c.top || []).slice(0, 4).map(function(n) { return '<div class="category-top-item">· ' + esc(n) + '</div>'; }).join('') + '</div>' +
     '</a>';
   }).join('');
@@ -598,7 +614,7 @@ function renderCollections() {
     html += '<a class="collection-card" href="detail.html?id=' + encodeURIComponent(s.fullName) + '">' +
       '<div class="collection-type awesome">' + t('colAwesome') + '</div>' +
       '<div class="collection-name">' + esc(s.fullName) + '</div>' +
-      '<div class="collection-desc">' + esc(s.description || '') + '</div>' +
+      '<div class="collection-desc">' + esc(zhText(s, 'description')) + '</div>' +
       '<div class="collection-stats">★ ' + fmtStars(s.stars) + ' · ⇣ ' + fmtStars(s.forks) + '</div>' +
     '</a>';
   });
@@ -606,7 +622,7 @@ function renderCollections() {
     html += '<a class="collection-card" href="detail.html?id=' + encodeURIComponent(s.fullName) + '">' +
       '<div class="collection-type official">' + t('colOfficial') + '</div>' +
       '<div class="collection-name">' + esc(s.fullName) + '</div>' +
-      '<div class="collection-desc">' + esc(s.description || '') + '</div>' +
+      '<div class="collection-desc">' + esc(zhText(s, 'description')) + '</div>' +
       '<div class="collection-stats">★ ' + fmtStars(s.stars) + ' · ⇣ ' + fmtStars(s.forks) + '</div>' +
     '</a>';
   });
@@ -614,7 +630,7 @@ function renderCollections() {
     html += '<a class="collection-card" href="detail.html?id=' + encodeURIComponent(s.fullName) + '">' +
       '<div class="collection-type community">' + t('colCommunity') + '</div>' +
       '<div class="collection-name">' + esc(s.fullName) + '</div>' +
-      '<div class="collection-desc">' + esc(s.description || '') + '</div>' +
+      '<div class="collection-desc">' + esc(zhText(s, 'description')) + '</div>' +
       '<div class="collection-stats">★ ' + fmtStars(s.stars) + ' · ⇣ ' + fmtStars(s.forks) + '</div>' +
     '</a>';
   });
