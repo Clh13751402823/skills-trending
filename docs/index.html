@@ -473,6 +473,8 @@ function setLang(lang) {
 // 数据
 // ============================================================
 var DATA = null;
+/* 中文翻译字典：按仓库名索引，加载失败时降级为原文 */
+var ZH_TRANSLATIONS = {};
 var currentTab = 'composite';
 var currentRankings = {};
 
@@ -484,6 +486,12 @@ function fmtStars(n) {
 function esc(s) {
   if (!s) return '';
   return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+/* 中文模式取译文字段；字典里没有就退回英文原文 */
+function zhText(s, field) {
+  if (currentLang !== 'zh') return s[field] || '';
+  var entry = ZH_TRANSLATIONS[s.fullName];
+  return (entry && entry[field]) || s[field] || '';
 }
 function debounce(fn, ms) {
   var timer;
@@ -525,12 +533,13 @@ function renderSkills(type) {
   var html = list.slice(0, 12).map(function(s, idx) {
     var initial = (s.fullName[0] || 's').toUpperCase();
     var growthLabel = s.starsPerDay ? '+' + fmtStars(s.starsPerDay) + '/day' : '—';
-    var desc = s.description || '';
+    var desc = zhText(s, 'description');
     var solved = '';
-    if (s.problemSolved) {
+    var solvedText = zhText(s, 'problemSolved');
+    if (solvedText) {
       var fb = s.problemSolvedSource === 'description_fallback'
         ? '<span class="fb-badge">' + t('fbBadge') + '</span>' : '';
-      solved = '<div class="card-solved">' + fb + esc(s.problemSolved) + '</div>';
+      solved = '<div class="card-solved">' + fb + esc(solvedText) + '</div>';
     }
     return '<a href="detail.html?id=' + encodeURIComponent(s.fullName) + '" class="skill-card ' + cardClass[type] + '">' +
       '<div class="card-header">' +
@@ -727,7 +736,15 @@ function drawGrowthChart() {
 // INIT
 // ============================================================
 function init() {
-  fetch('data/skills.json')
+  // 先加载翻译字典，再加载主数据，避免首次渲染时字典未就绪显示英文。
+  // 字典加载失败不影响主数据，降级为英文原文。
+  fetch('data/zh-translations.json')
+    .then(function(res) { return res.ok ? res.json() : {}; })
+    .catch(function() { return {}; })
+    .then(function(dict) {
+      ZH_TRANSLATIONS = dict || {};
+      return fetch('data/skills.json');
+    })
     .then(function(res) {
       if (!res.ok) throw new Error('HTTP ' + res.status);
       return res.json();

@@ -1,0 +1,1703 @@
+{
+  "_note": "按 fullName 索引的中文翻译字典。desc=项目介绍，solved=它能解决什么。翻译时清理了原文的截断省略号、&nbsp; 等脏字符。",
+  "morluto/rea": {
+    "description": "逆向工程一切，重新想象一切。从应用行为到二进制底层，什么都能拆开看。Discord：https://discord.gg/reatools",
+    "problemSolved": "搞懂软件到底怎么运作，一直挖到二进制层面。你可以直接问编程助手某个应用、游戏或网站是怎么做的。"
+  },
+  "affaan-m/ECC": {
+    "description": "给 AI 编程助手装上「工作规范」的完整系统：技能、直觉、记忆、安全检查，还有先调研再动手的开发流程。支持 Claude Code、Codex、OpenCode、Cursor 等。",
+    "problemSolved": "2025 年 9 月和 @DRodriguezFX 一起拿下 Anthropic x Forum Ventures 黑客松，全程用这套方法做出了 zenith.chat。"
+  },
+  "DietrichGebert/ponytail": {
+    "description": "让你的 AI 助手像屋里最懒的资深程序员一样思考——最好的代码，就是你根本没写的那段。",
+    "problemSolved": "Ponytail 5：从零重写，推倒重来。"
+  },
+  "obra/superpowers": {
+    "description": "一套真正好用的技能框架和软件开发方法论，专门给编程助手用。",
+    "problemSolved": "Superpowers 是一套完整的软件开发方法论，建立在可自由组合的技能模块之上。"
+  },
+  "Graphify-Labs/graphify": {
+    "description": "把任何代码库——连同文档、SQL 表结构、配置和 PDF——变成一个能查询的知识图谱。给 Claude Code、Cursor、Codex、Gemini CLI 用的 /graphify 技能：本地解析代码结构，每条关系都有解释，不需要向量数据库。",
+    "problemSolved": "让 AI 和人共享同一份代码库上下文，看代码不用每次从头翻。"
+  },
+  "anthropics/skills": {
+    "description": "Agent Skills 的官方公开仓库。",
+    "problemSolved": "这里面的技能展示了 Claude 的技能系统能做到什么。"
+  },
+  "garrytan/gstack": {
+    "description": "让 AI 写的代码也能放心交付：带代码审查、测试、防误删保护，还能让每次提交自带证据。给 Claude Code 和其他编程助手用。",
+    "problemSolved": "让 AI 写的代码也能放心交付：带代码审查、测试、防误删保护，每次提交自带证据。"
+  },
+  "multica-ai/andrej-karpathy-skills": {
+    "description": "一个 CLAUDE.md 文件，用来改善 Claude Code 的行为，提炼自 Andrej Karpathy 对大模型写代码常见坑的观察。",
+    "problemSolved": "Andrej 原话：模型会替你做错误假设，然后一路错下去也不检查。"
+  },
+  "paperclipai/paperclip": {
+    "description": "大家都在用的开源应用，专门用来管理干活的 AI 助手。",
+    "problemSolved": "如果说 OpenClaw 是一个员工，那 Paperclip 就是整家公司。"
+  },
+  "nexu-io/open-design": {
+    "description": "首个支持多人协作的 AI 设计工作台。本地优先、开源。你可以和团队、AI 助手一起做动效、原型、网站、应用、仪表盘、演示稿、图片和视频，在一个工作区里共享、反馈、反复迭代。",
+    "problemSolved": "OpenDesign 是首个支持多人协作的 AI 设计工作台，把设计引擎直接交到你手上。"
+  },
+  "n8n-io/n8n": {
+    "description": "采用 fair-code 授权的工作流自动化平台，原生支持 AI。可视化拖拽加自定义代码，可自托管也可用云端，支持 400 多种集成。",
+    "problemSolved": "用 fair-code 平台搭建和部署 AI 助手与自动化流程。"
+  },
+  "Leonxlnx/taste-skill": {
+    "description": "给编程助手装上「审美」的技能：有艺术指导、参考图，还会用浏览器实际检查效果，而不是又做出一个千篇一律的 AI 页面。",
+    "problemSolved": "Taste Skill 是一个 Agent 技能，让编程助手做出专业的公司官网，而不是模板味十足的页面。"
+  },
+  "firecrawl/firecrawl": {
+    "description": "Firecrawl 是让 AI 助手更聪明的知识基础设施。它把助手连接到网页，也连接到我们的「亚历山大图书馆」——一个包罗万象的资料库。",
+    "problemSolved": "Firecrawl 是让 AI 助手更聪明的知识基础设施。"
+  },
+  "pbakaus/impeccable": {
+    "description": "给编程助手用的设计词汇表。用「精致大胆」来引导方向，用「审视审计」来检查，在 AI 味页面上线前把它拦下来。",
+    "problemSolved": "卡片套卡片、彩底上灰字、每个标题上面都顶一个圆角方块图标。"
+  },
+  "addyosmani/agent-skills": {
+    "description": "给 AI 编程助手用的生产级工程技能。",
+    "problemSolved": "AI 编程助手默认走最短路径——经常跳过规格、测试、安全审查和工程实践。"
+  },
+  "browser-use/browser-use": {
+    "description": "给 AI 助手用的隐身浏览器基础设施。在 Stealth Bench V2 上 90.5% 穿过反爬检测，7 个里排第一。",
+    "problemSolved": "Browser Use 是给 AI 助手用的隐身浏览器基础设施。Stealth Bench V2 上 97.6%（2026 年 12 月 8 日）。"
+  },
+  "thedotmack/claude-mem": {
+    "description": "让每个 AI 助手都能跨会话记住上下文——把会话里做的事全部抓下来，用 AI 压缩，再把相关内容注入到以后的会话里。支持 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等。",
+    "problemSolved": "CMEM 是第三方发行的代币，但被 Claude-Mem 的作者（Alex Newman，@thedotmack）官方认可。"
+  },
+  "tt-a1i/archify": {
+    "description": "把任何想法、计划或代码库变成交互式图表或一页纸答案：10 种图表类型、架构诊断、故事视频和 PR 讲解。给 Claude Code、Codex、Cursor 等用的 Agent 技能。",
+    "problemSolved": "体验背后的工程：布局判断、需要时自动排布——由助手决定层级。"
+  },
+  "google-gemini/gemini-cli": {
+    "description": "一个开源 AI 助手，把 Gemini 的能力直接带进你的终端。",
+    "problemSolved": "一个开源 AI 助手，把 Gemini 的能力直接带进你的终端。"
+  },
+  "D4Vinci/Scrapling": {
+    "description": "最强的网页抓取框架，从单个请求到大规模爬取全都能搞定！欢迎加入 Discord：https://discord.gg/EMgGbDceNQ，关注 X 获取每日技巧：https://x.com/Scrapling_dev",
+    "problemSolved": "轻松抓取现代网页。"
+  },
+  "heygen-com/hyperframes": {
+    "description": "开源 AI 视频编辑器：剪自己的素材，或者用 Claude Code、Codex 或免费的 Studio 应用创作和改视频。写 HTML，渲染出 MP4。HeyGen 出品。",
+    "problemSolved": "HyperFrames 是 HeyGen 给人和 AI 助手用的视频编辑器。"
+  },
+  "KnowifyLab/Understand-Anything": {
+    "description": "能教会你的图，胜过能唬住你的图。把任何代码变成可探索、可搜索、可提问的交互知识图谱。支持 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等。",
+    "problemSolved": "/understand-chat 支付流程是怎么跑通的？"
+  },
+  "koala73/worldmonitor": {
+    "description": "开源实时全球情报仪表盘、REST API 和 MCP 服务——地缘政治、冲突、航运要道、市场和国家风险实时更新。",
+    "problemSolved": "实时全球情报仪表盘——AI 驱动的新闻聚合、地缘政治监控和基础设施追踪。"
+  },
+  "modelcontextprotocol/servers": {
+    "description": "Model Context Protocol（模型上下文协议）参考服务器。",
+    "problemSolved": "这个仓库是 MCP 协议的参考实现集合，以及相关的示例。"
+  },
+  "career-ops-hq/career-ops": {
+    "description": "开源 AI 求职助手：扫描招聘板，投递前按你的简历给每个职位打 1–5 分，定制符合 ATS 筛选的简历和求职信，提供面试准备和投递追踪。它帮你填好每份申请，你按提交就行。可在 Codex、OpenCode 等 AI 命令行工具本地运行，也可作为 Claude Code 插件。",
+    "problemSolved": "我是 Santiago Fernández de Valderrama Aparicio（santifer），一个连续创业者：我做过一个生意并卖掉了，它现在还在运营。"
+  },
+  "mvanhorn/last30days-skill": {
+    "description": "排名第一的智能体社交搜索引擎。一个 AI 助手技能，能跨 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15 个以上来源调研任何话题。",
+    "problemSolved": "运行时技能规范在 skills/last30days/SKILL 里。"
+  },
+  "ruvnet/ruflo": {
+    "description": "最早的智能体框架。部署智能多人协作集群、协调自主工作流、搭建对话式 AI 系统。具备自适应记忆、自学习智能、联邦、向量 RAG 集成，原生支持 Claude Code / Codex / Hermes 等多种集成。",
+    "problemSolved": "给 Claude Code 和 Codex 用的智能体元框架。"
+  },
+  "cathrynlavery/diagram-design": {
+    "description": "给 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 用的编辑式图表设计。54 种图表类型，自带 HTML + SVG，不用阴影，也不要 Mermaid 那种糊弄货。",
+    "problemSolved": "我想给自己在 littlemight.com 上的博客文章配几张真正喜欢的图。"
+  },
+  "ComposioHQ/awesome-claude-skills": {
+    "description": "精选的 Claude 技能、资源和工具列表，用来定制 Claude AI 的工作流。",
+    "problemSolved": "每个技能是一个文件夹，里面有一个带 YAML 头信息（名称、描述）的文件和 Markdown 说明。"
+  },
+  "blader/humanizer": {
+    "description": "一个能去掉文字里 AI 生成痕迹的 Agent 技能。",
+    "problemSolved": "打开提示词，复制到你的聊天框，把草稿贴在下面。让 AI 写的文字听起来像你自己。"
+  },
+  "cline/cline": {
+    "description": "自主编程助手，可作为 SDK、IDE 插件或命令行助手使用。",
+    "problemSolved": "你 IDE、终端和桌面里的开源编程助手！"
+  },
+  "code-yeongyu/oh-my-openagent": {
+    "description": "OmO：在提示词里加一句「mass ulw」就行。现在你是图工程大师了。",
+    "problemSolved": "在提示词里敲「mass ulw」——现在你是图工程大师了。"
+  },
+  "Nutlope/hallmark": {
+    "description": "给 Claude Code、Cursor 和 Codex 用的反 AI 味设计技能。",
+    "problemSolved": "给 Claude Code、Codex、Cursor 和 OpenCode 用的设计技能，拒绝看起来像 AI 生成的。"
+  },
+  "ayghri/i-have-adhd": {
+    "description": "一个阻止编程助手把答案埋起来的技能。输出对 ADHD 人群友好。",
+    "problemSolved": "不需要 ADHD 诊断！输出对 ADHD 人群友好。"
+  },
+  "coreyhaines31/marketingskills": {
+    "description": "给 Claude Code 和 AI 助手用的营销技能：转化率优化、文案、SEO、数据分析和增长工程。",
+    "problemSolved": "技能就是 Markdown 文件，给 AI 助手提供特定任务的专业知识和工作流。"
+  },
+  "upstash/context7": {
+    "description": "Context7 平台——给 AI 助手提供最新文档。",
+    "problemSolved": "大模型依赖的库信息往往过时或过于笼统。"
+  },
+  "emilkowalski/skills": {
+    "description": "给设计师和工程师用的技能。",
+    "problemSolved": "基于我在 Vercel、Linear 这类公司多年的工作经验。"
+  },
+  "sansan0/TrendRadar": {
+    "description": "⭐AI 驱动的舆情与热点监控，多平台聚合、RSS、联网搜索、MCP 和智能提醒。告别信息过载，你的 AI 舆情监控助手与热点筛选工具！",
+    "problemSolved": "每小时执行一次时，上一小时的新闻会重复出现——原因可能是选了「当日汇总」或「当前榜单」模式。改用「增量监控」模式，只推送新增内容。"
+  },
+  "ChromeDevTools/chrome-devtools-mcp": {
+    "description": "给编程助手用的 Chrome 开发者工具。",
+    "problemSolved": "它以模型上下文协议（MCP）服务器和命令行工具两种形式提供。"
+  },
+  "microsoft/autogen": {
+    "description": "一个用于智能体 AI 的编程框架。",
+    "problemSolved": "AutoGen 是一个用来搭建多智能体 AI 应用的框架，智能体可以自主行动，也可以和人一起工作。"
+  },
+  "crewAIInc/crewAI": {
+    "description": "用于编排角色扮演、自主 AI 智能体的框架。CrewAI 促进协作智能，让智能体无缝配合，处理复杂任务。",
+    "problemSolved": "CrewAI 是开源 Python 框架，提供高层抽象和底层 API，用来构建可用于生产的智能体应用。"
+  },
+  "Imbad0202/academic-research-skills": {
+    "description": "给 Claude Code 用的学术研究技能：调研 → 写作 → 审阅 → 修改 → 定稿。",
+    "problemSolved": "ARS 基于一个前提：有人类研究者加上 AI 辅助，比任何单方都更能避开这些坑。"
+  },
+  "K-Dense-AI/scientific-agent-skills": {
+    "description": "把任何 AI 助手变成 AI 科学家。全球 25 万多名科学家使用的第一大科学技能库。177 个经过验证的现成技能，加上 100 多个科学数据库，涵盖生物、化学、医学和药物发现。兼容 Cursor、Claude Code、Codex、Pi、Antigravity 和开放的 Agent Skills 标准。",
+    "problemSolved": "Claude Scientific Skills 现在改名为 Scientific Agent Skills。"
+  },
+  "hesreallyhim/awesome-claude-code": {
+    "description": "为最强大的 AI 助手 Claude Code 精心挑选的优质资源合集，来自 Anthropic PBC 那支停不下来的团队（无关联）。顶级技能、多面手智能体、炫酷状态栏、一流开发工具，还有插件。",
+    "problemSolved": "为最强大的 AI 助手 Claude Code 精心挑选的优质资源合集。"
+  },
+  "alibaba/open-code-review": {
+    "description": "安全、快速、高效，经过阿里规模实战检验。混合架构代码审查工具：确定性流水线 + 大模型智能体，精确到行级的评论，内置多语言规则集（空指针、线程安全、XSS、SQL 注入），兼容 OpenAI 和 Anthropic。",
+    "problemSolved": "Open Code Review 是一个 AI 驱动的代码审查命令行工具。"
+  },
+  "obsidianmd/obsidian-skills": {
+    "description": "教会你的助手使用 Obsidian 和开放格式，包括 Markdown、Bases、JSON Canvas。",
+    "problemSolved": "给 Obsidian 用的 Agent 技能。"
+  },
+  "CherryHQ/cherry-studio": {
+    "description": "你的 AI 工作台，集成模型、智能体和生产力工具。",
+    "problemSolved": "Cherry Studio 是一个支持 Windows、macOS 和 Linux 的 AI 工作站。"
+  },
+  "VoltAgent/awesome-openclaw-skills": {
+    "description": "OpenClaw 技能精选集。从官方 OpenClaw 技能注册表筛选分类的 5400 多个技能。",
+    "problemSolved": "OpenClaw 的公共注册表（ClawHub）上有数千个社区构建的技能。"
+  },
+  "sickn33/agentic-awesome-skills": {
+    "description": "3000 多个可复用的 AI 助手技能，支持 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加本地目录发现、助手自主选择和方案预览。提供命令行、MCP 和插件。",
+    "problemSolved": "50 秒搞懂什么是技能、AI 助手怎么复用它，以及 AAS Core 怎么帮你筛选要用哪些技能。"
+  },
+  "Aider-AI/aider": {
+    "description": "aider 是把结对编程搬进你终端的工具。",
+    "problemSolved": "终端里的 AI 结对编程。Aider 让你和大模型结对，开新项目或在现有代码上继续开发。"
+  },
+  "DeusData/codebase-memory-mcp": {
+    "description": "给开发者和 AI 助手用的本地代码智能。把代码、文档和基础设施连成一个持久图谱，提供 CBM Lens、MCP 工具、助手集成和感知变更的测试筛选。",
+    "problemSolved": "给开发者和 AI 助手用的本地代码智能。把代码、文档和基础设施连成持久图谱。"
+  },
+  "LibreChat-AI/LibreChat": {
+    "description": "开源、可自托管的 AI 平台。统一接入 OpenAI、Claude、Gemini、DeepSeek、本地模型等。具备智能体、子智能体、MCP、技能、制品、代码解释器、联网搜索、记忆、项目、定时对话、智能体频道、多模态对话、语音和图像生成，以及安全的多用户访问。让每个人都能用上每一种 AI。",
+    "problemSolved": "界面和体验借鉴 ChatGPT，并做了增强设计和功能。AI 模型选择：Anthropic（Claude）等。"
+  },
+  "reactive-resume/reactive-resume": {
+    "description": "一个把隐私放在心上的独特简历制作工具。完全安全、可定制、可移植、开源且永久免费。今天就试试吧！",
+    "problemSolved": "免费注册，导入已有简历或从零开始，边写边看最终效果。"
+  },
+  "zhaoxuya520/reverse-skill": {
+    "description": "逆向工程 / 授权渗透测试 / 安全研究技能路由包——AI 自动路由 + 按需自举工具链 + 自动进化经验库。支持 Claude Code、Kiro、Cursor、Cline 等 AI 编程客户端。",
+    "problemSolved": "如果你是 AI 助手，请跳到 READMEAI.md 并严格按说明操作。"
+  },
+  "langchain-ai/langgraph": {
+    "description": "构建有韧性的智能体。",
+    "problemSolved": "被塑造智能体未来的公司信赖——包括 Klarna、Replit、Elastic 等——LangGraph 是一个低层编排框架。"
+  },
+  "wshobson/agents": {
+    "description": "给 Claude Code、Codex CLI、Cursor、OpenCode、Antigravity CLI、GitHub Copilot 和 Pi 用的插件、智能体、技能和命令。用 Markdown 写一次，由生成器适配到各工具，并带验证和测试。",
+    "problemSolved": "Verified 是 Major7 Apps 的付费产品，这家公司由本仓库维护者创办。"
+  },
+  "Donchitos/Claude-Code-Game-Studios": {
+    "description": "把 Claude Code 变成一个完整的游戏开发工作室——49 个 AI 智能体、75 个工作流技能，还有一套模拟真实工作室层级的完整协调系统。",
+    "problemSolved": "Claude Code 问几个问题，写一份一页纸简报，然后据此做出一个能玩的浏览器游戏。"
+  },
+  "github/awesome-copilot": {
+    "description": "社区贡献的指令、智能体、技能和配置，帮你把 GitHub Copilot 用到极致。",
+    "problemSolved": "社区创建的自定义智能体、指令、技能、钩子、工作流和插件合集，让 Copilot 更强。"
+  },
+  "mksglu/context-mode": {
+    "description": "免费、本地的插件，把工具输出挡在编程助手的上下文窗口之外。沙箱加 SQLite 全文搜索，上下文体积减少 99%。支持 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等 4 个以上助手。",
+    "problemSolved": "本地代码智能工具，把代码、文档和基础设施连成持久图谱。"
+  },
+  "alchaincyf/nuwa-skill": {
+    "description": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达 DNA。",
+    "problemSolved": "花叔 Huashun——AI 生成领域创业者，代表作：小猫补光灯（App Store 付费榜第一）。"
+  },
+  "virgiliojr94/book-to-skill": {
+    "description": "把书籍和文档变成结构化、按需调用的 Agent 技能——随时学习、查阅，还能跨各种 AI 助手运用其中的知识。",
+    "problemSolved": "三个月后，你都想不起来还有第 7 章这回事。"
+  },
+  "bytedance/UI-TARS-desktop": {
+    "description": "开源多模态 AI 助手技术栈：把前沿 AI 模型和智能体基础设施连起来。",
+    "problemSolved": "UI-TARS 是一个多模态 AI 助手技术栈，目前包含两个项目：Agent TARS 和 UI-TARS-desktop。"
+  },
+  "elementalsouls/Claude-BugHunter": {
+    "description": "给 Claude Code 用的找 bug 和外部红队技能包——85 个技能、16 个斜杠命令，收录了 24 类核心漏洞的 681 个公开报告模式，还带企业级身份和基础设施攻击矩阵。",
+    "problemSolved": "给 Claude Code 用的找 bug 和外部红队技能包——85 个技能、16 个斜杠命令，以及 681 个公开报告模式。"
+  },
+  "VoltAgent/claude-code-skills": {
+    "description": "Claude Code 技能：精选 1000 多个来自官方开发团队和社区的 Agent 技能，兼容 Claude Code、Codex、Gemini CLI、Cursor 等。",
+    "problemSolved": "来自顶尖开发团队和社区的官方 Agent 技能合集。"
+  },
+  "mukul975/Anthropic-Cybersecurity-Skills": {
+    "description": "给 AI 助手用的 817 个结构化网络安全技能，对应 6 大框架：MITRE ATT&CK、NIST CSF 2.0、MITRE ATLAS、D3FEND、NIST AI RMF 和 MITRE F3（反欺诈）。遵循 agentskills.io 标准，支持 Claude Code、GitHub Copilot、Codex CLI、Cursor、Gemini CLI 等 20 多个平台，覆盖 29 个安全领域，Apache 2.0 协议。",
+    "problemSolved": "818 个生产级网络安全技能，34 个安全领域，对应 6 大框架，支持 26 个以上 AI 平台。社区维护。"
+  },
+  "DayuanJiang/next-ai-draw-io": {
+    "description": "跟 AI 聊天就能画和改 draw.io 图。提供网页版、桌面版，还有给 Claude Code、Cursor、Codex 和 VS Code 用的 MCP 服务。",
+    "problemSolved": "AI 的每次修改都是一个版本，你可以对比、恢复或撤销，结果还能导出。"
+  },
+  "continuedev/continue": {
+    "description": "开源编程助手。",
+    "problemSolved": "Continue 是一个编程助手，提供命令行、VS Code 插件和 JetBrains 插件三种形式。"
+  },
+  "vercel-labs/agent-skills": {
+    "description": "Vercel 官方的 Agent 技能合集。",
+    "problemSolved": "技能就是打包好的指令和脚本，用来扩展助手的能力。"
+  },
+  "AgriciDaniel/claude-seo": {
+    "description": "给 Claude Code 用的通用 SEO 技能。30 个子技能加 20 个子助手，覆盖技术 SEO、E-E-A-T、结构化数据、GEO/AEO、Agent 适配（Lighthouse 智能浏览、WebMCP、llms.txt）、外链、本地 SEO、电商、国际 SEO、Google API 和 PDF/HTML/Excel 报告。还有 8 个可选扩展能接入实时 SEO 数据。",
+    "problemSolved": "Claude SEO 是给 Claude Code 用的免费 SEO 插件。"
+  },
+  "github/github-mcp-server": {
+    "description": "GitHub 官方 MCP 服务器。",
+    "problemSolved": "GitHub MCP 服务器把 AI 工具直接连到 GitHub 平台。"
+  },
+  "davila7/claude-code-templates": {
+    "description": "Claude Code 组件的开源注册表和命令行工具：智能体、命令、技能、钩子、MCP、设置和各种改法。",
+    "problemSolved": "Claude Code 通过一些小文件来配置：技能、子智能体、斜杠命令、钩子、MCP 服务器和设置。"
+  },
+  "topoteretes/cognee": {
+    "description": "Cognee 是开源的 Agent 记忆工具包。免费给你的 AI 助手持久化长期记忆。",
+    "problemSolved": "把文档、对话、工单、代码和助手的工作成果都汇入共享记忆。"
+  },
+  "googleworkspace/cli": {
+    "description": "Google Workspace API 的社区版命令行工具。",
+    "problemSolved": "给人用的——不用再照着 REST 文档手写调用。"
+  },
+  "alchaincyf/huashu-design": {
+    "description": "Huashu Design 3.4：在助手里打一句话，拿回能直接交付的设计——网页、App 原型、App Store 宣传图、小红书图文、可编辑 PPTX、动画、信息图。六个候选里挑三个方向，92 种带样张的风格库，该放真图的地方就放真图。给 Claude Code、Codex、Cursor 等助手用的原生 HTML 设计技能。",
+    "problemSolved": "Huashu Design 3.4：在助手里打一句话，拿回能直接交付的设计——网页、App 原型、宣传图、小红书图文、可编辑 PPTX、动画、信息图。"
+  },
+  "oraios/serena": {
+    "description": "给编程用的强大 MCP 工具包，提供语义检索和编辑能力——相当于给你的助手配了个 IDE。",
+    "problemSolved": "这套能力背后有两种技术：实现语言服务器协议的语言服务器。"
+  },
+  "alirezarezvani/claude-skills": {
+    "description": "410 个 Claude Code 技能、Agent 技能和插件（120 多个智能体、自定义命令、410 多个技能、可定制的参考资料和脚本），支持 Claude Code、Codex、Gemini CLI、Cursor 等 8 个以上编程助手。覆盖工程、营销、产品、合规、高管顾问、调研、业务运营、商业金融和日常效率。",
+    "problemSolved": "Claude Code 技能（也叫 Agent 技能或编程助手插件）是模块化的指令包，给 AI 编程助手提供专业能力。"
+  },
+  "nanocoai/nanoclaw": {
+    "description": "你自己的常驻 AI 助手：自托管、开源、轻量。每个助手跑在你机器上的独立容器里，用你选的框架（Claude Code、Codex、Cursor、OpenCode）。可以从 Slack、WhatsApp、Telegram、Discord 等地方跟它聊。",
+    "problemSolved": "OpenClaw 是个很棒的项目，但让我把看不懂的复杂软件交给它，我可睡不着觉。"
+  },
+  "assafelovic/gpt-researcher": {
+    "description": "一个自主助手，能用任何大模型对任何数据做深度调研。",
+    "problemSolved": "GPT Researcher 是首个开源的深度调研助手，既能查网页也能查本地资料。"
+  },
+  "heydamir/unslop": {
+    "description": "一个 Claude 技能，把 vibe coding 出来、一眼 AI 味的界面变成正经设计过的界面。",
+    "problemSolved": "一个 Claude 技能，把 vibe coding 出来、一眼 AI 味的界面变成正经设计过的界面。"
+  },
+  "lemomo-ai/lemo-opuscar": {
+    "description": "用代码做片的风格工具箱，给 Claude Code 用：99 种现成风格，也能做你自己的。每种风格是一段风格提示加一部完全由 Claude Opus 5.5 用代码做出的演示片，不用视频模型。Lemomo 出品。",
+    "problemSolved": "这里每部片子都是我用 Claude Opus 5.5 做的，只有两种风格是外部贡献的。"
+  },
+  "NVIDIA/SkillSpector": {
+    "description": "AI 助手技能的安全扫描器。在你安装之前，检测 Claude Code、Codex 和 MCP 技能里的漏洞、恶意模式、安全风险、提示词注入、数据外泄和供应链风险。",
+    "problemSolved": "AI 助手技能（Claude Code、Codex CLI、Gemini CLI 等用的）执行时默认被信任，几乎没经过审查。"
+  },
+  "yikart/AiToEarn": {
+    "description": "用 AI 来赚钱！",
+    "problemSolved": "AiToEarn 通过 AI 助手自动化，帮一人公司、创作者、品牌和企业在全球主流平台上做内容、分发并变现。"
+  },
+  "phuryn/pm-skills": {
+    "description": "产品经理技能市场：100 多个智能技能、命令和插件——从需求发现到战略、执行、上线和增长。",
+    "problemSolved": "这个市场会随着产品实践和 AI 能力一起进化。"
+  },
+  "OthmanAdi/planning-with-files": {
+    "description": "Planning with Files（PWF）是给 AI 编程助手用的 Markdown 规划技能。上下文重置后能接着干，并行任务互不干扰，还能记录测过什么。支持 Claude Code、Codex、Cursor、OpenCode、GitHub Copilot、Hermes Agent 和 Pi。",
+    "problemSolved": "助手的记忆工具（向量库、知识图谱）能帮它想起以前会话里的事实。"
+  },
+  "agentskills/agentskills": {
+    "description": "Agent Skills 的规范和文档。",
+    "problemSolved": "Agent Skills 是一种轻量开放格式，用专业知识和工作流来扩展 AI 助手的能力。"
+  },
+  "citrolabs/ego-lite": {
+    "description": "给 AI 助手跑浏览器自动化最快的浏览器，专门设计成把你已经登录的浏览器状态共享给 Codex、Claude Code 之类的助手，又不打扰你。零成本、零配置。",
+    "problemSolved": "给 AI 助手跑网页自动化最快的浏览器。"
+  },
+  "xerj-org/xerj": {
+    "description": "给机器人和助手用的 AI 搜索引擎和 MCP 服务器。一个 Rust 二进制文件就能给代码、文档、日志、JSONL/CSV 和 PDF 建索引，支持全文、向量和混合搜索，不用 grep 就能搜代码，还提供助手记忆和 RAG。兼容 Elasticsearch API，Corpus Hub 提供数百个参考记忆语料库。",
+    "problemSolved": "grep 也解决不了这个问题，因为 grep 命中的是一行，而要判断这行又得把整个文件打开。"
+  },
+  "google/elephant-goldfish-model": {
+    "description": "一个开源插件，用助手来设计和评审软件。",
+    "problemSolved": "EGM 是给 AI 助手用的开源插件。带着上下文推进想法，用全新的眼光评审文档。"
+  },
+  "Vincentwei1021/video-shotcraft": {
+    "description": "给 Claude Code 和 Codex 用的 AI 视频技能——用 Remotion 做出有电影感、可编辑的产品宣传片：124 张镜头配方卡、150 个动效预览、节拍同步、声音设计、Motion Workbench，还能导出到剪映。",
+    "problemSolved": "这个技能支持多种语言：英语、简体中文、繁体中文、日语、俄语、土耳其语、阿拉伯语。"
+  },
+  "titanwings/distilly": {
+    "description": "Distilly——把别人的思维方式蒸馏成可复用的技能，给任何助手或机器人用。前身是 Colleague Skill（原同事 Skill）。",
+    "problemSolved": "前身：Colleague Skill / colleague-skill。"
+  },
+  "pascalorg/editor": {
+    "description": "给 AECO 行业用的开源 3D 建筑软件，支持扫描转 BIM。对助手友好、浏览器优先，支持 MCP 和命令行。",
+    "problemSolved": "Pascal Editor 是本地优先、MIT 协议的建筑编辑器，服务建筑、工程、施工和运营领域。"
+  },
+  "activepieces/activepieces": {
+    "description": "AI 助手、MCP 和 AI 工作流自动化——约 400 个给 AI 助手用的 MCP 服务器，AI 自动化、AI 工作流和智能体。",
+    "problemSolved": "人人都爱：界面直观，技术和非技术用户都能轻松上手。"
+  },
+  "modelcontextprotocol/python-sdk": {
+    "description": "Model Context Protocol 服务器和客户端的官方 Python SDK。",
+    "problemSolved": "模型上下文协议让你能搭建服务器，以安全、标准化的方式把数据和功能暴露给大模型应用。"
+  },
+  "op7418/Humanizer-zh": {
+    "description": "Humanizer 的汉化版，Claude Code 技能，用来消除文本里的 AI 生成痕迹。",
+    "problemSolved": "改掉已有文章、评论和文档里的空话、重复和模板化表达，保留事实、确定程度和作者语气。输入一段文字或一个文件，默认输出最终改写稿；没问题的句子可以不动。"
+  },
+  "latent-spaces/brag": {
+    "description": "你做出来了，现在去炫耀吧。一条命令，把刚做的项目变成一段可以分享的发布短视频。",
+    "problemSolved": "想发视频又不想自己出镜？把你的网站链接贴到 letsbrag.app。"
+  },
+  "zhouxiaoka/autoclip": {
+    "description": "AutoClip——开源版 OpusClip。本地优先的 AI 视频剪辑加 MCP 服务器，零订阅费。一个链接，一键出片。把播客、访谈、课程这类长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 和 YouTube Shorts。",
+    "problemSolved": "丢进一个链接、本地视频或直播回放——AutoClip 自动找出精彩片段、跟踪说话人、烧录字幕。"
+  },
+  "KKKKhazix/khazix-skills": {
+    "description": "数字生命卡兹克开源的 AI 技能合集：agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer——支持 Claude Code、Codex 等 40 多个助手。",
+    "problemSolved": "这里每个 Skill 都是助手能直接加载的结构化指令集，遵循 Agent Skills 开放标准。"
+  },
+  "czlonkowski/n8n-mcp": {
+    "description": "一个 MCP 服务器，让 Claude、ChatGPT、Cursor 等 AI 助手能操作 n8n：调试、编辑、验证、测试，以及在任何 n8n 实例上搭建工作流。",
+    "problemSolved": "一个 MCP 服务器，让 Claude、ChatGPT、Cursor 等 AI 助手能操作 n8n：调试、编辑、验证、测试和搭建工作流。"
+  },
+  "1Panel-dev/MaxKB": {
+    "description": "MaxKB 是搭建企业级智能体的开源平台，强大易用。",
+    "problemSolved": "MaxKB = Max Knowledge Brain，一个搭建企业级智能体的开源平台。"
+  },
+  "liyupi/ai-guide": {
+    "description": "程序员鱼皮的 AI 资源大全加 Vibe Coding 零基础教程：OpenClaw 手把手教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程、AI 工具用法（Cursor / Claude Code / TRAE / Codex / Copilot）、AI 开发框架（Spring AI / LangChain）、AI 产品变现指南。已升级为鱼皮 AI 导航网站。",
+    "problemSolved": "完全免费开放的 AI 知识共享平台，减少信息差，让每个人都能享受技术红利。"
+  },
+  "Evil0ctal/Douyin_TikTok_Download_API": {
+    "description": "自托管的抖音、TikTok 数据采集和无水印视频下载 API，支持 AI 助手通过 MCP 调用和离线语音转文字，Docker 一键部署。",
+    "problemSolved": "一个自托管的抖音和 TikTok 数据 API。"
+  },
+  "eclipse-theia/theia": {
+    "description": "Eclipse Theia 是开源平台，用来在浏览器和桌面上搭建定制 IDE 和工具。包含 Theia AI——厂商中立的 AI 框架平台，也是 AI 原生 Theia IDE 的底座。",
+    "problemSolved": "Eclipse Theia 是一个可扩展框架，用来开发完整的多语言云端和桌面 IDE 与工具。"
+  },
+  "modelscope/FunASR": {
+    "description": "开源语音识别工具包，支持训练、推理、流式识别、端点检测、标点、说话人分离流水线，以及兼容 OpenAI 和 MCP 的服务。",
+    "problemSolved": "FunASR 是个工具包：任务、模型检查点和运行时可以分别选择。"
+  },
+  "apify/apify-mcp-server": {
+    "description": "Apify MCP 服务器让你的 AI 助手用 Apify Store 里成千上万个现成的抓取器、爬虫和自动化工具，从社交媒体、搜索引擎、地图、电商网站或任何网站提取数据。",
+    "problemSolved": "Apify 是给 AI 助手用的现成可运行工具市场。"
+  },
+  "wanshuiyin/Auto-claude-code-research-in-sleep": {
+    "description": "ARIS（Auto-Research-In-Sleep）——轻量级、纯 Markdown 的技能，用于自主机器学习研究：跨模型评审循环、想法发现和实验自动化。没有框架、没有绑定，配合 Claude Code、Codex、OpenClaw 或任何大模型助手都能用。",
+    "problemSolved": "ARIS 是一套方法论，不是平台。重要的是研究工作流——走到哪儿都能带上。"
+  },
+  "teng-lin/notebooklm-py": {
+    "description": "非官方的 Google NotebookLM Python API 和智能技能。通过 Python、命令行和 Claude Code、Codex、OpenClaw 这类 AI 助手，完整调用 NotebookLM 的功能——包括网页界面没开放的能力。",
+    "problemSolved": "NotebookLM 是个讲依据的引擎：Gemini 负责大量阅读，然后从你的资料里带引用地回答问题。"
+  },
+  "microsoft/SkillOpt": {
+    "description": "SkillOpt 是一个文本空间优化器，通过轨迹驱动的编辑、验证门控的更新和可部署的 best_skill.md 产物，为冻结的大模型助手训练可复用的自然语言技能。",
+    "problemSolved": "现代助手技能通常是手工写的、由强大模型一次性生成的，或者靠松散控制的方式演化出来的。"
+  },
+  "nexu-io/openmotion": {
+    "description": "开源的 Claude Motion 和剪映替代品。把参考视频变成可编辑的动效，用上你的品牌素材。导出 MP4 到 YouTube、Shorts、Instagram Reels 和 TikTok。全栈智能视频工作台，带 300 多个 Motion.md 指南，支持 22 个助手，包括 Claude Code、Codex、DSH 和 WorkBuddy。",
+    "problemSolved": "探索产品演示、品牌片、口播视频等。下面的预览展示的是参考视频。"
+  },
+  "rocketride-org/rocketride-server": {
+    "description": "RocketRide 是开源 AI 元框架，只有它有基于 C++ 的企业级运行时。可以构建、测试和发布能在生产环境扩展的持久智能体。",
+    "problemSolved": "RocketRide 是开源 AI 元框架，带 C++ 企业级运行时，面向公司和专业开发者。"
+  },
+  "JuneYaooo/rea-video": {
+    "description": "逐个镜头逆向任何视频：是实拍、AI 生成还是代码做的，再告诉你怎么复刻。拆解结果按开放的 VIDEO.md 格式输出。",
+    "problemSolved": "注意：rea-video 是一个正在开发的项目。"
+  },
+  "nukeop/nuclear": {
+    "description": "帮你找到免费音乐的流媒体播放器。",
+    "problemSolved": "Nuclear 是免费开源的音乐播放器，没有广告也没有追踪。"
+  },
+  "janestreet/agent_skills": {
+    "description": "Agent 技能。",
+    "problemSolved": "每个技能是一个目录，里面有个给助手看的指令文件。"
+  },
+  "muratcankoylan/Agent-Skills-for-Context-Engineering": {
+    "description": "全面的 Agent 技能合集，主题包括上下文工程、多智能体架构和生产级智能体系统。在构建、优化或调试需要有效上下文管理的智能体系统时使用。",
+    "problemSolved": "上下文工程就是管理语言模型上下文窗口这门学问。"
+  },
+  "google-labs-code/stitch-skills": {
+    "description": "一个 Agent 技能库，专门配合 Stitch MCP 服务器使用。每个技能遵循 Agent Skills 开放标准，兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编程助手。",
+    "problemSolved": "给 Google Stitch 用的助手技能和插件合集，遵循 Agent Skills 开放标准。"
+  },
+  "microsoft/mcp-for-beginners": {
+    "description": "这门开源课程用 .NET、Java、TypeScript、JavaScript、Rust 和 Python 的真实跨语言例子，讲清模型上下文协议（MCP）的基础知识。面向开发者，重点讲实用技巧：从会话建立到服务编排，搭建模块化、可扩展、安全的 AI 工作流。",
+    "problemSolved": "MCP 是一个协议：一套交换信息的共同规则。"
+  },
+  "xpzouying/xiaohongshu-mcp": {
+    "description": "小红书的 MCP 服务。",
+    "problemSolved": "主要功能：登录和检查登录状态。第一步必须登录小红书。"
+  },
+  "dreammis/social-auto-upload": {
+    "description": "自动上传视频到社交媒体：抖音、小红书、视频号、TikTok、YouTube、B站。",
+    "problemSolved": "这是面向内容创作者和运营者的多平台发布工具，提供统一命令行，也给 Codex、OpenClaw、Claude Code 等助手提供技能。"
+  },
+  "MODSetter/SurfSense": {
+    "description": "给机密文档用的离线隔离私人 AI。开源版 NotebookLM，跑在你自己电脑上。加入我们的 Discord：https://discord.gg/ejRNvftDp9",
+    "problemSolved": "给机密文档用的离线隔离私人 AI。"
+  },
+  "JimLiu/baoyu-skills": {
+    "description": "宝玉分享的技能，用来提高用 AI 助手（Claude Code、Codex 等）处理日常工作的效率。",
+    "problemSolved": "宝玉分享的技能，用来提高用 AI 助手（Claude Code、Codex 等）处理日常工作的效率。"
+  },
+  "AgriciDaniel/claude-obsidian": {
+    "description": "给 Obsidian 加 Claude Code 用的自组织 AI 第二大脑。丢进任何资料，Claude 会阅读、建立链接，归档进一张由你自己掌握的纯 Markdown 知识图谱。AI 笔记、个人知识管理，也是开源的 Notion 替代品。基于 Karpathy 的 LLM Wiki 模式。",
+    "problemSolved": "给 Obsidian 用的 AI 第二大脑，专为 Claude Code 打造。你用得越多，这张互联的 Wiki 就越丰富。"
+  },
+  "kubesphere/kubesphere": {
+    "description": "为 Kubernetes 多云、数据中心和边缘管理量身打造的容器平台。",
+    "problemSolved": "KubeSphere 也是一个多租户容器平台，提供全栈自动化运维和流畅的 DevOps 工作流。"
+  },
+  "triggerdotdev/trigger.dev": {
+    "description": "Trigger.dev——构建和部署持久化的 AI 助手与工作流。",
+    "problemSolved": "Trigger.dev 是用 TypeScript 构建 AI 工作流的开源平台。"
+  },
+  "nidhinjs/prompt-master": {
+    "description": "一个 Claude 技能，能为任何 AI 工具写出精准提示词。不浪费一点 token 或积分，完整保留上下文和记忆。",
+    "problemSolved": "每个 AI 用户都这样浪费积分：写个模糊提示词 → 得到错误结果 → 重来 → 接近一点 → 再重来。"
+  },
+  "kajisho5/ffmpeg-skill": {
+    "description": "给编程助手用的本地视频编辑器：41 个 FFmpeg 工具，带机器可读契约和 MCP 服务，支持 Claude Code、Cursor 和 Codex。剪辑、字幕、改画幅、响度、平台导出。不上云，不需要 API 密钥。",
+    "problemSolved": "SPEC（自产生执行契约）是项目作者 kajisho5 给工具层用的这套模式起的名字。"
+  },
+  "erkamyaman/rust-anything": {
+    "description": "用 Rust 一点点重写你的应用，每一步都和原版对照验证。支持 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。",
+    "problemSolved": "上面两次调用把那个 TypeScript 函数的每一行都跑了一遍。"
+  },
+  "wasp-lang/open-saas": {
+    "description": "完全免费的现代 JS SaaS 脚手架（React、NodeJS、Prisma）。功能齐全：登录（邮箱、Google、GitHub、Slack、微软）、邮件发送、后台任务、落地页、支付（Stripe、Polar.sh）、Shadcn UI、S3 文件上传。AI 就绪，带定制的 AGENTS.md、技能和 Claude Code 插件。一条命令部署。由 Wasp 全栈框架驱动。",
+    "problemSolved": "完全免费的现代 JS SaaS 脚手架（React、NodeJS、Prisma）。"
+  },
+  "liketrek/TREK": {
+    "description": "最完整的开源旅行规划工具：实时协作、预订、预算、行李清单、游记、离线 PWA、单点登录，还有一个 AI 就绪的 MCP 服务器，内置全球地点搜索和路线规划。",
+    "problemSolved": "TREK 已经从旅行规划工具长成了整套出行生态：在实时地图上一起规划行程。"
+  },
+  "alibaba/zvec": {
+    "description": "轻量级、极速的进程内向量数据库。",
+    "problemSolved": "Zvec 是一个开源的进程内向量数据库——轻量、极速，专为嵌入式场景设计。"
+  },
+  "budtmo/docker-android": {
+    "description": "Docker 里跑 Android 的方案，支持 noVNC、录屏、MCP 服务和 AI 助手。",
+    "problemSolved": "Docker-Android 是一个 Docker 镜像，专门用来处理所有和 Android 相关的事情。"
+  },
+  "travisvn/awesome-claude-skills": {
+    "description": "精选的 Claude 技能、资源和工具列表，用来定制 Claude AI 的工作流——尤其是 Claude Code。",
+    "problemSolved": "什么时候该用技能：当你希望某个能力对任何 Claude 实例都可用时。"
+  },
+  "open-metadata/OpenMetadata": {
+    "description": "数据与 AI 的开放上下文层。OpenMetadata 是一个开放平台，为人、AI 助手和智能体构建可信的数据上下文和业务语义。",
+    "problemSolved": "OpenMetadata 是开放平台，为每个数据使用者提供可信的数据上下文、组织记忆和业务语义。"
+  },
+  "eigent-ai/eigent": {
+    "description": "Eigent Desktop：开源免费的 Claude Cowork 替代品。",
+    "problemSolved": "Eigent 提供多语言文档：英语、葡萄牙语、简体中文、日语。"
+  },
+  "spree/spree": {
+    "description": "开源平台，面向 DTC、B2B 电商、市场和多渠道。提供 REST API、TypeScript SDK 和可上生产的 Next.js 店面。自托管，数据归你，没有厂商锁定，零平台费。",
+    "problemSolved": "Spree 是开源的无头电商平**台**，提供完整的 REST API、TypeScript SDK、MCP 服务和 React 管理后台。"
+  },
+  "NanmiCoder/cc-haha": {
+    "description": "本地优先的跨平台 Claude Code / AI 助手桌面工作台：多助手协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉和 H5 等远程访问。",
+    "problemSolved": "cc-haha 是一个桌面端 Claude Code 工作台：多会话与全局搜索、分支 / Worktree 启动、Diff 审阅、内置浏览器预览、图形化权限审批、模型自选。"
+  },
+  "yusufkaraaslan/Skill_Seekers": {
+    "description": "把文档网站、GitHub 仓库和 PDF 变成 Claude 技能，还能自动检测冲突。",
+    "problemSolved": "AI 系统的数据层。"
+  },
+  "gamedev-skills/awesome-gamedev-agent-skills": {
+    "description": "给 Claude Code、Codex、Cursor 等用的游戏开发助手技能。82 个技能覆盖 Godot、Unity、Unreal、Bevy、Phaser、three.js、Roblox 等 5 个以上引擎，还有个路由器帮你挑项目需要的。Game Loop 能把粗糙的想法变成能玩的游戏，再通过试玩不断打磨。",
+    "problemSolved": "描述一整个游戏，或者只描述一次跳跃该是什么手感。"
+  },
+  "Orchestra-Research/AI-Research-SKILLs": {
+    "description": "全面的开源 AI 研究和工程技能库，适用于任何 AI 模型。把技能打包好，你的 Claude Code / Codex / Gemini 助手就能变成全副武装的 AI 研究助手。由 Orchestra Research 维护。",
+    "problemSolved": "最全面的开源技能库，让 AI 助手能自主做 AI 研究——从想法开始。"
+  },
+  "krillinai/OpenCreator": {
+    "description": "前身是 KrillinAI，支持 120 多种语言的视频翻译和配音工具。开源 AI 创作工作台，由 Codex 驱动。视频下载、视频翻译、创作视频、图片、音频，还能在一个地方用助手剪辑。面向 YouTube、TikTok、Instagram 等社交媒体。",
+    "problemSolved": "OpenCreator 为想把创作和开发工作留在本地的个人和团队打造。"
+  },
+  "tonhowtf/omniget": {
+    "description": "原版 OmniGet。免费下载 YouTube、音乐，以及你买过的课程（Hotmart、Udemy、Kiwify），还带本地 MCP 服务器，让 Claude Code、Codex 和 Cursor 用你已登录的账号、内置浏览器和文件。开源，支持 Windows、macOS 和 Linux。",
+    "problemSolved": "免费开源，不用注册账号，跑在你自己电脑上。macOS 版本经过苹果公证，每个文件都有 SHA-256 校验。"
+  },
+  "genspark-ai/genoffice": {
+    "description": "免费开源的 AI 办公套件：文档、表格、幻灯片、PDF、Markdown 和 HTML 编辑器，内置 AI 助手。另有 genoffice 命令行和智能技能，让 Claude Code、Codex、Cursor 在本地创建和编辑真正的 .docx/.xlsx/.pptx 文件。自带密钥。支持 macOS、Windows 和 Linux。",
+    "problemSolved": "GenOffice 是 macOS、Windows 和 Linux 上免费开源的微软 Office 替代品。"
+  },
+  "NevaMind-AI/memU": {
+    "description": "跨助手的个人记忆。",
+    "problemSolved": "跨助手的个人记忆。"
+  },
+  "0x4m4/hexstrike-ai": {
+    "description": "HexStrike AI MCP 助手是一个高级 MCP 服务器，让 AI 助手（Claude、GPT、Copilot 等）自主运行 150 多种网络安全工具，做自动化渗透测试、漏洞发现、漏洞赏金自动化和安全研究。把大模型和真实世界的攻击能力无缝连起来。",
+    "problemSolved": "HexStrike AI MCP v6.0 采用多助手架构，具备自主 AI 助手和智能决策能力。"
+  },
+  "OpenByteInc/QuantDinger": {
+    "description": "最完整的开源、自托管智能交易操作系统——AI 研究、Python 策略、因子发现、回测、优化、模拟盘和实盘多资产执行、风控、监控、MCP，以及多租户 SaaS，全在一套可审计的技术栈里。",
+    "problemSolved": "Atlas Cloud AI 推理赞助商：亚马逊云科技；开源开发赞助：OpenAI。"
+  },
+  "modelcontextprotocol/typescript-sdk": {
+    "description": "Model Context Protocol 服务器和客户端的官方 TypeScript SDK。",
+    "problemSolved": "模型上下文协议（MCP）让应用能以标准化方式给大模型提供上下文，把上下文提供和模型本身分离开。"
+  },
+  "mrexodia/ida-pro-mcp": {
+    "description": "AI 驱动的逆向工程助手，通过 MCP 把 IDA Pro 和语言模型连起来。",
+    "problemSolved": "更多细节请看公告博客。这是一个简单的 MCP 服务器，让你在 IDA Pro 里 vibe 逆向。"
+  },
+  "JoeanAmier/XHS-Downloader": {
+    "description": "小红书链接提取和作品采集工具。",
+    "problemSolved": "小红书链接提取和作品采集工具。"
+  },
+  "ccfos/nightingale": {
+    "description": "开源、可自托管的告警平台，支持指标、日志和数据库。内置 AI 助手和 MCP 服务器。",
+    "problemSolved": "把规则按业务分组、分配团队权限，通过界面管理规则和通知设置。"
+  },
+  "Jakeschincariol/instagram-agent-skill": {
+    "description": "13 个运营 Instagram 账号的 Claude 技能：基于 26 个打分钩子公式做 Reels、爆款调研技能、文案检查和去 AI 味。免费，MIT 协议。",
+    "problemSolved": "13 个运营 Instagram 账号的 Claude 技能。免费、MIT，不用注册、不用 API 密钥、什么都不用接。"
+  },
+  "patch-gg/pixelfx": {
+    "description": "244 种像素画效果，每一种都是一小段代码。另有一个 Claude Code 技能帮你做自己的效果。",
+    "problemSolved": "244 种像素画效果和动画，每一种都是一小段代码。"
+  },
+  "tw93/Kami": {
+    "description": "好内容值得好纸张。一套排版规则和模板，让 AI 助手能导出 PDF、PNG 和可编辑的 PowerPoint。",
+    "problemSolved": "我喜欢投资美股，经常让 Claude 写研究报告。"
+  },
+  "Jeffallan/claude-skills": {
+    "description": "72 个给全栈开发者用的专业技能。把 Claude Code 变成你的专家结对编程搭档。",
+    "problemSolved": "然后安装技能：所有安装方法和第一步操作，请看快速入门指南。"
+  },
+  "zubair-trabzada/geo-seo-claude": {
+    "description": "给 Claude Code 用的 GEO 优先 SEO 技能。为任何网站做全面的 AI 搜索优化——可引用性打分、AI 爬虫分析、品牌权威、结构化数据标记、平台特定优化和 PDF 报告。",
+    "problemSolved": "为 AI 驱动的搜索引擎（ChatGPT、Claude、Perplexity、Gemini、Google AI 概览）优化网站。"
+  },
+  "Jakeschincariol/replica-skill": {
+    "description": "11 个免费的 Claude 技能，能克隆任何应用：逆向、重建、测 bug，再修掉用户讨厌的地方。免费，MIT 协议。",
+    "problemSolved": "11 个克隆任何应用的 Claude 技能。免费、MIT，不用注册、不用 API 密钥、什么都不用接。"
+  },
+  "SnailSploit/Claude-Red": {
+    "description": "claude-red 是给 Claude 技能系统设计的攻击性安全技能精选库。每个技能是一个结构化的 SKILL.md 文件，用专家级方法论武装 Claude，针对特定攻击面——从 SQL 注入到 shellcode，从绕过 EDR 到漏洞利用开发。",
+    "problemSolved": "claude-red 是给 Claude 技能系统设计的攻击性安全技能精选库。"
+  },
+  "Jakeschincariol/day-trader-skill": {
+    "description": "11 个做日内交易的 Claude 技能：扫描上千张图表、追踪突发新闻、把握每次进出场时机，在你押上一分钱之前回放每一种结果。",
+    "problemSolved": "11 个做日内交易的 Claude 技能：扫描上千张图表、追踪突发新闻、把握进出场时机。"
+  },
+  "tadata-org/fastapi_mcp": {
+    "description": "把你的 FastAPI 接口暴露成模型上下文协议（MCP）工具，还带鉴权！",
+    "problemSolved": "内置鉴权，直接用你现有的 FastAPI 依赖。由 Tadata FastAPI-MCP 打造。"
+  },
+  "0xJacky/nginx-ui": {
+    "description": "又一个 Nginx 网页管理界面。",
+    "problemSolved": "又一个 Nginx 网页管理界面，由 0xJacky、Hintay 和 Akino 开发。"
+  },
+  "doorlessai/stickman-video-director": {
+    "description": "AI 助手技能（Claude Code、Codex 等）：把任何脚本变成火柴人动画视频，适合做不露脸的 YouTube、Shorts 和 TikTok。20 多种风格，带配音、字幕和音效。免费开源（MIT）。",
+    "problemSolved": "风格编号为 A1、A2、A3……每种风格都带自己的动画示例。"
+  },
+  "trailhq/Trail-Code": {
+    "description": "给你团队每个编程助手一份共享记忆。Claude Code、Cursor 和 Codex 能拿到你的代码地图和团队过去的决策，从上次的进度接着干。",
+    "problemSolved": "Trail-code 给 Claude Code、Cursor、Codex 等助手一份代码地图，以及团队积累的经验。"
+  },
+  "AgriciDaniel/claude-ads": {
+    "description": "给 Claude Code 用的 Claude 优先付费媒体运营技能，覆盖 12 个广告平台（Google、Meta、YouTube、LinkedIn、TikTok、微软、苹果、亚马逊、Reddit、Pinterest、Snapchat、X）：有据可查的审计、确定性的结论和证据覆盖、带版本的 JSON 报告，以及受权限控制的账户改动。",
+    "problemSolved": "Paid Ads（前身是 Claude Ads）是给 Claude Code、Codex 等用的免费开源付费媒体运营插件。"
+  },
+  "Ryze-AI-Adgent/open-seo-mcp-claude-skills": {
+    "description": "用 Ryze AI MCP 连接器做 SEO 审计、关键词研究、排名追踪和 AI 引荐分析的 Claude 技能。",
+    "problemSolved": "仔细看，大多数不过是 DataForSEO API 的一层壳：要么你自己带密钥按次付费，要么付钱给托管方。"
+  },
+  "xinnan-tech/xiaozhi-esp32-server": {
+    "description": "为 xiaozhi-esp32 提供后端服务，帮你快速搭建 ESP32 设备控制服务器。",
+    "problemSolved": "本项目基于人机共生智能理论研发智能终端软硬件体系，是开源智能硬件项目，用 Python、Java、Vue 实现，支持 MQTT+UDP、Websocket、MCP 接入点、声纹识别和知识库。"
+  },
+  "miqdadbadjuber/anti-slop": {
+    "description": "给 AI 编程助手定的规则，用来过滤掉千篇一律的 AI 生成界面、文字和代码。",
+    "problemSolved": "给 AI 编程助手定的规则，用来过滤掉千篇一律的 AI 生成界面、文字和代码。"
+  },
+  "mobile-next/mobile-mcp": {
+    "description": "Mobile MCP：让 AI 助手操作你的 iOS 和 Android 应用。为模拟器、仿真器和真机提供的 MCP 服务器，支持 Claude Code、Codex、Cursor 和任何 MCP 客户端。",
+    "problemSolved": "这是一个 MCP 服务器，通过平台无关的方式实现可扩展的移动端自动化和开发。"
+  },
+  "Agents365-ai/drawio-skill": {
+    "description": "一个助手技能，把自然语言、代码、Terraform/K8s、SQL、OpenAPI、AsyncAPI、Protobuf 和 GraphQL 源码变成可编辑、经过测试的 draw.io 架构图：增量同步、多视角投影、差异比对、CI 架构测试、白板去栅格化，以及交互式 HTML/PPTX/Mermaid 导出。",
+    "problemSolved": "把自然语言和真实系统源码变成可维护的架构图。"
+  },
+  "aden-hive/hive": {
+    "description": "面向生产 AI 的多助手框架。",
+    "problemSolved": "她先自己做第一块，摸清这活要怎么干，然后把剩下的分给尽可能多的并行帮手。"
+  },
+  "mcp-use/mcp-use": {
+    "description": "全栈 MCP 框架，用来给 ChatGPT / Claude 开发 MCP 应用，给 AI 助手开发 MCP 服务器。",
+    "problemSolved": "完整的类型支持、原生视图和 MCP 应用支持、内置检查器，以及一流的助手体验。"
+  },
+  "tradermonty/claude-trading-skills": {
+    "description": "给股票投资者和交易员用的 Claude Code 技能——市场分析、技术图表、经济日历、筛选器和交易策略开发。",
+    "problemSolved": "Claude Trading Skills 是基于 Claude Skills 的交易工作流工具包，面向时间有限的个人投资者。"
+  },
+  "alchaincyf/zhangxuefeng-skill": {
+    "description": "张雪峰.skill——张雪峰的认知操作系统。高考志愿、考研、职业规划的实战思维框架。由女娲.skill 生成。",
+    "problemSolved": "动画由 huashu-design skill 制作。「社会就是一个大筛子，用学历筛孩子，用房子筛父母，用工作筛家庭。」"
+  },
+  "mutonby/openshorts": {
+    "description": "开源 AI 视频剪辑工具：把长视频变成容易爆的 9:16 短视频，自动检测精彩片段、人脸跟踪、字幕和配音。可用 Docker 免费自托管（MIT），也可用云端版，GPU 加速每月 12 美元起。提供 MCP 服务器和 API 给 AI 助手用。",
+    "problemSolved": "把长视频变成容易爆的 9:16 Shorts、TikTok 和 Reels。免费自托管（MIT）或用托管云端。"
+  },
+  "BehiSecc/awesome-claude-skills": {
+    "description": "Claude 技能精选列表。",
+    "problemSolved": "Claude 技能精选列表。"
+  },
+  "MengTo/Skills": {
+    "description": "给用 Codex、Claude、Cursor 等 AI 编程助手的设计师和开发者用的助手技能。",
+    "problemSolved": "这些是我从自己的落地页、游戏和影片项目里开源出来的技能。"
+  },
+  "anbeime/skill": {
+    "description": "收录最全、更新最快的技能商店：精选原创技能包（文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装。同时自动抓取 GitHub 上万个 Skills 项目，按分类、更新时间、Star 数整理。",
+    "problemSolved": "收录最全、更新最快的技能商店，自动抓取 GitHub 上万个 Skills 项目，按分类、更新时间和 Star 数整理。"
+  },
+  "ykdojo/claude-code-tips": {
+    "description": "45 条以上把 Claude Code 用到极致的技巧，从入门到进阶——包括自定义状态栏脚本，以及让 Claude Code 在容器里自己跑自己。还包含 dx 插件：日常开发工作流的技能。",
+    "problemSolved": "当你发现一条命令跑得比预期久，想让 Claude 同时干点别的，这就派上用场了。"
+  },
+  "rehan-remade/universal-modder": {
+    "description": "让 Claude 对准任何游戏。技能、工具和 fal MCP，让 Claude Code 能给几乎所有你拥有的 PC 游戏做模组：侦察、逆向、fal 生成的美术/3D/音频、游戏内测试和展示视频。",
+    "problemSolved": "一套技能、工具和共享知识库，让任何 AI 编程助手都能给几乎所有 PC 游戏做模组。"
+  },
+  "Jakeschincariol/youtube-agent-skill": {
+    "description": "11 个运营 YouTube 频道的 Claude 技能：基于 21 个钩子公式写脚本并打分，标题和缩略图作为一个组合一起检查，从字幕生成剪辑决策清单，用留存分析找出观众到底在哪离开，还有 Shorts 剪辑和爆款引擎。免费，MIT 协议。",
+    "problemSolved": "11 个运营 YouTube 频道的 Claude 技能。免费、MIT，不用注册、不用 API 密钥、什么都不用接。"
+  },
+  "diet103/claude-code-infrastructure-showcase": {
+    "description": "我的 Claude Code 基础设施示例，包含技能自动激活、钩子和智能体。",
+    "problemSolved": "这不是一个能跑的应用——它是一个参考库。"
+  },
+  "awslabs/mcp": {
+    "description": "AWS 官方的开源 MCP 服务器。",
+    "problemSolved": "模型上下文协议（MCP）是一个开放协议，让大模型应用和外部工具无缝集成。"
+  },
+  "Gentleman-Programming/gentle-ai": {
+    "description": "Gentle-AI 配置你已经在用的 AI 编码代理：Claude Code、Cursor、OpenCode、Codex、Pi 等。可选持久记忆、有机驱动开发、精选技能、MCP 服务器、人设，以及可选的受限审查。开源，不锁定任何代理。",
+    "problemSolved": "由 Alan Buscaglia（Gentleman Programming）构建：15 年企业级架构经验，数千名开发者组成的社区。"
+  },
+  "eze-is/web-access": {
+    "description": "给你的本机 Agent（如 Claude Code、Grok Bot 等）装上完整联网能力的 Skill：三层通道调度 + 浏览器 CDP + 并行分治，自动积累站点经验，不断优化联网效率",
+    "problemSolved": "给 AI Agent 装上完整联网能力的 Skill。"
+  },
+  "ScrapeCreators/social-media-research-skills": {
+    "description": "面向社交媒体研究的 AI 代理技能。异常帖子、评论挖掘、竞品拆解、广告库与趋势，覆盖 TikTok、Instagram、YouTube、Reddit、X、LinkedIn 等。由 ScrapeCreators 提供。适用于 Claude Code、Cursor、Codex、Gemini CLI。",
+    "problemSolved": "这不只是接口路由。由 ScrapeCreators 提供的、面向社交媒体研究的实用 AI 代理技能。"
+  },
+  "zenstory-ai/oh-story-claudecode": {
+    "description": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等",
+    "problemSolved": "Oh Story 覆盖长篇与短篇网文全流程：扫榜选材 → 拆解爆款 → 搭大纲写正文 → 去AI味 → 生成封面图。"
+  },
+  "kaankiziltug/logo-design-skill": {
+    "description": "为 Claude、Gemini CLI、Codex 及其他 AI 代理设计的全面 Logo 设计技能：设计原则、流程、SVG 工艺、测试工具以及 1400+ 的 Logo 参考库。",
+    "problemSolved": "用于研究建筑、映射类别惯例并避免撞脸（绝不用于抄袭）。"
+  },
+  "openstatusHQ/openstatus": {
+    "description": "开源的状态页、事件响应与在线率监控",
+    "problemSolved": "开源的状态页、事件响应与在线率监控"
+  },
+  "Ryze-AI-Adgent/marketing-engineering-skills": {
+    "description": "面向营销的 Claude 技能：49 个免费营销技能，适用于 Claude Code 和 claude.ai（Google Ads、Meta Ads、SEO、AI 可见性）+ Ryze Google Ads MCP / Meta Ads MCP：claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp",
+    "problemSolved": "跳过配置：使用托管的 Ryze MCP（无需开发者令牌、无需 Google Cloud 项目，写入需审批）。"
+  },
+  "WenyuChiou/awesome-agentic-ai-zh": {
+    "description": "面向代理式 AI 的三语（繁中 / English / 简中）学习路线图：从 LLM 基础到多代理系统，240+ 精选资源与动手示例。中文 AI agent 學習地圖。",
+    "problemSolved": "一张从「AI Agent 是什么」走到「能做出可靠系统」的学习地图，先选一条路，再一步一步走。"
+  },
+  "homarr-labs/dashboard-icons": {
+    "description": "3400+ 精选图标与 Logo，用于仪表盘和 AI 代理。SVG、PNG 和 WEBP 格式，免费 CDN 提供，外加一个 MCP 服务器，兼容 Claude Code、Codex、ChatGPT、Cursor、Hermes 和 OpenClaw。",
+    "problemSolved": "为你和你的 AI 代理提供仪表盘图标的权威来源。"
+  },
+  "mvschwarz/openrig": {
+    "description": "用 Claude Code、Codex 和 Pi 构建你自己的代理网络：带角色、共享上下文和专属工作的持久化团队。",
+    "problemSolved": "用 YAML 定义你的代理团队，一条命令启动。Claude Code 和 Codex 在同一套 rig 中，作为一个系统管理。"
+  },
+  "irinabuht12-oss/google-ads-meta-ads-mcp": {
+    "description": "在一个托管的远程 MCP 中集成 Google Ads MCP 服务器 + Meta Ads MCP（Facebook Ads MCP）+ Google Analytics MCP（GA4）+ Search Console，适用于 Claude、ChatGPT、Cursor 和 n8n：OAuth 登录、无需 API 密钥、写入需审批、7 天免费试用。由 Ryze AI 提供。",
+    "problemSolved": "模型上下文协议（MCP）是一个开放标准，让 Claude、ChatGPT 等 AI 助手能够安全地使用外部工具与数据。"
+  },
+  "Master-cai/Research-Paper-Writing-Skills": {
+    "description": "面向 ML/CV/NLP 论文写作的技能包，源自彭思达教授公开笔记的精选改编，适用于 Codex、Claude Code 和 Gemini。",
+    "problemSolved": "面向 ML/CV/NLP 论文写作的技能包，源自彭思达教授的精选改编。"
+  },
+  "SimoneAvogadro/android-reverse-engineering-skill": {
+    "description": "支持 Android 应用逆向工程的 Claude Code 技能",
+    "problemSolved": "一流的 Kotlin 支持：现代 Android 应用是 Kotlin/KMP，且被 R8 深度混淆。"
+  },
+  "qybaihe/bla": {
+    "description": "🛡️ BLA（bla-agents / Blind LLM Agents）—— 开源的 Blue Defense MCP 服务器与 CLI，保护 JS/TS、Electron ASAR、WASM、Python、原生二进制、SQLite、GGUF/Safetensors 和 Android DEX 免受 AI 逆向工程代理（REA）的攻击。",
+    "problemSolved": "保护你的代码资产免受 AI 逆向工程代理攻击。"
+  },
+  "trailofbits/skills": {
+    "description": "Trail of Bits 技能：用于安全研究、漏洞检测和审计工作流",
+    "problemSolved": "Trail of Bits 技能与插件，用于 AI 辅助的安全分析、测试与开发。"
+  },
+  "firerpa/lamda": {
+    "description": "Android 全栈设备控制平台：WebRTC/H.264 远程桌面、UI/OCR/图像匹配自动化、一键 MITM、内置 Frida、代理/VPN/frp/P2P 组网、MCP/Agent、160+ API，专为多设备集群和工程化部署设计。",
+    "problemSolved": "FIRERPA 是一个一体化 Android 设备控制平台。"
+  },
+  "tigerless-labs/autoharness": {
+    "description": "构建下一代代理将自带的自主学习层，从真实工作中学习技能。",
+    "problemSolved": "借助 autoharness，我们正在构建下一代代理将自带的自主学习层，从真实工作中学习技能。"
+  },
+  "gosom/google-maps-scraper": {
+    "description": "开源 Google Maps 抓取器，用于商家列表。导出电话号码、网站、评分和评论为 CSV 或 JSONL。可通过 CLI、Web UI 或 REST API 本地运行，或通过内置 MCP 服务器连接你的 AI 代理。",
+    "problemSolved": "把 Google Maps 搜索变成你可以使用的商业数据。"
+  },
+  "alchaincyf/huashu-art-motion": {
+    "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
+    "problemSolved": "基础代码动画无需配音或图像生成账号，支持中文、English、印尼语、日语。"
+  },
+  "jnMetaCode/superpowers-zh": {
+    "description": "🦸 AI 编程超能力 · 中文增强版 — superpowers（250k+ ⭐）完整汉化 + 4 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI / Qoder 等 26 款 AI 编程工具真正会干活",
+    "problemSolved": "🦸 AI 编程超能力 · 中文增强版 — superpowers（250k+ ⭐）完整汉化 + 4 个中国原创 skills，让 26 款 AI 编程工具真正会干活。"
+  },
+  "repowise-dev/repowise": {
+    "description": "面向编码代理的开源索引。最多减少 99% 被打开的文件，还提供每个函数背后的调用方、测试、历史、性能与生产错误。",
+    "problemSolved": "它给你的代码一个索引，知道谁调用每个函数、哪些测试覆盖它、为什么这样构建、如何演进。"
+  },
+  "JetBrains/thinkrail": {
+    "description": "ThinkRail 是每次使用都会变得更好的代理式 IDE",
+    "problemSolved": "ThinkRail 是每次使用都会变得更好的代理式 IDE。"
+  },
+  "Oldcircle/geo-sleuth": {
+    "description": "一个代理技能，用于找出照片拍摄地点——OpenStreetMap 几何、海拔天际线、卫星影像和街景——并展示它的推理过程。适用于 Claude Code、Codex、Cursor、Gemini CLI、OpenCode 和 GitHub Copilot。",
+    "problemSolved": "给代理一张照片，说「找出这张照片在哪拍的」。"
+  },
+  "ningzimu/codex-ppt-skill": {
+    "description": "基于 GPT-Image-2 的 PPT 生成技能，用于在 Codex 及其他兼容技能（Skill）的代理中创建基于图片的 PowerPoint 演示文稿。",
+    "problemSolved": "一个面向 Codex 的 PPT 生成 skill，也可在 Claude Code、OpenClaw、Hermes Agent 等支持的 agent 中使用。"
+  },
+  "op7418/guizang-social-card-skill": {
+    "description": "🪧 Claude Code / Codex 技能——生成小红书轮播图与公众号 21:9+1:1 封面配对。编辑设计 × 瑞士视觉系统，28 种布局、10 种主题、单文件 HTML → PNG。",
+    "problemSolved": "Agent 友好：HTML + CSS 是文本，Agent 能直接写、读、改、验证；版式精确：CSS Grid + 严格字号/留白/网格，远超 Markdown 排版能力；图源开放：可以接 Unsplash / Pexels 等图库。"
+  },
+  "gary23w/f-ck_data_brokers": {
+    "description": "f*ck_data_brokers.py 是一个免费、开源的 Python 脚本，替你向数据经纪商发送退订和删除请求。",
+    "problemSolved": "免费且开源，任何人都可以使用。"
+  },
+  "YaoApp/yao": {
+    "description": "✨ 你所有的代理和工作区集中在一个地方，可在你的每台设备上访问。在面板上跟踪任务，可从桌面、移动端、浏览器或 API 访问。自托管。",
+    "problemSolved": "✨ 你所有的代理和工作区集中在一个地方，可在你的每台设备上访问。"
+  },
+  "deanpeters/Product-Manager-Skills": {
+    "description": "基于久经考验的方法构建的产品管理技能框架，适用于 Claude Code、Cowork、Codex 和 AI 代理。",
+    "problemSolved": "通用 AI 输出是产品经理最大的敌人。"
+  },
+  "dickwu/apple-design-skill": {
+    "description": "基于 Apple HIG 的跨平台 UI/UX 设计审查器。适用于 Flutter、Tauri、Electron、React Native。兼容 Claude Code、Cursor、Codex。",
+    "problemSolved": "这是一个独立项目，与 Apple 无关，也未经 Apple 背书。"
+  },
+  "osaurus-ai/osaurus": {
+    "description": "掌控你的 AI。面向 macOS 的开源代理工具链。可运行本地或云端模型，带持久记忆、技能、工具和自主执行。用 Swift 构建。",
+    "problemSolved": "模型每个月都在变得更便宜、更好、更可互换。"
+  },
+  "xixu-me/xget": {
+    "description": "面向开发者资源的高性能、安全、一体化加速引擎",
+    "problemSolved": "加速模型、数据集和包——然后把它们变成口播视频，而无需触碰时间线。"
+  },
+  "xingkongliang/skills-manager": {
+    "description": "一个轻量级桌面应用，用于在 50+ 编码工具（Claude Code、Codex、Cursor、Copilot、Gemini CLI 等）中管理、同步和组织 AI 代理技能。",
+    "problemSolved": "一个应用，管理你在所有编码工具中的 AI 代理技能。"
+  },
+  "devlikeapro/waha": {
+    "description": "WAHA——WhatsApp HTTP API（REST API），一键配置，支持多种引擎！",
+    "problemSolved": "WAHA——WhatsApp HTTP API（REST API），可安装在自己的服务器上，5 分钟内运行！"
+  },
+  "firecrawl/firecrawl-mcp-server": {
+    "description": "官方 Firecrawl MCP 服务器，AI 代理的上下文 API：从任何 MCP 客户端搜索、抓取并与网页交互，外加解析、爬取、地图、Agent 和 Monitor。",
+    "problemSolved": "当你有已知 URL 并想以 Markdown 获取其内容时使用，然后自行提取所需字段。"
+  },
+  "arjun988/blender-skills": {
+    "description": "94 个专业 Blender 技能，用于 Cursor、Claude Code、Kiro 和 Codex——从 blockout 到引擎导出的 MCP 驱动的生产管线。",
+    "problemSolved": "95 个面向 Blender 艺术家的专业技能。"
+  },
+  "yzfly/Awesome-MCP-ZH": {
+    "description": "MCP 资源精选，MCP 指南，Claude MCP，MCP Servers，MCP Clients",
+    "problemSolved": "MCP 全称模型上下文协议（Model Context Protocol），由 Anthropic 在 2024 年 11 月推出，是个开源通信标准。简单说，它给 AI 装了个「超级网线」，让 AI 能跟外部工具、数据、系统无缝对接。"
+  },
+  "gepa-ai/gepa": {
+    "description": "用 AI 驱动的反思式优化（Reflective Optimization）优化提示词、代码及更多。",
+    "problemSolved": "GEPA（Genetic-Pareto，遗传-帕累托）是一个用文本参数针对任意评估指标优化任何系统的框架。"
+  },
+  "PleasePrompto/notebooklm-skill": {
+    "description": "使用此技能让 Claude Code 直接与你的 Google NotebookLM 笔记本通信。查询上传的文档，从 Gemini 获得有来源支撑、带引用的答案。特性包括浏览器自动化、库管理、持久认证，以及仅来自你自己知识库的答案。",
+    "problemSolved": "作为我的 NotebookLM MCP 服务器的 Claude Code 技能改编而构建，用于有来源支撑、基于文档的研究方向。"
+  },
+  "Cocoon-AI/architecture-diagram-generator": {
+    "description": "生成精美的深色主题系统架构图，保存为独立 HTML/SVG 文件。可作 Claude AI 技能使用。",
+    "problemSolved": "针对 Web 应用、AWS 无服务器、微服务等场景，一键生成对应架构图。"
+  },
+  "tw93/Waza": {
+    "description": "🥷 你已知的工程习惯，转化为 Claude Code、Codex、Cursor 等 AI 助手可运行的技能。",
+    "problemSolved": "Waza（技，わざ）是一个日本武术术语，指技术：一个反复练习直到成为本能的动作。"
+  },
+  "eternityspring/shuohao-skills": {
+    "description": "AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜。可在 Claude Code 与 Codex 中运行。",
+    "problemSolved": "适用于各类代理的 AI 短剧制作技能，可在 Claude Code 与 Codex 中运行。"
+  },
+  "FlorianBruniaux/claude-code-ultimate-guide": {
+    "description": "最全面的 Claude Code 指南：代理式工作流、钩子、技能、MCP 服务器、测验和可直接上线的模板。430K+ 行。",
+    "problemSolved": "网站是主要的阅读和发现界面。Claude Code 文档解释了产品。"
+  },
+  "htdt/godogen": {
+    "description": "用于 Claude Code、Codex 和 Antigravity 的技能，用来构建游戏，以及任何游戏引擎能渲染的东西。",
+    "problemSolved": "用于 Claude Code、Codex 和 Antigravity 的技能，用来构建游戏，以及任何游戏引擎能渲染的东西，包括视频预演。"
+  },
+  "backnotprop/pstack": {
+    "description": "在 claude、codex、pi、antigravity 中使用 pstack——严格、严谨的 AI 辅助工程技能与原则。",
+    "problemSolved": "在 claude、codex、pi、antigravity 中使用 pstack——严格、严谨的 AI 辅助工程技能与原则。"
+  },
+  "AIScientists-Dev/academic-humanizer": {
+    "description": "去除论文和基金申请书（NSF/NIH）中的 AI 写作痕迹，同时保留学术语态并将论断与证据挂钩。适用于 Claude Code、Codex 和 MorphMind 的技能。",
+    "problemSolved": "有些工具叫「humanizer」，但它们是给博客和营销文案用的。"
+  },
+  "EL4CTEO/fast-anything": {
+    "description": "修复那 5% 的慢。把感觉慢的命令交给它：它会分析运行过程、在私有副本中尝试改动，并证明节省的时间，附上 diff 和内存开销。为编码代理提供 CLI、MCP 服务器和插件。",
+    "problemSolved": "把感觉慢的命令交给 Fast Anything。"
+  },
+  "refly-ai/refly": {
+    "description": "第一个开源的代理技能构建器。通过 vibe 工作流定义技能，在 Claude Code、Cursor、Codex 及更多工具上运行。构建 Clawdbot 🦞、Lovable 的 API、Slack 和飞书的 Bot。技能是基础设施，不是提示词。",
+    "problemSolved": "Refly 是第一个用于构建稳定、原子化、版本化代理技能的开源平台。"
+  },
+  "Zipstack/unstract": {
+    "description": "LLM 驱动的非结构化数据抽取——专为 API 部署与 ETL 管线工作流构建",
+    "problemSolved": "Unstract Document Studio 使用 LLM 从文档中抽取结构化 JSON——PDF、图片、扫描件，应有尽有。"
+  },
+  "Devin-AXIS/iPolloWork": {
+    "description": "面向人与多代理团队的企业协作平台，基于开源的 DeepSeek Harness 构建。共享项目、插件和技能，集成消息，可编辑的代码、文档、演示文稿、设计、网站和视频。",
+    "problemSolved": "上面视频是原始 iPolloWork 演示。"
+  },
+  "BrowserMCP/mcp": {
+    "description": "Browser MCP 是一个模型上下文提供者（MCP）服务器，让 AI 应用能控制你的浏览器。",
+    "problemSolved": "Browser MCP 让 AI 应用（Claude Code、Cursor、VS Code、Codex、Claude Desktop 等）使用你自己的 Chrome：你已登录的站点、cookies 和会话。"
+  },
+  "WorldFlowAI/everything-claude-code": {
+    "description": "Claude Code 工具包——面向高效 AI 辅助开发的代理、命令、技能、规则和钩子。",
+    "problemSolved": "2025 年 9 月在 Anthropic x Forum Ventures 黑客松中获胜，构建了 zenith。"
+  },
+  "danyuchn/asd-ste100-skill": {
+    "description": "ASD-STE100 简化技术英语规则，重新包装为 Claude Code 技能，用于重写模糊的、面向代理的英语。",
+    "problemSolved": "STE 的存在是因为飞机上一个被误读的指令可能会害死人，而目标读者往往不是母语者。"
+  },
+  "AgentDeskAI/browser-tools-mcp": {
+    "description": "直接从 Cursor 和其他兼容 MCP 的 IDE 监控浏览器日志。",
+    "problemSolved": "那是编写测试的正确选择。"
+  },
+  "internet-court/internet-court-skill": {
+    "description": "代理间商业的信任层——自然语言授权、ERC-7710 委托权限、x402 支付、托管和争议解决，作为一个开放、全面的 Agent Skill / Claude Code 插件。",
+    "problemSolved": "代理开始在没有人类介入的情况下进行交易、谈判和支付。"
+  },
+  "alchaincyf/darwin-skill": {
+    "description": "达尔文.skill —— 一个让你的 Skill 无限进化的系统：评估 → 改进 → 测试 → 保留或回滚。基于自动研究的自主技能优化，适用于 Claude Code。评估、改进、测试、保留或回滚。",
+    "problemSolved": "当你有 10 个 Skills 时可以手动维护；有 60 个以上时，你需要一个系统。传统的 Skill 审查看的是文档：格式对不对、步骤有没有编号、路径能不能访问。"
+  },
+  "tech-leads-club/agent-skills": {
+    "description": "面向专业 AI 编码代理的安全、经过验证的技能注册表。以绝对信心扩展 Antigravity、Claude Code、Cursor、Copilot 等。",
+    "problemSolved": "技能是打包的指令和资源，用来扩展 AI 代理能力。"
+  },
+  "larashero3-dotcom/lieflat-charts": {
+    "description": "面向 AI Agents 的数据可视化 Skill，将数据快速生成精致、可交互的 HTML 图表。",
+    "problemSolved": "Lieflat Charts 是一套遵循 Agent Skills 格式的数据可视化、PPT 演示与整页报告生成 skill，可供 Claude、Cursor、Codex 等代理使用。"
+  },
+  "massCodeIO/massCode": {
+    "description": "本地优先的 Markdown 开发者工作区：代码片段、关联笔记、HTTP/GraphQL/WS 客户端、Excalidraw 绘图、数学笔记本、开发者工具、BYOK/本地 AI，以及面向 Claude Code 和 Cursor 的本地 MCP 服务器。",
+    "problemSolved": "本地优先的开发者工作区——代码片段、笔记、HTTP 客户端、数学、绘图和开发者工具，集于一 app。"
+  },
+  "epoko77-ai/im-not-ai": {
+    "description": "一个把 AI 写的韩语润色成真人文章风格的代理技能（Claude Code · Codex CLI · Gemini CLI · GitHub Copilot CLI）——韩语 AI 文本人化：检测并改写翻译腔、机械排比、别扭的 AI 词汇及其他 80+ 种 AI 痕迹。",
+    "problemSolved": "让 AI（ChatGPT · Claude · Gemini 等）写的韩语文章在不改变事实、论点和数据的前提下，只把文体、节奏和表达恢复成自然的韩语。"
+  },
+  "mromidev/claude-animated-shorts": {
+    "description": "免费 Claude 技能：爆款动画短故事（3D 世界中的 2D 角色），使用 three.js + Remotion。",
+    "problemSolved": "一切都在你自己电脑上用 three.js 在 Remotion 内渲染，无需 AI 视频生成器。"
+  },
+  "Marker-Inc-Korea/AutoRAG": {
+    "description": "你的个人图书管理员代理。可以问电脑上的任何问题，整理文件，记住重要信息和文件。",
+    "problemSolved": "你的个人图书管理员代理：一个开源（Apache-2.0）工具。"
+  },
+  "QingYunA/answer-me-with-html": {
+    "description": "用 HTML 回答我——一个用一页你真正能读懂的 HTML 回答难题的代理技能。让 AI Agent 用一页 HTML 回答复杂问题。",
+    "problemSolved": "Andrej Karpathy 说过：随着 LLM 承担越来越多的工作，跟上它们的输出反而成了难事。"
+  },
+  "uditgoenka/autoresearch": {
+    "description": "Claude Autoresearch Skill——为 Claude Code 提供的自主目标导向迭代。灵感来自 Karpathy 的 autoresearch。修改 → 验证 → 保留/丢弃 → 无限重复。",
+    "problemSolved": "Claude Autoresearch Skill——为 Claude Code 提供的自主目标导向迭代。灵感来自 Karpathy 的 autoresearch。"
+  },
+  "czlonkowski/n8n-skills": {
+    "description": "面向 Claude Code 的 n8n 技能集，用于构建无瑕疵的 n8n 工作流。",
+    "problemSolved": "以编程方式构建 n8n 工作流可能很有挑战性。"
+  },
+  "twostraws/SwiftUI-Agent-Skill": {
+    "description": "面向 Claude Code、Codex 及其他 AI 工具的 SwiftUI 代理技能。",
+    "problemSolved": "这个技能建立在数千小时的学、实验和构建真实 SwiftUI 项目之上。"
+  },
+  "SawyerHood/dev-browser": {
+    "description": "一个 Claude 技能，赋予你的代理使用网页浏览器的能力。",
+    "problemSolved": "一个 Claude 技能，赋予你的代理使用网页浏览器的能力。"
+  },
+  "conorbronsdon/avoid-ai-writing": {
+    "description": "审计并重写内容、去除 AI 写作痕迹的技能。可用于你喜欢的代理，包括 Claude Code、OpenClaw、Codex 和 Hermes。",
+    "problemSolved": "一个一次性的「让它听起来像人」的提示能抓住表面的问题。"
+  },
+  "zLanqing/codex-claude-academic-skills": {
+    "description": "本仓库包含三个面向学术科研人员的 Skills，覆盖从文献阅读、论文写作到科学计算的完整研究工作流。office-academic-skill 负责论文阅读报告与学术 PPT/Word 文档生成；research-writing-skill 提供论文写作、润色与审稿回复辅助；scientific-toolkit-skill 整合 MATLAB/Python 科学计算与期刊级图表生成。三个 Skill 专为中文科研用户设计，可在 Claude Code 和 codex 中一键调用。",
+    "problemSolved": "三个面向中国科研工作者的学术技能包，覆盖论文写作、学术 Office 文档生成与科研计算三大场景。所有 skill 均可在 Claude Code 和 Codex 两个平台上直接使用。"
+  },
+  "joeseesun/qiaomu-anything-to-notebooklm": {
+    "description": "Claude Skill：面向 NotebookLM 的多源内容处理器。支持微信公众号文章、网页、YouTube、PDF、Markdown、搜索查询 → 播客/PPT/思维导图/测验等。",
+    "problemSolved": "三轮递进策略：NotebookLM 在同一会话中保持上下文，后轮问题自动受益于前轮回答，形成真正的「递进式」深度分析。核心能力：多源内容获取（含付费墙绕过）→ 上传 Google NotebookLM → AI 生成目标格式。"
+  },
+  "Jakeschincariol/founder-skill": {
+    "description": "11 个免费的 Claude 技能，在你推出业务之前测试它：一个以 Hormozi、Thiel 和 Jobs 为样本的董事会、一位营销总监、一位 CFO，以及一个由 100 个买家代理组成的消费者小组。免费，MIT。",
+    "problemSolved": "其中一个是你的营销总监。11 个 Claude 技能，在你推出业务之前测试它。"
+  },
+  "getsentry/MobileBuildMCP": {
+    "description": "一个模型上下文协议（MCP）服务器和 CLI，为代理处理 iOS 和 macOS 项目提供工具。",
+    "problemSolved": "一个模型上下文协议（MCP）服务器和 CLI，为代理处理 iOS 和 macOS 项目提供工具。"
+  },
+  "sergebulaev/linkedin-skills": {
+    "description": "面向 LinkedIn 的 Claude 技能。12 个 Claude Code 和 Codex 技能，用于写听起来像人写的 LinkedIn 帖子、创作引人注意的评论、分析你的信息流、建立发布节奏，全部在终端里完成。内容工程由 Creative Content Crafts 提供。MIT。",
+    "problemSolved": "Publora 是一个发布 API，专门处理 LinkedIn 的怪癖（3 种不同的 URL 格式、反应类型不匹配、线程格式等）。"
+  },
+  "vinvcn/mattpocock-skills-zh-CN": {
+    "description": "Matt Pocock skills 的简体中文本地化：人工审核每一次更新，定期同步上游，支持 Claude、Codex 和 DSH 插件。",
+    "problemSolved": "我创建这些 skills，是为了解决我在 Claude Code、Codex 和其他 coding agents 中反复看到的常见失败模式。"
+  },
+  "MinishLab/semble": {
+    "description": "为代理提供的快速、准确的代码搜索。比 grep+read 少用 99% 的 token。",
+    "problemSolved": "为代理提供的快速、准确的代码搜索。Semble 是一个为代理构建的代码搜索库。"
+  },
+  "bethington/ghidra-mcp": {
+    "description": "Ghidra MCP 服务器——用于 AI 驱动的逆向工程的 200+ 个 MCP 工具。GUI 插件 + 无头服务器、懒加载工具、约定强制、批处理、Ghidra Server 集成和 Docker 部署。",
+    "problemSolved": "这个项目不同——它是由一位每天在真实二进制上使用它的逆向工程师构建的，而不是演示。"
+  },
+  "heilcheng/awesome-agent-skills": {
+    "description": "教程、指南和代理技能目录。",
+    "problemSolved": "技能是简单的文本文件（称为 SKILL.md），教 AI 如何完成特定任务。"
+  },
+  "browser-act/skills": {
+    "description": "为 AI 代理构建的浏览器自动化 CLI。突破反爬墙，卡住时跨平台移交给真人。并行多任务执行、独立多会话操作、隔离多账号浏览。",
+    "problemSolved": "AI 代理需要的浏览器必须能到达标准工具到不了的地方，并在代理卡住时让真人无缝接管。"
+  },
+  "lemonade-sdk/lemonade": {
+    "description": "Lemonade 帮助用户发现并运行本地 AI 应用，直接从他们自己的 GPU 和 NPU 提供优化的 LLM。加入我们的 discord：https://discord.gg/5xXzkMu8Zk",
+    "problemSolved": "Lemonade 是本地 AI 服务器，给你与云端 API 相同的能力，只是 100% 免费且私密。"
+  },
+  "54yyyu/zotero-mcp": {
+    "description": "Zotero MCP：通过模型上下文协议将你的 Zotero 研究库与 Claude 及其他 AI 助手连接，讨论论文、获取摘要、分析引用等。",
+    "problemSolved": "从 Claude、ChatGPT、Codex、Cursor 或 Zotero 内的聊天面板搜索、阅读、引用和批注你的论文。"
+  },
+  "ikaijua/Awesome-AITools": {
+    "description": "这个仓库收集了很棒的 AI 工具。欢迎大家一起来推荐更多好用的 AI 工具！",
+    "problemSolved": "每周新条目：点击 Watch → Custom → Releases，或通过 RSS 订阅。这个仓库收集了很棒的 AI 工具。"
+  },
+  "nateherkai/scroll-craft": {
+    "description": "一个用于构建高级、沉浸式、滚动驱动网站的代理技能。适用于 Codex、Claude Code 及其他编码代理。也可作为 Claude Code 插件使用。",
+    "problemSolved": "一个用于构建高级、沉浸式、滚动驱动网站的代理技能。"
+  },
+  "AhmadHassan-BTed/Jantt": {
+    "description": "免费、开源、内置 AI 的甘特图和路线图。无代码、无付费墙：离线或在免费云端房间规划时间线、看板、依赖和预算，导入/导出 MS Project 和 P6，或嵌入 React、Vue、Svelte、Python 和 MCP。",
+    "problemSolved": "Jantt 不只是给世界 500 强的排期人员或软件工程师用的。"
+  },
+  "EL4CTEO/blender-skills": {
+    "description": "将专业 Blender 5.3 工作流作为代理技能，用于 Claude Code、Codex、Gemini CLI、Copilot 和 Cursor：建模、UV、PBR、烘焙、绑定、动画、导出和 QA。",
+    "problemSolved": "给代理一个 Blender 场景和一个可衡量的目标。"
+  },
+  "Appllama/appllama-skills": {
+    "description": "一个构建者，不只是研究者。把收入最高的应用模式变成原生质量的移动屏幕的代理技能。",
+    "problemSolved": "Appllama 是收入最高的移动应用的设计库——它们真实的屏幕、流程和 UI 模式，附带收入数据。"
+  },
+  "onehumanbeing/esp32-iphone-agent": {
+    "description": "Manina AI：让一个 AI 模型用 7 美元的 ESP32 控制真实的 iPhone：AirPlay 眼睛、USB HID 手、任何 OpenAI 兼容的视觉模型。无需 Mac、无需开发者账号、无需越狱。",
+    "problemSolved": "大多数 iPhone 代理会把你的手机绑到运行 Xcode、Developer Mode 和 WebDriverAgent 的 Mac 上。"
+  },
+  "alpkeskin/mosint": {
+    "description": "面向调查人员和 AI 代理的证据图谱邮件 OSINT：来自 14 个来源的带引用发现、泄露和窃密者暴露、CLI、REST API、MCP 服务器和 Maltego。",
+    "problemSolved": "面向调查人员和 AI 代理的证据图谱邮件 OSINT：来自 14 个来源的带引用发现。"
+  },
+  "zenstory-ai/drama-skills": {
+    "description": "AI 短剧与漫剧制作 Agent 技能包：小说改剧本、视觉设定、分镜、生图/生视频提示词与剪辑成片，适配 Claude Code / Codex 等。",
+    "problemSolved": "Drama Skills 覆盖 AI 短剧与漫剧从点子或原著到成片的全流程：原著分析 → 分集剧本 → 视觉设定 → 图片提示词与分镜 → 视频提示词 → 确认后生产 → 剪辑成片 → 审查。"
+  },
+  "Klavis-AI/klavis": {
+    "description": "[已弃用] 旧版 Klavis AI MCP 集成。RL 环境和训练数据请见 klavis.ai。",
+    "problemSolved": "它保持公开供参考，Issues 和 pull requests 仍开放供社区讨论和贡献。"
+  },
+  "TabularisDB/tabularis": {
+    "description": "Tabularis 是一个面向 MySQL/MariaDB、SQLite 和 PostgreSQL 的开源 SQL 工作区，通过插件可提供 30+ 额外驱动。它的 MCP 服务器让 AI 代理探索模式并运行查询，写入默认需审批。",
+    "problemSolved": "Tabularis 是一个面向 MySQL/MariaDB、SQLite 和 PostgreSQL 的开源 SQL 工作区。"
+  },
+  "INK-Q/agy-fast": {
+    "description": "面向 Google Antigravity（CLI/Desktop/IDE）的非侵入式 MCP 加速插件：减少 LLM 轮次（-34%）、token 配额（-31%）和上传流量（-40%），不影响原生 UI 或 diff。",
+    "problemSolved": "0 ms 会话启动成本，默认不做静默代码替换：每 4 小时派生一个分离的后台检查器。"
+  },
+  "langgptai/awesome-claude-prompts": {
+    "description": "这个仓库包含 Claude 提示词精选，以便更好地使用 Claude。",
+    "problemSolved": "这是与 Claude 模型一起使用的提示词示例集。"
+  },
+  "JerBouma/FinanceToolkit": {
+    "description": "透明高效的财务分析",
+    "problemSolved": "透明高效的财务分析"
+  },
+  "KnockOutEZ/wigolo": {
+    "description": "你 AI 编码代理的首选网络——本地优先的搜索、抓取、爬取与研究，通过 MCP。无需 API 密钥、无需云端、$0/查询。公开测试版。",
+    "problemSolved": "你 AI 编码代理的首选网络——本地优先的搜索、抓取、爬取与研究，通过 MCP。"
+  },
+  "michael-denyer/pstack-claude": {
+    "description": "Antigravity、Claude Code、Codex、Copilot、DeepSeek Harness、Gemini、Grok Build、Kimi Code、MiniMax Code、Muse、OMP、OpenCode、Pi、Prime Agent 等版本的 Poteto 的 pstack。为其他工具链翻译的严谨代理工作流与 Cursor 原语。",
+    "problemSolved": "Lauren Tan 的 pstack 是一个有主见的 Cursor 技能栈，能改善代理产出。"
+  },
+  "vitali87/code-graph-rag": {
+    "description": "你 monorepo 的终极 RAG。用 AI 和知识图谱的力量查询、理解和编辑多语言代码库。",
+    "problemSolved": "Code-Graph-RAG 用 Tree-sitter 解析多语言代码库，经编译器级前端和运行时追踪打磨。"
+  },
+  "atilaahmettaner/tradingmcp": {
+    "description": "面向 AI 助手的市场分析 MCP 服务器：股票、加密、外汇和金属的报价、期权、聪明钱分析、前向测试回测和新闻情绪。13 个工具。自托管免费，或用托管版 TradingMCP。",
+    "problemSolved": "15 秒出真实输出（截至 2026 年 10 月 13 日的市场数据）· 这个服务器托管为 TradingMCP · 以全质量观看。"
+  },
+  "zenbu-labs/terminal-browser": {
+    "description": "终端里的一个真实浏览器",
+    "problemSolved": "在终端里运行的一个真实浏览器"
+  },
+  "FunnyWolf/Viper": {
+    "description": "带 AI 的对手模拟与红队平台",
+    "problemSolved": "带 AI 的对手模拟与红队平台"
+  },
+  "jordan-gibbs/hyperresearch": {
+    "description": "把 Claude Code 或 Codex 变成最智能的深度研究代理。收集、搜索并综合网络研究，变成一个不断自我构建的、可持久化、可搜索的 wiki。托管 API + MCP：hyperresearch.ai",
+    "problemSolved": "规模配置目标是在宽度扫描中达到 100–130。"
+  },
+  "exa-labs/exa-mcp-server": {
+    "description": "用于网络搜索和网络爬取的 Exa MCP！",
+    "problemSolved": "这些是在一个共享预算下从所有结果中选出的亮点，不是每个 URL 固定预算，所以到达的更少。"
+  },
+  "Manavarya09/design-extract": {
+    "description": "一条命令提取任意网站的完整设计系统。DTCG token、语义+原始+复合、面向 Claude Code/Cursor/Windsurf 的 MCP 服务器、多平台生成器（iOS SwiftUI、Android Compose、Flutter、WordPress）、Tailwind v4、Figma 变量、shadcn/ui、CSS 健康审计、WCAG 修复、Chrome 扩展。MIT、Playwright、Node 20+。",
+    "problemSolved": "一条命令提取任意网站的完整设计系统。"
+  },
+  "libukai/awesome-agent-skills": {
+    "description": "Agent Skills 终极指南：快速入门、资源推荐、精选技能与实用工具。",
+    "problemSolved": "这个项目遵循质量优先于数量的原则，收集并分享最好的 Skill 资源。"
+  },
+  "arxhr007/Aliens_eye": {
+    "description": "AI 驱动的 OSINT 引擎，用于发现和映射全网 7700+ 社交媒体身份。",
+    "problemSolved": "AI 驱动的 OSINT 引擎，用于发现和映射全网 7700+ 社交媒体身份。"
+  },
+  "3441293738/creatorhub": {
+    "description": "本地优先的 11 平台 AI 创作与矩阵工作台：采集监控与增长预警 → AI 文案拆解 → 视频二创无限画布 → 矩阵群发（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitter)/Facebook。",
+    "problemSolved": "本地优先的 11 平台 AI 创作与矩阵运营工作台，支持抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/Instagram/X(Twitter)/Facebook。"
+  },
+  "liustack/modlens": {
+    "description": "DeepSeek Harness 的第一个视觉插件，也是每个纯文本编码代理的视觉桥梁。粘贴图片，得到结构化 JSON 证据（OCR、版面、语义）。",
+    "problemSolved": "ModLens 是一个即插即用视觉引擎，给纯文本模型提供视觉。GLM-5.3-Flash 是原生多模态。"
+  },
+  "scenario-labs/skills": {
+    "description": "从任何 AI 代理获得生产级图片、视频、音频和 3D：选择正确模型、花钱前先定价、通过 Scenario MCP 保持角色和品牌一致的技能，外加驱动 Blender、Maya、ZBrush、Unreal 和 Unity 的专家团队。",
+    "problemSolved": "技能是一个包含程序性知识的文件，代理按需加载，由开放的 Agent Skills 规范定义。"
+  },
+  "clidey/whodb": {
+    "description": "数据访问与运营智能相遇之处",
+    "problemSolved": "WhoDB 给你一个探索数据库、编辑数据、运行查询、理解模式如何组合在一起的地方。"
+  },
+  "speedyapply/JobSpy": {
+    "description": "面向 LinkedIn、Indeed、ZipRecruiter、Glassdoor、SEEK、Naukri、HelloWork、Bayt 和 BDJobs 的职位抓取库。",
+    "problemSolved": "JobSpy 是一个职位抓取库，用一个工具聚合热门招聘网站上的职位：抓取职位列表。"
+  },
+  "withcoral/coral": {
+    "description": "代理的执行轨道。让你的 AI 能处理敏感的企业系统。给代理精确的权限和更少 token 就能更快工作的自定义工具。",
+    "problemSolved": "Coral 是一个开源、自托管的网关，位于你的代理和它们工作的系统之间。"
+  },
+  "Minglink/dsh-infinite-gen-5": {
+    "description": "无限五代 IG5——为 DeepSeek Harness、Claude Code、Antigravity 和 Codex 提供的全自动 AI 逆向工程工作台与 MCP 服务器（Ghidra + x64dbg + Unicorn + 内置 xdec + 自动脱壳）。",
+    "problemSolved": "五个决定性差异：生态内唯一全链路——静态分析、原生调试、单函数仿真、流量采集、解密恢复、协议还原、去混淆研究与子代理协作，一个插件全覆盖，不需要在多个工具之间搬运上下文。"
+  },
+  "oil-oil/oil-ui": {
+    "description": "面向 Claude Code、Codex 及其他 AI 代理的 UI 设计技能：探索不同方向、并排比较、对照真实截图精修。给 AI Agent 用的 UI 设计 Skill。",
+    "problemSolved": "支持中、英、日、韩、德、西等多语言。"
+  },
+  "Jakeschincariol/linkedin-agent-skill": {
+    "description": "11 个免费 Claude 技能，运营一个 LinkedIn 账号：基于 21 个钩子公式的帖子、评论、回复、个人资料评分、每周计划，以及一个在发布前剥离 AI 指纹并给草稿打分的人化器。",
+    "problemSolved": "11 个运营 LinkedIn 账号的 Claude 技能。免费、MIT、无需注册、无需 API 密钥、无需连接任何东西。"
+  },
+  "nowork-studio/notfair-plugin": {
+    "description": "面向 AI 代理的开源 SEO、GEO 和营销技能。",
+    "problemSolved": "当每个请求都经过同一个模糊提示词时，营销工作就变得不可靠。"
+  },
+  "rebelytics/one-skill-to-rule-them-all": {
+    "description": "改进你技能（包括它自己）的元技能。把你会话（自主或人主导）中的修正、判断调用和重复工作流，变成小的技能更新和新的技能候选，每个都附带证据和理由。在你批准之前，不触碰任何技能。实践中的增强式专业能力。CC BY 4.0。",
+    "problemSolved": "这个口号并不声称这是最好的技能。创建技能很强大，但很耗时。"
+  },
+  "Ar9av/obsidian-wiki": {
+    "description": "AI 代理通过 Obsidian wiki 构建和维护数字大脑的框架 | 代理记忆系统",
+    "problemSolved": "新知识合并进现有页面。"
+  },
+  "AvdLee/SwiftUI-Agent-Skill": {
+    "description": "给你的 AI 编码工具添加专家级 SwiftUI 最佳实践指导（Agent Skills 开放格式）。",
+    "problemSolved": "由 Antoine van der Lee 和 Omar Elsayed 创建。"
+  },
+  "parcadei/Continuous-Claude-v3": {
+    "description": "Claude Code 的上下文管理。钩子通过账本和交接维护状态。无上下文污染的 MCP 执行。带隔离上下文窗口的代理编排。",
+    "problemSolved": "Claude Code 有个压缩问题：当上下文填满时，系统会压缩你的对话，丢失细微的未决细节。"
+  },
+  "NiazMorshed2007/reanimate": {
+    "description": "一个逐帧逆向工程任何动画、然后证明副本运动相同的 Claude Code 技能。",
+    "problemSolved": "很多好点子一开始都在别人的网站上。"
+  },
+  "erkamyaman/unslop-anything": {
+    "description": "你的应用看起来像 AI 生成的。Vincent Van Gogh 注意到了。一个找到并修复移动应用、Web 应用和网站中 AI 感 UI/UX 的代理技能。",
+    "problemSolved": "一个给你的编码代理的技能，找到让应用看起来像生成的东西并修复它，从用户实际看到的东西开始。"
+  },
+  "zhuyansen/awesome-claude-video-skills": {
+    "description": "让 Claude Code、Codex 和其他编码代理做视频的开源技能与工具包。按类型分 180 个仓库，每个都做了安全分级。中英文。",
+    "problemSolved": "让 Claude Code、Codex 和其他编码代理做视频的开源技能与工具包：HyperFrames、Remotion 等。"
+  },
+  "davepoon/buildwithclaude": {
+    "description": "一个统一枢纽，用来查找 Claude 技能、代理、命令、钩子、插件和市场集合，以扩展 Claude Code、Claude Desktop、Agent SDK 和 OpenClaw。",
+    "problemSolved": "面向 Claude Code 的插件市场与发现平台。"
+  },
+  "geekjourneyx/md2wechat-skill": {
+    "description": "面向 AI Agent 的微信公众号创作与发布 CLI：Markdown 排版、AI 配图、预览与草稿创建；支持由浏览器 Agent 保存知乎、CSDN、头条未发布草稿。",
+    "problemSolved": "面向 AI Agent 的微信公众号创作与发布 CLI：Markdown 排版、AI 配图、预览与草稿创建；支持由浏览器 Agent 保存知乎、CSDN、头条未发布草稿。"
+  },
+  "glitternetwork/pinme": {
+    "description": "一条命令部署你的前端。支持 Claude Code 技能。",
+    "problemSolved": "一条命令创建并部署你的网站。"
+  },
+  "alchaincyf/huashu-motion": {
+    "description": "让你的 agent 一键直出商业级产品宣传片：会作曲，能指着画面改。",
+    "problemSolved": "花叔（Huashu）——AI 原生程序员与独立开发者。"
+  },
+  "Natively-AI-assistant/natively-cluely-ai-assistant": {
+    "description": "Natively：AI 会议助手、面试副驾和笔记记录员。用你自己的 API 密钥（BYOK）或本地模型免费使用，或用完全托管的 Natively API 方案零麻烦。是 Cluely、Parakeet AI、LockedIn AI、Verve AI、Hedy AI、Fathom、Jamie、Krisp、Sensei AI、Otter、Granola、Final Round AI、Fireflies 和 Interview Coder 的最佳替代。无数据。",
+    "problemSolved": "Natively 用自己的 API 密钥可免费个人使用，或无需密钥、在 30 分钟免费试用内一分钟就绪。"
+  },
+  "UnderleveledBuilder/awesome-short-drama-skills": {
+    "description": "AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedance / 可灵 / MiniMax 视频提示词，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用。",
+    "problemSolved": "装上之后，agent 会按里面的方法完成短剧制作的某一步，比如把小说拆成分集大纲、写竖屏短剧剧本、出分镜，或者给 Seedance 写视频提示词。"
+  },
+  "wondelai/skills": {
+    "description": "Wondel.ai Agent 技能——来自畅销书的商业、营销、UX 与编码框架。为 Claude Code、Codex、Cursor 及其他 agentskills.io 代理提供 50 个技能 + 12 个引导式旅程。",
+    "problemSolved": "Pink 是七本书的作者，其中四本是《纽约时报》畅销书。"
+  },
+  "codeaashu/claude-code": {
+    "description": "Claude Code 是一个住在你终端里的代理式编码工具，理解你的代码库，通过执行常规任务、解释复杂代码、处理 git 工作流来帮你更快编码——全部通过自然语言命令。",
+    "problemSolved": "Claude Code 是 Anthropic 的官方 CLI 工具，用于直接在终端与 Claude 交互——编辑文件、运行命令。"
+  },
+  "oil-oil/oil-motion": {
+    "description": "面向 Claude Code 与 Codex 的网页动画技能。帮你做跟着滚动和鼠标动的网页动画。",
+    "problemSolved": "Oil Motion 是一个 Agent 通用的交互动画 Skill。它负责设计动作、生成连续画面、整理动画资源，并把最终效果接入页面滚动、鼠标、拖动、触摸或设备方向。"
+  },
+  "plugin87/ux-ui-agent-skills": {
+    "description": "面向 Claude Code、Codex、Cursor、Copilot 和 Gemini CLI 的设计系统技能：DTCG token、WCAG 2.2 AA 到 AAA、2144 个设计系统、26 个技能、任意框架代码，以及 52 道让构建失败而不是轻信代理的门。",
+    "problemSolved": "指令、设计 token、26 个可运行技能和 2144 个设计系统（其中 2087 个从线上站点实测）。"
+  },
+  "addyosmani/web-quality-skills": {
+    "description": "基于 Lighthouse 和 Core Web Vitals 优化网页质量的代理技能。",
+    "problemSolved": "界面指南告诉你构建什么，而 Web Quality 技能告诉你如何高性能、无障碍地构建它。"
+  },
+  "caru-ini/stack-diagram": {
+    "description": "代理技能：用一句话描述你的技术栈，得到一张带官方 Logo 的架构图。",
+    "problemSolved": "用一句话描述你的技术栈。得到一张带官方 Logo 的架构图。"
+  },
+  "supabase/agent-skills": {
+    "description": "帮助使用 AI 代理的开发者用上 Supabase 的代理技能。",
+    "problemSolved": "帮助使用 AI 代理的开发者用上 Supabase 的代理技能。"
+  },
+  "DozenTwelve/Papermorph": {
+    "description": "一个把书变成动画、配音、可交互网页体验的 AI 技能。",
+    "problemSolved": "一切都是静态网页：无服务器、无数据库、无账号。一本书就是一个可以托管在任何地方的文件夹。"
+  },
+  "alexgreensh/anidoodle": {
+    "description": "以代码形式写的艺术与动画。插画、循环、交互式网页艺术、发布视频和配乐影片，几十种风格，每次渲染都一致。",
+    "problemSolved": "每一笔都是函数、每段配乐都是写好的，所以同一份源码在每台机器上都重绘出同样的画面。"
+  },
+  "twostraws/Swift-Agent-Skills": {
+    "description": "面向 Swift 和苹果平台开发的开源 AI 代理技能精选目录。",
+    "problemSolved": "Anton Novoselov 的后台执行技能。"
+  },
+  "iart-ai/motion-skills": {
+    "description": "56 个开源技能，教你的 AI 编码代理做动态图形、动画和视频——动态排版、数据可视化、解说视频、TikTok/Reels、WebGL、Manim。19 个可安装包。由 AI 动态代理 iart.ai 出品。",
+    "problemSolved": "教你的 AI 编码代理做动态图形、动画和视频的开源技能：解说视频、动态图表等。"
+  },
+  "rohitg00/pro-workflow": {
+    "description": "Claude Code 从你的修正中学习：自我修正的记忆，在 50+ 会话中复利增长。上下文工程、并行 worktree、代理团队，以及 17 个久经考验的技能。",
+    "problemSolved": "Pro Workflow 给 Claude Code 一个你的编码决策的可搜索记录。"
+  },
+  "artemnovitckii/claude-animation-skills": {
+    "description": "16 个 Claude Code 技能，为 Reels 做动画，无需实拍素材：PS2、Sims、Roblox、Anthropic、Vox、low-poly、Minecraft、Kurzgesagt 等。输入技能名和你的点子。",
+    "problemSolved": "在 Claude Code 里输入，得到一条完成的竖屏动画。"
+  },
+  "Mahanaicoach/google-maps-scraper-kit": {
+    "description": "用于线索生成的免费、开源 Google Maps 抓取器。提取商家邮箱、电话、网站、评分和社交链接（Instagram、Facebook、LinkedIn、TikTok、YouTube、X）到 CSV。无需 API 密钥，本地运行。单个家庭 IP 19 分钟 2068 条线索。标记哪些已经在为 Meta 或 Google 广告付费。",
+    "problemSolved": "对于带联系方式的线索列表，这个工具包是唯一返回邮箱和社交资料的开源抓取器。"
+  },
+  "romainsimon/paperasse": {
+    "description": "🇫🇷 面向法国官僚体系的 AI 代理技能：会计师、公证员等。",
+    "problemSolved": "面向法国官僚体系的 AI 代理技能。"
+  },
+  "cbrock84/headcount": {
+    "description": "一个按公司结构组织的代理组织——15+ 部门、125+ 技能，每个都可独立安装，引用决定问题的标准和监管机构。可在 Claude Code 和 ChatGPT 中运行。",
+    "problemSolved": "每个部门都是可独立安装的插件，所以一个项目只加载它需要的功能，而不是全部。"
+  },
+  "Illyism/seo-skills": {
+    "description": "32 个面向 Claude Code、Cursor、Codex 和 Antigravity 的免费 AI SEO 技能：技术与页面内 SEO、Google Search Console、GEO/AEO、Ahrefs、DataForSEO 与反向链接。",
+    "problemSolved": "Illyism/seo-skills 是一个免费、MIT 许可的 32 个 AI SEO 技能集，适用于 Claude Code、Cursor、Codex、Antigravity 等。"
+  },
+  "EricJujianZou/rederive": {
+    "description": "在面试或工作中解释 AI 为你写的代码。一个开源 Claude Code 技能，问你如何构建仓库的每一部分，让你自己重新推导它的设计决策。它也适用于你想学习的开源仓库。",
+    "problemSolved": "它是一个编码代理技能，问你如何构建仓库的每一部分，让你自己重新推导其设计决策。"
+  },
+  "fengyiqicoder/awesome-fable-5.2": {
+    "description": "用 Claude Fable 5.2 构建、你真正能打开的游戏、3D 世界和网页——309 个在线作品（每个链接都验证过）+ 179 个视频演示，每个都带 GIF 预览和创作者署名。每日更新。",
+    "problemSolved": "在网页上浏览：fablelist。"
+  },
+  "Jakeschincariol/trader-skill": {
+    "description": "11 个 Claude 技能，复制你信任的投资者的做法，关注新闻和国会，按你的预算为每笔交易定仓位，没有你的同意绝不下单。",
+    "problemSolved": "11 个 Claude 技能，复制你信任的投资者的做法，关注新闻和国会，按你的预算为每笔交易定仓位。"
+  },
+  "apify/agent-skills": {
+    "description": "Apify 代理技能集合。",
+    "problemSolved": "把这些技能丢进 Claude Code、Cursor、Windsurf、Codex 或 Gemini CLI，你的 AI 代理就获得了 Apify 抓取平台的专家级操作。"
+  },
+  "antonbabenko/terraform-skill": {
+    "description": "面向 AI 代理的 Terraform 与 OpenTofu 技能——测试、模块、CI/CD 和生产模式。",
+    "problemSolved": "这个技能从实战验证的 Terraform 和 OpenTofu 模式开始，然后通过实际用它的人的贡献成长。"
+  },
+  "Claude-Guardian/Claude-Guardian": {
+    "description": "Claude Guardian 是一个一体化 Claude 账号安全与风险防范技能。智能评估你的设备、账号历史、网络环境和支付方式，然后为本地、VPS 或虚拟机环境提供个性化指导。",
+    "problemSolved": "Agent 带着真实经验，陪你把 Claude 的使用环境准备好、查清楚、用着不烧心。"
+  },
+  "coldteadotai/pr-lens": {
+    "description": "理解代码最快的方式",
+    "problemSolved": "理解代码最快的方式"
+  },
+  "WordPress/agent-skills": {
+    "description": "面向 AI 编码助手的专家级 WordPress 知识——块、主题、插件和最佳实践。",
+    "problemSolved": "教 AI 编码助手如何正确地构建 WordPress。"
+  },
+  "alchaincyf/huashu-skills": {
+    "description": "花叔全部开源 Agent Skills 总目录：16 旗舰 + 14 人物视角 + 22 内置共 52 个 skill，分层分类 + AI Agent 安装协议 + 机器可读 skills.json + 更新检查机制。",
+    "problemSolved": "这里是花叔在 GitHub 上全部开源 Skill 的总目录，共 58 个，分三层收录。"
+  },
+  "FrancyJGLisboa/agent-skills-platform": {
+    "description": "构建经过测试的代理技能，并通过用户定义的市场治理其生命周期：证据、发现、更新、回滚、隔离和 17 平台分发。",
+    "problemSolved": "结果不只是提示词：它是一个可安装的技能包，包含指令、需要时的功能脚本等。"
+  },
+  "morganlinton/BeautifulRust": {
+    "description": "教编码代理编写、审查和移植地道 Rust 的代理技能，外加一个经过测试的 clippy 配置。适用于 Claude Code、Codex、Copilot、Cursor 和 Gemini CLI。",
+    "problemSolved": "教编码代理编写、审查和移植地道 Rust 的代理技能，外加一个经过测试的 clippy 配置。"
+  },
+  "zhuyansen/new-term-radar": {
+    "description": "AI 新词的每日雷达：新模型、产品和仓库的名字，在关键词工具收录之前就从 X、Hugging Face、GitHub 和站点地图抓到。",
+    "problemSolved": "一个新名字会留下痕迹，顺序是：实验室或高关注账号先在 X 上说它。"
+  },
+  "LeoYeAI/agent-master-skills": {
+    "description": "🧠 2700+ 最佳代理技能精选——AI、编码、营销、设计、金融等。与工具链无关：适用于 Claude Code、Codex、Cursor、Gemini CLI、OpenClaw、Hermes 和任何 Agent Skills 运行时。由 MyClaw.ai 每日刷新。",
+    "problemSolved": "MyClaw.ai 是一个 AI 个人助手平台，给每个用户一个运行在专用服务器上的全功能 AI 代理。"
+  },
+  "zanwei/design-dna": {
+    "description": "把参考 UI（图片、截图、URL）转成量化的 Design DNA JSON——token、定性风格、视觉特效——然后从你的内容生成匹配的 UI。",
+    "problemSolved": "一个提取、结构化并应用视觉设计身份的代理技能，把它作为机器可读的数据。"
+  },
+  "oil-oil/beautify-github-readme": {
+    "description": "面向 Claude Code 与 Codex 的 README 设计技能。帮你把 GitHub README 做得好看又好懂。",
+    "problemSolved": "支持中英日等多语言，含 Oil Book / Oil UI / Oil Studio 实战案例。这些不是假设的模板。"
+  },
+  "AvdLee/Swift-Concurrency-Agent-Skill": {
+    "description": "给你的 AI 编码工具添加专家级 Swift 并发指导（Agent Skills 开放格式）：安全并发、性能优化和 Swift 6 迁移。",
+    "problemSolved": "由 Antoine van der Lee 创建，他是 Swift 并发专家和 Swift Concurrency Course 的创作者。"
+  },
+  "callstackincubator/agent-skills": {
+    "description": "面向 AI 编码助手的、代理优化的 React Native 技能集合。",
+    "problemSolved": "Callstack 是一个 React 和 React Native 专家团队。"
+  },
+  "datawhalechina/agent-skills-with-anthropic": {
+    "description": "本项目围绕吴恩达老师在 DeepLearning.AI 出品的 agent-skills-with-anthropic 系列课程，为学习者打造中文翻译与知识整理教程。项目提供课程内容翻译、知识点梳理和示例代码解读等内容，欢迎大家 Star！",
+    "problemSolved": "本项目是基于吴恩达老师在 DeepLearning.AI 平台推出的 agent-skills-with-anthropic 系列课程的中文学习资料整理项目。"
+  },
+  "https-deeplearning-ai/sc-agent-skills-files": {
+    "description": "",
+    "problemSolved": "这个仓库包含短期课程「Agent Skills with Anthropic」的摘要、笔记、提示词、代码文件和资源。"
+  },
+  "AvdLee/Xcode-Build-Optimization-Agent-Skill": {
+    "description": "一个通过运行基准测试和优化构建设置，帮你优化 Xcode 增量与干净构建的代理技能。",
+    "problemSolved": "由 Antoine van der Lee 创建，他是 SwiftLee 和 RocketSim 的创作者。"
+  },
+  "BagelHole/DevOps-Security-Agent-Skills": {
+    "description": "代理就绪的 DevOps、安全、基础设施和合规知识库，80+ 技能覆盖 Kubernetes、Terraform、AWS/Azure/GCP、AI 平台运维、容器加固、SOC2/ISO27001 和事件响应——外加可直接运行的脚本、模板和 playbook，面向 SRE、平台和安全团队。",
+    "problemSolved": "160+ 生产就绪技能，适用于 Claude Code、Cursor、Codex 和每一个读文件的 AI 代理。"
+  },
+  "Kotlin/kotlin-agent-skills": {
+    "description": "对使用 Kotlin 语言的项目有用的一批 AI 代理技能。",
+    "problemSolved": "技能遵循 Agent Skills 标准，更多信息见 agentskills.io。"
+  },
+  "itsmostafa/aws-agent-skills": {
+    "description": "面向代理的 AWS 技能",
+    "problemSolved": "开发 AWS 解决方案很复杂，涵盖 IAM、计算、存储、安全、无服务器、网络等。"
+  },
+  "MoizIbnYousaf/ai-agent-skills": {
+    "description": "面向 AI 编码代理的通用技能安装器和包管理器。一条命令，12+ 运行时。npx ai-agent-skills",
+    "problemSolved": "小货架、清晰来源、解释为什么保留的注释、保持上游同步的上游仓库、一个不会漂移的库。"
+  },
+  "Bhanunamikaze/Agentic-SEO-Skill": {
+    "description": "面向 Antigravity、Codex、Claude 的 LLM 优先 SEO 分析技能，16 个专业子技能、10 个专家代理和 88 个作为证据收集器的可选实用脚本。",
+    "problemSolved": "面向代理 IDE 和 AI 编码助手的 LLM 优先 SEO 分析技能，16 个专业子技能、10 个专家代理。"
+  },
+  "GarethManning/education-agent-skills": {
+    "description": "循证教学与课程插件（educator-toolkit）+ 165 个面向 Claude、Google Antigravity、OpenAI Codex 和 Hermes 的开源代理技能。",
+    "problemSolved": "大多数 AI 教育工具复制的是惯例和习惯——学习风格、被动作业和通用课程模板。"
+  },
+  "openclaw/agent-skills": {
+    "description": "面向代理和 claw 的有用技能。",
+    "problemSolved": "这个仓库是审查收尾和远程验证等常见工作流的公开权威来源。"
+  },
+  "scottstts/Threejs-Awesome-Graphics-Agent-Skills": {
+    "description": "一个 three.js 代理技能，用于为场景和游戏制作出色图形。",
+    "problemSolved": "用于目视检查内置示例的示例图库。这是一个 Three.js 出色图形代理技能。"
+  },
+  "thedivergentai/Game-Dev-Agentic-Skills": {
+    "description": "游戏 AI 代理的多引擎长期记忆。深度 Godot 4.7+（99 个技能、27 个类型蓝图）+ Bevy 以文档优先的对等实现——审计过的模式、人物编排（分析师 · 审计员 · 构建者）、生产级工程。",
+    "problemSolved": "Game Dev Agentic Skills（GDAS）——面向 Godot 4.7+ 和 Bevy 0.20+ 的代理库。「被遗忘的技能就是失去的力量。」"
+  },
+  "new-silvermoon/awesome-android-agent-skills": {
+    "description": "一套标准化 Agent Skills，教 GitHub Copilot、Claude、Gemini 和 Cursor 了解现代 Android 开发（Kotlin、Jetpack Compose 等）。",
+    "problemSolved": "Agent Skills 是一种为 AI 代理打包能力、指令和最佳实践的标准方式。"
+  },
+  "hashicorp/agent-skills": {
+    "description": "面向 HashiCorp 产品的一批 Agent 技能和 Claude Code 插件。",
+    "problemSolved": "IBM 不对这些第三方工具的性能负责，并可能无法支持由其引起的问题。"
+  },
+  "sunbigfly/ppt-agent-skills": {
+    "description": "一个代码驱动的演示文稿生成框架。像构建软件工程一样生成演示文稿。",
+    "problemSolved": "PPT Agent 以严格的状态机驱动多 Agent 协作，将一句话需求输出为专业级 PPTX 文件，从根源解决传统大模型生成的幻觉、重叠与布局混乱问题。"
+  },
+  "ast-grep/agent-skill": {
+    "description": "",
+    "problemSolved": "这是一个提供 ast-grep 插件的 Claude Code 插件市场。"
+  },
+  "njzjz/nsfc-agent-skills": {
+    "description": "用于写 NSFC 本子的 Agent Skills",
+    "problemSolved": "这是一个遵循 Agent Skills 规范的 NSFC 申请书辅助技能集合，覆盖写作指导、图表制作、文献管理和政策速查。本项目已投入实战，用于真实申请材料的文献检索、结构审阅、逻辑核对、Draw.io 图表制作和提交前检查。"
+  },
+  "sno-ai/agent-skills": {
+    "description": "面向 Claude Code、Codex、Antigravity、Grok、OpenCode 和 Hermes 的代理技能：由另一家厂商的 AI 审查、在使用限额停止工作前的交接、更少的代码，以及由真实运行证明的「完成」。",
+    "problemSolved": "Sno Agent Skills 给 Claude Code、Codex、Antigravity、Grok Build、OpenCode 和 Hermes Agent 提供审查的指令。"
+  },
+  "daixudk96-max/agent-skill-gate": {
+    "description": "Agent Skill 步进治理体系：由程序保证 Agent 不跳步骤（step-gate Rust 门控 + 交付门 + 链治理）。",
+    "problemSolved": "Agent Skill 步进治理：由程序（而非模型）保证 Agent 不能跳步骤。这是一个标准格式的 agent skill（SKILL.md + 运行时 + 工具）。"
+  },
+  "oxylabs/agent-skills": {
+    "description": "Oxylabs 产品的官方 Agent 技能。",
+    "problemSolved": "一个 agent skill 是 AI 编码助手在写代码前加载的一批指令目录。"
+  },
+  "MicrosoftDocs/Agent-Skills": {
+    "description": "面向 Microsoft 与 Azure 的精选代理技能——给 AI 编码助手提供来自 Microsoft Learn 文档的结构化、实时专业知识。",
+    "problemSolved": "技能是包含 Markdown 指令、脚本和资源的文件夹，教 AI 代理如何使用 Azure 服务。"
+  },
+  "darkrishabh/agent-skills-eval": {
+    "description": "一个面向 agentskills.io 风格 AI 代理技能的测试运行器。",
+    "problemSolved": "Agent Skills——Anthropic 给代理领域知识的开放标准——让发布一个 SKILL.md 并假设它有效变得容易。"
+  },
+  "dbt-labs/dbt-agent-skills": {
+    "description": "一个面向 dbt 的精选代理技能集合，帮助 AI 代理更有效地理解和执行 dbt 工作流。",
+    "problemSolved": "Agent Skills 是代理可以发现并使用的指令、脚本和资源文件夹，用于更准确地做事。"
+  },
+  "JimLiu/Illustrated-Agent-Skills": {
+    "description": "《图解Skill——AI提效实战指南》官方 Repo",
+    "problemSolved": "《图解Skill——AI提效实战指南》官方 Repo"
+  },
+  "laravel/agent-skills": {
+    "description": "Laravel 官方代理技能集合。",
+    "problemSolved": "Laravel 的官方代理技能集合，可作为 Claude Code 和 Cursor 的插件使用。"
+  },
+  "skillmatic-ai/awesome-agent-skills": {
+    "description": "Agent Skills 的权威资源——正在革新 AI 代理架构的模块化能力。",
+    "problemSolved": "Claude 的新 Agent Skills——一分钟概览。"
+  },
+  "JackyST0/awesome-agent-skills": {
+    "description": "🤖 精选的 AI Agent Skills 列表，适用于 Cursor、Claude Code、GitHub Copilot 等 AI 编程工具",
+    "problemSolved": "面向代码审查、数据分析、写作等的 Agent Skills 与集合目录。"
+  },
+  "ynulihao/AgentSkillOS": {
+    "description": "通过技能检索与编排，从 20 万+ 技能构建你的代理。",
+    "problemSolved": "AgentSkillOS 是代理技能的操作系统——帮你端到端地发现、组合和运行技能流水线。"
+  },
+  "chenjin-cmd/agent-skills-launch-pack_": {
+    "description": "",
+    "problemSolved": "一组面向中文内容运营场景的 agent skills，覆盖微信公众号、小红书、抖音、视频号和 X/Twitter 的合规起号、定位、选题、内容计划和复盘。"
+  },
+  "elastic/agent-skills": {
+    "description": "官方 Elastic 技能。",
+    "problemSolved": "技能是自包含的包，给 AI 代理知识和工具，以可重复的方式完成特定任务。"
+  },
+  "twostraws/Swift-Concurrency-Agent-Skill": {
+    "description": "面向 Claude Code、Codex 及其他 AI 工具的 Swift 并发代理技能。",
+    "problemSolved": "这个技能是所有这些工作的成果。"
+  },
+  "sleekdotdesign/agent-skills": {
+    "description": "官方 Sleek 代理技能，用于通过 REST API 创建和编辑移动应用设计。包含账号设置、截图和屏幕 HTML。",
+    "problemSolved": "面向 Sleek（AI 驱动的移动应用设计工具）的代理技能。"
+  },
+  "HoangNguyen0403/agent-skills-standard": {
+    "description": "面向编程语言和框架的 Agent Skills 标准与最佳实践集合，帮助 AI 代理遵循框架和编程语言的最佳实践。",
+    "problemSolved": "Agent Skills Standard 是 AI 编码代理的可移植编码标准与工作流层——与 SKILL.md 同步一次，然后…"
+  },
+  "TheQtCompanyRnD/agent-skills": {
+    "description": "面向 Claude Code、Codex、Copilot、Gemini 及其他 AI 编码工具的官方 Qt AI 工程技能。",
+    "problemSolved": "AI 技能打包没有公认的行业标准。"
+  },
+  "ClickHouse/agent-skills": {
+    "description": "ClickHouse 与 ClickHouse Cloud 的官方 Agent Skills。",
+    "problemSolved": "Agent Skills 是扩展 AI 编码代理（Claude Code、Cursor、Copilot 等）的打包指令。"
+  },
+  "firebase/agent-skills": {
+    "description": "Firebase 的 Agent Skills。",
+    "problemSolved": "技能是扩展代理能力的打包指令和脚本，遵循 Agent Skills 格式。"
+  },
+  "zhuyansen/agent-skills-hub": {
+    "description": "AgentSkillsHub（agentskillshub.top）——开源 Claude 技能、MCP 服务器和 AI 代理工具的安全分级目录，每 8 小时刷新。",
+    "problemSolved": "AgentSkillsHub——也被称为 Agent Skills Hub、Claude Skills Hub 或 Claude Skills Marketplace / 库。"
+  },
+  "OWASP/www-project-agentic-skills-top-10": {
+    "description": "OWASP 基金会 Web 仓库。",
+    "problemSolved": "OWASP Agentic Skills Top 10（AST10）是第一个面向 AI 代理技能的全面安全框架。"
+  },
+  "Dokhacgiakhoa/Agent-Skills-4-Vibe-Coding-CLI": {
+    "description": "",
+    "problemSolved": "一条命令统治一切。轻松 Vibe，慵懒代码。"
+  },
+  "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction": {
+    "description": "面向建筑行业的 221 个 AI 技能：BIM 分析、成本估算、排期、文档控制和自动化，配合 Claude Code。",
+    "problemSolved": "一个技能是一个文件——AI 编码助手可以读取和执行的结构化指令。"
+  },
+  "lingzhi227/agent-research-skills": {
+    "description": "面向 Claude Code 的技能——deep-research：系统性学术文献综述。",
+    "problemSolved": "31 个面向 Claude Code 的技能，覆盖完整的学术研究论文生命周期——从文献检索到幻灯片生成。"
+  },
+  "cosmicstack-labs/mercury-agent-skills": {
+    "description": "一个可复用 Mercury Agent、Open Claw 或 Hermes Agent 技能的精选注册表，专为真实开发者工作流、持久记忆和 token 高效执行设计。",
+    "problemSolved": "一个面向 AI 代理的开放 playbook 库。"
+  },
+  "twostraws/Swift-Testing-Agent-Skill": {
+    "description": "面向 Claude Code、Codex 及其他 AI 工具的 Swift Testing 代理技能。",
+    "problemSolved": "这个技能是所有这些工作的成果。"
+  },
+  "AvdLee/Swift-Testing-Agent-Skill": {
+    "description": "一个完全聚焦 Swift Testing 的代理技能，帮你写更好的测试、从 XCTest 迁移、改进测试架构，并自信地采用现代 Swift 测试模式。",
+    "problemSolved": "这个技能把 SwiftLee 文章和 WWDC 材料中的 Swift Testing 指导浓缩成面向实现的方案。"
+  },
+  "twostraws/SwiftData-Agent-Skill": {
+    "description": "面向 Claude Code、Codex 及其他 AI 工具的 SwiftData 代理技能。",
+    "problemSolved": "这个技能是所有这些工作的成果。"
+  },
+  "tianacloud/agent-skills": {
+    "description": "帮助 AI 编码代理使用 TianaCloud 的代理技能。",
+    "problemSolved": "五个基础技能覆盖 Tiana 账号与实例、SQLite、Git、后端服务、密钥和 Web 应用。应用模板由在线目录提供，用户描述需求后，Agent 根据实时目录决定使用模板还是直接开发。"
+  },
+  "arpitg1304/robotics-agent-skills": {
+    "description": "让 AI 编码助手编写生产级机器人软件的代理技能：ROS 2/ROS 1、感知、测试、bringup、安全、LeRobot、模仿与强化学习、MuJoCo 和 Isaac Sim。外加一个在仿真中验证机器人代码的工具链。适用于 Claude Code、Cursor、Copilot 和任何 SKILL.md 代理。",
+    "problemSolved": "十个技能教这个方法：代理把机器人的行为写成命名、带检查步骤的 Python 程序，并在仿真中运行。"
+  },
+  "databricks/databricks-agent-skills": {
+    "description": "Databricks AI 工具：用 Claude Code、Cursor、Codex、GitHub Copilot 及其他 AI 编码代理在 Databricks 上构建的技能与插件。",
+    "problemSolved": "用 Claude Code、Cursor、Codex、GitHub Copilot 等 AI 编码代理在 Databricks 上构建。"
+  },
+  "cloudflare/agent-skills-discovery-rfc": {
+    "description": "一种使用 RFC 8615 中规定的 .well-known URI 路径前缀发现 Agent Skills 的机制。",
+    "problemSolved": "Agent Skills 通过结构化指令、脚本和资源给 AI 代理特定领域的能力。"
+  },
+  "LambdaTest/agent-skills": {
+    "description": "面向 TestMu AI（原 LambdaTest）的 AI 代理技能。",
+    "problemSolved": "TestMu AI 是世界首个全栈 AI Agentic 质量工程平台，让团队智能地测试。"
+  },
+  "disler/agent-sandbox-skill": {
+    "description": "一个管理隔离执行环境的代理技能。",
+    "problemSolved": "这是一个很直接的方式，用扩展你的算力来扩展你的影响力。"
+  },
+  "futantan/agent-skills.md": {
+    "description": "找到很棒的 Agent Skills。",
+    "problemSolved": "Agent Skills 是 AI 代理技能的目录和浏览器。"
+  },
+  "bruc3van/agent-skills-guard": {
+    "description": "一款提供 Agent Skills 安全扫描和可视化管理的桌面应用。",
+    "problemSolved": "当你享受 Claude Code 的 AI 辅助工作时，是否遇到这些困扰：🔐 安全顾虑：想安装新技能，但担心代码风险，不知道如何判断？Agent Skills Guard 专为你解决这些问题。"
+  },
+  "niaka3dayo/agent-skills-vrc-udon": {
+    "description": "教 AI 编码代理生成正确 UdonSharp 代码的技能、规则和验证钩子。",
+    "problemSolved": "编辑器求值的字段初始化器是一个单独的 C# 上下文，可能使用其中一些特性来生成最终字段。"
+  },
+  "Jakeschincariol/chatgpt-youtube-agent-skill": {
+    "description": "11 个运营 YouTube 频道的 ChatGPT 技能。免费、MIT、无需注册、无需 API 密钥。",
+    "problemSolved": "11 个运营 YouTube 频道的 ChatGPT 技能。免费、MIT、无需注册、无需 API 密钥、无需连接任何东西。"
+  },
+  "frankxai/awesome-motion-design-agent-skills": {
+    "description": "精选动态设计代理技能：GSAP、Motion、Remotion、Lottie 和 Rive，用于网页动画、程序化视频和动态 QA。可在 Claude Code、Codex、Copilot 中安装。",
+    "problemSolved": "五个可安装工作流和一个面向 AI 编码代理的 GSAP、Motion、Remotion、Rive、Lottie 和 3D 工具精选目录。"
+  },
+  "AvdLee/Core-Data-Agent-Skill": {
+    "description": "一个聚焦苹果 Core Data 框架的代理技能，帮助数据建模、抓取请求、性能和常见持久化模式。",
+    "problemSolved": "由 Antoine van der Lee 创建，他是一位用 Core Data 构建生产级应用多年的 Swift 专家。"
+  },
+  "Melvynx/video-agent-skills": {
+    "description": "免费 Claude Code 技能，编写、剪辑和发布你的视频：Shorts、Reels、TikTok 和 YouTube。自带渲染引擎，在你自己电脑上运行。",
+    "problemSolved": "免费 Claude Code 技能，编写、剪辑、翻译和发布你的视频：短视频（YouTube Shorts、TikTok、Instagram 等）。"
+  },
+  "keli-wen/agentic-harness-patterns-skill": {
+    "description": "面向 harness 工程的代理技能——记忆、权限、上下文工程、多代理协调。提炼自 Claude Code，Codex CLI 和 Gemini CLI 在路上。中英双语。通过 npx skills add 安装。",
+    "problemSolved": "面向 harness 工程的代理技能——记忆、权限、上下文工程、多代理协调。"
+  },
+  "hoodini/ai-agents-skills": {
+    "description": "🧠 AI Agent Skills 仓库——面向 AI 编码代理（Claude Code、GitHub Copilot、Cursor、Windsurf）的精选技能集合。由 Yuval Avidani 用 GitHub Copilot 通过 VS Code Insiders 创建。",
+    "problemSolved": "SKILL.md 是一个简单、开放、给 AI 代理新能力和专业知识的格式。"
+  },
+  "Kadajett/agent-nestjs-skills": {
+    "description": "",
+    "problemSolved": "上下文也是我的日常工作：我创立了 Semfora，一个把调用图等交给编码代理的语义代码分析引擎。"
+  },
+  "intellectronica/agent-skills": {
+    "description": "@intellectronica 的代理技能。",
+    "problemSolved": "在这些免费教程中了解 Agent Skills 如何定制 AI 代理。"
+  },
+  "LLMSecurity/awesome-agent-skills-security": {
+    "description": "🛡️ 关于代理技能安全的精选资源列表：保护 AI 代理工具使用和技能生态的攻击、防御、框架和基准。",
+    "problemSolved": "🛡️ 关于保护 AI 代理工具使用和技能生态的精选资源列表——攻击、防御、框架、基准。"
+  },
+  "joshuadavidthomas/opencode-agent-skills": {
+    "description": "一个提供代理技能使用工具的 OpenCode 插件。",
+    "problemSolved": "一个面向 OpenCode 的动态技能插件，提供加载和使用可复用 AI 代理技能的工具。"
+  },
+  "michaelheina/threejs-cinematic-skill-for-agents": {
+    "description": "给 AI 代理一张图片，得到一个实时电影感 three.js 场景。一个面向 Claude、Codex 和其他编码代理的开放技能 + 两个完整预告片示例：《Last Autumn on Earth》和《Last Harbor》。",
+    "problemSolved": "给 AI 代理一张图片——得到 three.js 中的实时电影感场景。"
+  },
+  "Misaka-Mikoto-Tech/agent-skills": {
+    "description": "面向 Codex 的可复用 AI 代理技能，包括一个用于安全 Windows 命令调用的 PowerShell 技能和可选的 MCP 工具。",
+    "problemSolved": "一个可复用 AI 代理技能和 MCP 相关工具的个人集合。"
+  },
+  "chrlsio/agent-skills": {
+    "description": "轻量、高性能的跨平台桌面应用，用于在 Claude Code、Cursor、Gemini CLI、Copilot 等之间浏览、同步和管理 AI 代理技能。",
+    "problemSolved": "一个管理 AI 代理技能的跨平台桌面应用。"
+  },
+  "Kyure-A/agent-skills-nix": {
+    "description": "在 Nix 上声明式管理 Agent Skills。",
+    "problemSolved": "默认不安装任何东西：显式选择技能和目标。"
+  },
+  "intertwine/dspy-agent-skills": {
+    "description": "生产级 DSPy 3.2.x 代理技能 + 面向 Claude Code 和 Codex CLI 的验证过的端到端示例——基础、评估、GEPA、BetterTogether 和 RLM。",
+    "problemSolved": "面向编码代理的生产级 DSPy 3.2.x 技能。"
+  },
+  "KalarisLabs/research-agent-skills": {
+    "description": "把任何 AI 代理变成研究副科学家：280+ 个开源代理技能，用于文献综述、假设、实验设计、数据分析、论文写作、引用验证和同行评审。Claude Code、Codex、Cursor、Gemini CLI 和任何 Agent Skills harness。npx skills add KalarisLabs/research-agent-skills",
+    "problemSolved": "每个技能都是一个包含 playbook、参考材料和经过测试脚本的文件夹。"
+  },
+  "agent-ecosystem/skill-validator": {
+    "description": "根据 Agent Skill 规范验证 Skill 内容，并进行额外的内容密度和质量检查。",
+    "problemSolved": "一个验证并评分 Agent Skill 包的 CLI 工具。"
+  },
+  "fugazi/test-automation-skills-agents": {
+    "description": "一个专为 QA 自动化工程师设计的代理、指令和技能实用库，聚焦生产导向的解决方案。",
+    "problemSolved": "唯一的验证是一个无依赖的结构化 linter：0 错误要求；在 CI 中针对涉及 SKILL.md 的 PR 运行。"
+  },
+  "seb1n/awesome-ai-agent-skills": {
+    "description": "103 个即用型 AI 代理技能，用于 Claude Code、OpenAI Codex、Gemini CLI、Cursor、GitHub Copilot、Windsurf 和其他兼容 Agent Skills 的工具。完整的 SKILL.md 工作流——不是链接目录。",
+    "problemSolved": "Agent Skills 是可复用的指令包，教 AI 代理何时以及如何完成一个任务。"
+  },
+  "cafe3310/public-agent-skills": {
+    "description": "提升生活质量的个人代理技能。",
+    "problemSolved": "检索 Obsidian 知识库中关于目标项目的最新记录，快速输出包含目标与交付物、关键时间节点、当前现状、上下游依赖及下一步动作的极简进度汇总。"
+  },
+  "Akxan/ppt-agent-skill": {
+    "description": "🎨 世界级 AI 演示文稿生成器 · 26 种风格 · 18 种图表 · 对标 Linear/Anthropic/Stripe/Apple/NYT——一个把一句话变成设计机构级质量 deck（HTML + 带过渡和动画的可编辑 PPTX）的 Claude Code Skill。",
+    "problemSolved": "一个 Claude Code Skill，模拟万元/页 PPT 设计公司的完整工作流，把一句话变成专业级演示文稿（HTML 预览 + 带切换动画的可编辑 PPTX）。"
+  },
+  "NanmiCoder/skills-agent-proto": {
+    "description": "使用 LangChain 1.0 构建的 Skills Agent，演示 Anthropic Skills 三层加载机制的底层原理。",
+    "problemSolved": "使用 LangChain 1.0 构建的 Skills Agent，演示 Skills 三层加载机制的底层原理。默认使用 Anthropic，也支持 OpenAI / OpenAI-compatible 接口。"
+  },
+  "croffasia/cc-blueprint-toolkit": {
+    "description": "🏗️ 用于智能蓝图驱动开发的 Claude Code 插件。",
+    "problemSolved": "查看带抢先体验和终身许可证的 PRO 版本 → vibecodekit.dev 💎 用代码 CCBLUEPRINT 享 10% 折扣。"
+  },
+  "ai-for-developers/awesome-claude": {
+    "description": "很棒的云计算资源、服务、框架和工具精选列表。",
+    "problemSolved": "面向 Claude——Anthropic 的 AI 助手——的工具、SDK、提示词、教程和社区项目精选列表。"
+  },
+  "ConsciousML/prompt-engineering-hub": {
+    "description": "一个提示词中心，通过生成（或使用现成的）优化提示词，帮你从最喜欢的 LLM 中获得最大价值！",
+    "problemSolved": "一个提示词中心，通过生成（或使用现成的）优化提示词，帮你从最喜欢的 LLM 中获得最大价值！"
+  },
+  "sandipan1/awesome-claude-skills": {
+    "description": "Claude 技能精选列表",
+    "problemSolved": "一个 Claude 技能是一个有序目录，包含指令、代码和资源，Claude 可以用它来执行任务。"
+  },
+  "TaplioOfficial/taplio-linkedin-claude-skills": {
+    "description": "Taplio LinkedIn Claude 技能：26 个免费技能，用于在 LinkedIn 上写作、规划、互动和增长。帖子、钩子、轮播、策略、内容日历、分析、评论和私信，由 Taplio MCP 提供支持。",
+    "problemSolved": "每个技能都是一个自包含的 Markdown 文件，带标准 frontmatter，被 Claude Code、Cowork 和任何兼容的代理使用。"
+  },
+  "linny006/claude-code-plugin-tracker": {
+    "description": "Claude Code 扩展、钩子和插件的实时索引——每 15 分钟从 GitHub 刷新。",
+    "problemSolved": "通过扫描 GitHub 话题，自动发现并索引 Claude Code 插件、扩展和钩子配置。"
+  },
+  "Smaiil/awesome-claude-agents": {
+    "description": "🚀 100+ 生产就绪的 Claude Code 代理和技能，覆盖每个开发者工作流——从代码审查到云端部署。",
+    "problemSolved": "🚀 100+ 生产就绪的 Claude Code 代理、技能和模板精选集合，覆盖每个开发者工作流。"
+  },
+  "ajayfastfooted329/claude-linkedin-post-creator": {
+    "description": "用一个 Claude Code 助手生成 LinkedIn 帖子，它分析你的个人资料和行业趋势，以匹配你的写作风格。",
+    "problemSolved": "这个工具帮你写出有效的 LinkedIn 帖子。"
+  },
+  "leefufufufufu-rgb/claude-personas": {
+    "description": "让 Claude Code 按 MBTI 16 型人格和你对话 · 给 Claude Code 一个人格——16 种 MBTI 类型，自动切换 · 中英双语。",
+    "problemSolved": "问：「这段 SQL 有点慢，帮我优化一下」三处问题：(1) 没走索引；(2) 在 orders 连表上；(3) 用了…"
+  },
+  "sobadgirl/awesome-claude-cn": {
+    "description": "Claude 中文实用资源与账号环境自检工具箱：IP 纯净度 / DNS / WebRTC 防泄漏测试、终端一键只读自检脚本与风控实测精选。",
+    "problemSolved": "这个仓库专门帮国内用 Claude 的朋友解决两件事：第一，提供一套开号和充值前必跑的「网络与环境小测试」（包括纯净度查询站、DNS/WebRTC 防泄漏测试、终端一键只读自检脚本与风控实测精选）。"
+  },
+  "mustafayilmazart/kesif-claude-skills": {
+    "description": "14 个生产就绪的 Claude Code 技能——TTS、视频、NotebookLM、YouTube、token 优化、提示词工程。",
+    "problemSolved": "一个提升生产力的精炼 Claude Code 技能集——作者在自己的工作流中内部使用过。"
+  }
+}

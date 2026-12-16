@@ -378,9 +378,16 @@ function fmtStars(n) {
   if (n >= 1e3) return (n / 1e3).toFixed(1) + 'k';
   return String(n);
 }
+var ZH_TRANSLATIONS = {};
 function esc(s) {
   if (!s) return '';
   return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+/* 中文模式取译文字段；字典里没有就退回英文原文 */
+function zhText(s, field) {
+  if (currentLang !== 'zh') return s[field] || '';
+  var entry = ZH_TRANSLATIONS[s.fullName];
+  return (entry && entry[field]) || s[field] || '';
 }
 function getParam(name) {
   return new URLSearchParams(window.location.search).get(name);
@@ -403,7 +410,7 @@ function renderAll(skill) {
     '<div class="repo-info-main">' +
       '<div class="repo-title"><a href="' + esc(skill.url) + '" target="_blank">' + esc(skill.fullName) + '</a></div>' +
       '<div class="repo-sub">@' + esc(author) + ' · ' + esc(skill.language || 'Unknown') + ' · ' + esc(skill.category || 'Other') + ' · ' + t('license') + ': ' + esc(skill.license || 'N/A') + '</div>' +
-      '<div class="repo-desc-full">' + esc(skill.description) + '</div>' +
+      '<div class="repo-desc-full">' + esc(zhText(skill, 'description')) + '</div>' +
       '<div class="repo-topics">' + topics.map(function(t2) { return '<span class="topic-tag">' + esc(t2) + '</span>'; }).join('') + '</div>' +
     '</div>' +
     '<a href="' + esc(skill.url) + '" target="_blank" class="gh-btn">' +
@@ -425,7 +432,7 @@ function renderAll(skill) {
     }
     html += '<div class="solved-block">' +
       '<div class="solved-label">' + t('solvedTitle') + fbBadge + confTxt + '</div>' +
-      '<div class="solved-text">' + esc(skill.problemSolved) + '</div>' +
+      '<div class="solved-text">' + esc(zhText(skill, 'problemSolved')) + '</div>' +
       srcHtml +
     '</div>';
   }
@@ -463,7 +470,7 @@ function renderAll(skill) {
     similar.forEach(function(s) {
       html += '<a href="detail.html?id=' + encodeURIComponent(s.fullName) + '" class="similar-card">' +
         '<div class="similar-card-name">' + esc(s.fullName) + '</div>' +
-        '<div class="similar-card-desc">' + esc(s.description) + '</div>' +
+        '<div class="similar-card-desc">' + esc(zhText(s, 'description')) + '</div>' +
         '<div class="similar-card-stats">' +
           '<span>☆ ' + fmtStars(s.stars) + '</span>' +
           '<span>⇣ ' + fmtStars(s.forks) + '</span>' +
@@ -509,7 +516,7 @@ function fetchReadme(skill) {
     .catch(function() {
       // Fallback: try to get description + topics
       var fallback = '';
-      if (skill.description) fallback += '<p>' + esc(skill.description) + '</p>';
+      if (skill.description) fallback += '<p>' + esc(zhText(skill, 'description')) + '</p>';
       if (skill.homepage) fallback += '<p><a href="' + esc(skill.homepage) + '" target="_blank">Homepage</a></p>';
       if (skill.topics && skill.topics.length > 0) {
         fallback += '<p>Topics: ' + skill.topics.map(function(t2) { return '<code>' + esc(t2) + '</code>'; }).join(' ') + '</p>';
@@ -655,7 +662,15 @@ function init() {
     return;
   }
 
-  fetch('data/skills.json')
+  // 先加载翻译字典，再加载主数据，避免首次渲染时字典未就绪显示英文。
+  // 字典加载失败不影响主数据，降级为英文原文。
+  fetch('data/zh-translations.json')
+    .then(function(res) { return res.ok ? res.json() : {}; })
+    .catch(function() { return {}; })
+    .then(function(dict) {
+      ZH_TRANSLATIONS = dict || {};
+      return fetch('data/skills.json');
+    })
     .then(function(res) {
       if (!res.ok) throw new Error('HTTP ' + res.status);
       return res.json();
