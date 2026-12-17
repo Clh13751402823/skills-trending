@@ -52,6 +52,23 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/fetch-skills.js
 
+      # 数据已更新，但新采集的仓库不一定有中文。这里只报告缺口、不阻断推送：
+      # 数据照常上线（英文回退），缺口写进本次运行摘要，并让该步骤报红提示。
+      - name: 中文翻译覆盖率检查
+        continue-on-error: true
+        run: |
+          set +e
+          node scripts/check-translations.js > /tmp/zhcheck.txt 2>&1
+          rc=$?
+          cat /tmp/zhcheck.txt
+          {
+            echo "### 中文翻译覆盖率"
+            echo '```'
+            cat /tmp/zhcheck.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit $rc
+
       - name: Commit & Push Data
         run: |
           git config user.name "github-actions[bot]"

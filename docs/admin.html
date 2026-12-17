@@ -120,7 +120,13 @@ body {
 .stat-value.blue { color: var(--accent-blue); }
 .stat-value.purple { color: var(--accent-purple); }
 .stat-value.green { color: var(--accent-green); }
+.stat-value.orange { color: var(--accent-orange); }
 .stat-sub { color: var(--text-muted); font-size: 12px; }
+
+.coverage-head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 12px; }
+.coverage-note { color: var(--text-muted); font-size: 13px; }
+.coverage-list { display: flex; flex-direction: column; gap: 6px; }
+.coverage-list .miss { font-size: 13px; color: var(--accent-orange); font-family: monospace; word-break: break-all; }
 
 .section {
   background: var(--bg-surface);
@@ -296,6 +302,16 @@ body {
     </div>
   </div>
 
+  <!-- 中文翻译覆盖 -->
+  <div class="section">
+    <div class="section-title" data-i18n="coverageTitle">中文翻译覆盖</div>
+    <div class="coverage-head">
+      <span class="stat-value green" id="coverageCount">—</span>
+      <span class="coverage-note" id="coverageNote"></span>
+    </div>
+    <div class="coverage-list" id="coverageList"></div>
+  </div>
+
   <!-- Log output -->
   <div class="section">
     <div class="section-title" data-i18n="logTitle">更新日志</div>
@@ -354,6 +370,7 @@ var I18N = {
     help4Title: '方式 4: Vercel/CloudStudio Cron',
     help4Desc: '部署后可设置定时任务，每天 0:00 触发数据刷新接口。',
     logStart: '开始更新数据...', logFetched: '已获取 {n} 个仓库', logDone: '数据更新完成！共 {n} 个仓库，{s} 颗星', logError: '更新失败: {msg}',
+    coverageTitle: '中文翻译覆盖', coverageOk: '全部已翻译', coverageMissing: '缺 {n} 个未翻译仓库：',
   },
   en: {
     pageTitle: 'Data Admin — SkillTrends',
@@ -375,6 +392,7 @@ var I18N = {
     help4Title: 'Option 4: Vercel/CloudStudio Cron',
     help4Desc: 'After deployment, configure scheduled task to trigger data refresh API daily at 0:00.',
     logStart: 'Starting data update...', logFetched: 'Fetched {n} repositories', logDone: 'Update complete! {n} repos, {s} stars', logError: 'Update failed: {msg}',
+    coverageTitle: 'Chinese Translation Coverage', coverageOk: 'All translated', coverageMissing: '{n} untranslated:',
   }
 };
 
@@ -382,6 +400,7 @@ var currentLang = localStorage.getItem('skilltrends_lang') || 'zh';
 var t = function(key) { return I18N[currentLang][key] || key; };
 var L = function(zh, en) { return currentLang === 'zh' ? zh : en; };
 var DATA = null;
+var ZH = {};
 var SEARCH_QUERIES = [
   { q: 'topic:claude-skills+stars:>50', label: 'Claude Skills' },
   { q: 'topic:agent-skills+stars:>50', label: 'Agent Skills' },
@@ -581,7 +600,35 @@ function classifySkill(r) {
   return 'Other';
 }
 
+function loadTranslations() {
+  fetch('data/zh-translations.json')
+    .then(function(r) { return r.json(); })
+    .then(function(z) { ZH = z || {}; renderCoverage(); })
+    .catch(function() {});
+}
+
+// 统计 allSkills 里缺中文（description 与 problemSolved 都空）的仓库，展示在后台
+function renderCoverage() {
+  if (!DATA || !DATA.allSkills) return;
+  var el = document.getElementById('coverageList');
+  if (!el) return;
+  var all = DATA.allSkills;
+  var missing = all.filter(function(s) {
+    var e = ZH[s.fullName];
+    return !(e && (e.description || e.problemSolved));
+  });
+  var total = all.length, covered = total - missing.length;
+  var countEl = document.getElementById('coverageCount');
+  countEl.textContent = covered + ' / ' + total;
+  countEl.className = 'stat-value ' + (missing.length ? 'orange' : 'green');
+  document.getElementById('coverageNote').textContent = missing.length
+    ? t('coverageMissing').replace('{n}', missing.length)
+    : t('coverageOk');
+  el.innerHTML = missing.map(function(n) { return '<div class="miss">· ' + esc(n) + '</div>'; }).join('');
+}
+
 function loadData() {
+  loadTranslations();
   // Try localStorage first (newer data)
   var cached = localStorage.getItem('skilltrends_data');
   if (cached) {
@@ -629,11 +676,12 @@ function renderAll() {
     return '<div class="cat-row">' +
       '<div class="cat-name">' + esc(c.name) + '</div>' +
       '<div><div class="progress-bar"><div class="progress-fill" style="width:' + pct + '%"></div></div></div>' +
-      '<div class="cat-count">' + c.count + ' skills</div>' +
+      '<div class="cat-count">' + c.count + L(' 个技能', ' skills') + '</div>' +
       '<div class="cat-stars">' + fmtNum(c.totalStars) + ' ★</div>' +
     '</div>';
   }).join('');
   document.getElementById('catList').innerHTML = html;
+  renderCoverage();
 }
 
 function downloadData() {
@@ -648,6 +696,7 @@ function downloadData() {
 }
 
 // Init
+setLang(currentLang); // 首次加载即套用当前语言，否则会显示 HTML 里的英文静态默认值
 loadData();
 </script>
 </body>
