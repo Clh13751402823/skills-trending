@@ -1707,5 +1707,9 @@
   "doorlessai/explainer-video": {
     "description": "用纯 Three.js 和 Canvas 代码复刻 100 多个爆款 YouTube 3D 与动画频道（Vox、Kurzgesagt、Fern、3Blue1Brown 等）的视觉风格，AI 视频成本近乎为 0。适用于 Claude Code、Codex、Antigravity 和 Cursor。",
     "problemSolved": "支持多语言界面：EN · 简中 · 日本語 · 한국어 · FR · PT-BR · TR · ID · ES。"
+  },
+  "Leonxlnx/cinetic": {
+    "description": "用代码制作电影感的发布短片和动态设计，由你的编程助手来执导。",
+    "problemSolved": "Cinetic v3 是给编程助手用的动态设计技能。"
   }
 }
