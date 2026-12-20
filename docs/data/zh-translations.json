@@ -1711,5 +1711,9 @@
   "Leonxlnx/cinetic": {
     "description": "用代码制作电影感的发布短片和动态设计，由你的编程助手来执导。",
     "problemSolved": "Cinetic v3 是给编程助手用的动态设计技能。"
+  },
+  "nexu-io/opengame": {
+    "description": "超级游戏代理（Super Game Agent）——用 AI 做出你的第一款赚 10 万美元的游戏。支持 Unity 与虚幻引擎，适配 20+ 编程助手（Claude Code、Codex、DeepSeek），内含 100+ 可二次创作的爆款游戏。可把 3D 与小游戏发布到 TapTap、微信、抖音、Telegram、itch.io，并把可玩广告投放到 9 大网络（AppLovin、Meta、TikTok 等）。",
+    "problemSolved": "超级游戏代理——用 AI 做出你的第一款赚 10 万美元的游戏。"
   }
 }
