@@ -1,34 +1,34 @@
 {
   "thedotmack/claude-mem": {
-    "pushedAt": "2026-12-22T04:55:24Z",
+    "pushedAt": "2026-12-22T15:20:32Z",
     "problemSolved": "CMEM is a token created by a 3rd party but officially embraced by the creator of Claude-Mem (Alex Newman, @thedotmack).",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "CMEM is a token created by a 3rd party but officially embraced by the creator of Claude-Mem (Alex Newman, @thedotmack). The token acts as a community catalyst for growth and a vehicle for bringing CMEM to the developers",
     "confidence": 0.95
   },
   "paperclipai/paperclip": {
-    "pushedAt": "2026-12-22T06:03:33Z",
+    "pushedAt": "2026-12-22T15:40:41Z",
     "problemSolved": "If OpenClaw is an employee, Paperclip is the company.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "ation for teams of AI agents. If OpenClaw is an employee, Paperclip is the company. Paperclip is a Node.js server and React UI that orchestrates a team of AI agents to run a business.",
     "confidence": 0.95
   },
   "tt-a1i/archify": {
-    "pushedAt": "2026-12-22T02:34:23Z",
+    "pushedAt": "2026-12-22T15:32:28Z",
     "problemSolved": "The engineering behind the experience Layout judgment, with automatic placement when you want it — the agent chooses hi…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "The engineering behind the experience Layout judgment, with automatic placement when you want it — the agent chooses hierarchy, spacing, routes, and emphasis. Architecture diagrams can opt into , which places components from their relationships and keeps any",
     "confidence": 0.8
   },
   "KnowifyLab/Understand-Anything": {
-    "pushedAt": "2026-12-21T15:06:26Z",
+    "pushedAt": "2026-12-22T11:02:16Z",
     "problemSolved": "/understand-chat How does the payment flow work?",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "/understand-chat How does the payment flow work?",
     "confidence": 0.77
   },
   "code-yeongyu/oh-my-openagent": {
-    "pushedAt": "2026-12-22T05:59:41Z",
+    "pushedAt": "2026-12-22T15:32:16Z",
     "problemSolved": "Just type \"mass ulw\" with your prompt - now you are the master of graph engineering.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "c subscriptions, all covered. Just type \"mass ulw\" with your prompt - now you are the master of graph engineering. Multi-model ultracode, together with a better memory system. (The right panel is omo-herdr-dag.) [!",
@@ -63,14 +63,14 @@
     "confidence": 0.65
   },
   "wshobson/agents": {
-    "pushedAt": "2026-12-21T20:42:08Z",
+    "pushedAt": "2026-12-22T15:21:44Z",
     "problemSolved": "Verified is a paid product from Major7 Apps, founded by this repository’s maintainer.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "the agents Verified waitlist. Verified is a paid product from Major7 Apps, founded by this repository’s maintainer. Use one collection of plugins, agents, skills, and commands across Claude Code, OpenAI Codex CLI, C",
     "confidence": 0.95
   },
   "alchaincyf/nuwa-skill": {
-    "pushedAt": "2026-12-21T09:04:39Z",
+    "pushedAt": "2026-12-22T09:36:01Z",
     "problemSolved": "花叔 Huashu — AI Native Coder，独立开发者，代表作：小猫补光灯（AppStore 付费榜 Top1）",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "花叔 Huashu — AI Native Coder，独立开发者，代表作：小猫补光灯（AppStore 付费榜 Top1）",
@@ -91,7 +91,7 @@
     "confidence": 0.75
   },
   "alchaincyf/huashu-design": {
-    "pushedAt": "2026-12-21T09:04:42Z",
+    "pushedAt": "2026-12-22T09:35:56Z",
     "problemSolved": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种…",
     "problemSolvedSource": "description_fallback",
     "sourceSnippet": "",
@@ -105,7 +105,7 @@
     "confidence": 0.82
   },
   "nanocoai/nanoclaw": {
-    "pushedAt": "2026-12-22T00:37:33Z",
+    "pushedAt": "2026-12-22T15:34:02Z",
     "problemSolved": "OpenClaw is an impressive project, but I wouldn't have been able to sleep if I had given complex software I didn't unde…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "OpenClaw is an impressive project, but I wouldn't have been able to sleep if I had given complex software I didn't understand full access to my life. OpenClaw has nearly half a million lines of code, 53 config files, and 70+ dependencies. Its securi",
@@ -189,7 +189,7 @@
     "confidence": 0.75
   },
   "NevaMind-AI/memU": {
-    "pushedAt": "2026-12-21T05:21:06Z",
+    "pushedAt": "2026-12-22T09:38:39Z",
     "problemSolved": "Personal memory across agents",
     "problemSolvedSource": "description_fallback",
     "sourceSnippet": "",
@@ -238,7 +238,7 @@
     "confidence": 0.95
   },
   "alchaincyf/zhangxuefeng-skill": {
-    "pushedAt": "2026-10-13T06:56:37Z",
+    "pushedAt": "2026-12-22T09:36:10Z",
     "problemSolved": "动画由 huashu-design skill 制作 「社会就是一个大筛子，用学历筛孩子，用房子筛父母，用工作筛家庭。",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "动画由 huashu-design skill 制作 「社会就是一个大筛子，用学历筛孩子，用房子筛父母，用工作筛家庭。」 张雪峰的认知操作系统。不是语录合集，是可运行的思维框架。 基于5本著作、15+篇权威媒体深度采访、30+条一手语录、 11个关键决策记录和完整人生时间线的深度调研， 提炼5个核心心智模型、8条决策",
@@ -280,21 +280,21 @@
     "confidence": 0.75
   },
   "WenyuChiou/awesome-agentic-ai-zh": {
-    "pushedAt": "2026-12-22T05:52:48Z",
+    "pushedAt": "2026-12-22T12:15:21Z",
     "problemSolved": "一張引導初學者從零到一學習 AI Agent 的地圖。",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "一張引導初學者從零到一學習 AI Agent 的地圖。 手機閱讀請使用線上文件站。",
     "confidence": 0.53
   },
   "gosom/google-maps-scraper": {
-    "pushedAt": "2026-12-21T17:23:07Z",
+    "pushedAt": "2026-12-22T06:39:17Z",
     "problemSolved": "Turn Google Maps searches into business data you can use.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Turn Google Maps searches into business data you can use. Get names, phone numbers, websites, ratings, hours, and locations in CSV or JSON. Add website email",
     "confidence": 0.75
   },
   "alchaincyf/huashu-art-motion": {
-    "pushedAt": "2026-12-11T09:10:16Z",
+    "pushedAt": "2026-12-22T09:36:14Z",
     "problemSolved": "Basic code animation requires no voice or image-generation account. English 简体中文 Bahasa Indonesia 日本語",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Basic code animation requires no voice or image-generation account. Reuse existing assets first; when generation is needed, use the user's chosen provider and the tool",
@@ -322,7 +322,7 @@
     "confidence": 0
   },
   "alchaincyf/darwin-skill": {
-    "pushedAt": "2026-12-11T09:08:38Z",
+    "pushedAt": "2026-12-22T09:36:07Z",
     "problemSolved": "当你有 10 个 Skills 时可以手动维护；有 60 个以上时，你需要一个系统。 传统的 Skill 审查看的是文档：格式对不对、步骤有没有编号、路径能不能访问。",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Agent Skill 生态在快速扩张。当你有 10 个 Skills 时可以手动维护；有 60 个以上时，你需要一个系统。 传统的 Skill 审查看的是文档：格式对不对、步骤有没有编号、路径能不能访问。但一个格式完美的 Skill，跑出来可能并不比不装它更好。达尔文只认一个判据：装上这个 skill 之后，agent ",
@@ -343,7 +343,7 @@
     "confidence": 0.87
   },
   "sergebulaev/linkedin-skills": {
-    "pushedAt": "2026-12-15T11:04:37Z",
+    "pushedAt": "2026-12-22T11:04:28Z",
     "problemSolved": "Publora is a publishing API that handles LinkedIn's quirks (3 different URL formats, reaction type mismatches, thread f…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Publora is a publishing API that handles LinkedIn's quirks (3 different URL formats, reaction type mismatches, thread flattening bugs). The free tier gives you 15 posts/month. Publora also ships official MCP skills ( ): one skill per p",
@@ -357,7 +357,7 @@
     "confidence": 0.76
   },
   "ikaijua/Awesome-AITools": {
-    "pushedAt": "2026-12-22T05:58:29Z",
+    "pushedAt": "2026-12-22T15:40:01Z",
     "problemSolved": "Weekly new entries: click Watch → Custom → Releases , or subscribe via RSS English 中文 This repo collects awesome AI too…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Weekly new entries: click Watch → Custom → Releases , or subscribe via RSS English 中文 This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together! Please use the following template as ",
@@ -378,21 +378,21 @@
     "confidence": 0.95
   },
   "zenstory-ai/drama-skills": {
-    "pushedAt": "2026-12-21T08:43:49Z",
+    "pushedAt": "2026-12-22T11:04:10Z",
     "problemSolved": "Drama Skills 覆盖 AI 短剧与漫剧从点子或原著到成片的全流程：原著分析 → 分集剧本 → 视觉设定 → 图片提示词与分镜 → 视频提示词 → 确认后生产 → 剪辑成片 → 审查。",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Drama Skills 覆盖 AI 短剧与漫剧从点子或原著到成片的全流程：原著分析 → 分集剧本 → 视觉设定 → 图片提示词与分镜 → 视频提示词 → 确认后生产 → 剪辑成片 → 审查。它以 12 个技能的形式装进你常用的编程 Agent（Claude Code、Codex、Antigravity 及其他支持 Agent Skill 规范的环境），直接使用当前 Agent 的模型写作",
     "confidence": 0.82
   },
   "michael-denyer/pstack-claude": {
-    "pushedAt": "2026-12-22T05:51:13Z",
+    "pushedAt": "2026-12-22T14:58:40Z",
     "problemSolved": "Lauren Tan's pstack is an opinionated Cursor skill stack that improves agent outcomes.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Lauren Tan's pstack is an opinionated Cursor skill stack that improves agent outcomes. This is a port for Claude Code, Codex, Pi, GitHub Copilot, Muse, and other agent harnesses. It trac",
     "confidence": 0.95
   },
   "zenbu-labs/terminal-browser": {
-    "pushedAt": "2026-12-21T23:38:03Z",
+    "pushedAt": "2026-12-22T10:08:47Z",
     "problemSolved": "A real browser that runs inside your terminal",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "A real browser that runs inside your terminal",
@@ -413,7 +413,7 @@
     "confidence": 0.95
   },
   "oil-oil/oil-ui": {
-    "pushedAt": "2026-12-16T09:01:06Z",
+    "pushedAt": "2026-12-22T15:33:51Z",
     "problemSolved": "English · 中文 · 日本語 · 한국어 · Deutsch · Español",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "English · 中文 · 日本語 · 한국어 · Deutsch · Español",
@@ -441,7 +441,7 @@
     "confidence": 0.95
   },
   "Ar9av/obsidian-wiki": {
-    "pushedAt": "2026-12-20T03:33:49Z",
+    "pushedAt": "2026-12-22T14:09:11Z",
     "problemSolved": "New knowledge merges into existing pages.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "piles, it doesn't accumulate. New knowledge merges into existing pages. Contradictions get flagged. Nothing gets duplicated. It only reads what changed. A manifest tracks ",
@@ -462,17 +462,17 @@
     "confidence": 0.75
   },
   "erkamyaman/unslop-anything": {
-    "pushedAt": "2026-12-21T20:31:13Z",
+    "pushedAt": "2026-12-22T06:17:45Z",
     "problemSolved": "A skill for your coding agent that finds what makes an app look generated and fixes it, starting with what users actual…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "der the starry, starry night. A skill for your coding agent that finds what makes an app look generated and fixes it, starting with what users actually complain about. Then tell your agent: Works in Claude Code, Codex, Cursor, OpenCode, Gemini CLI and GitHub Copilot ",
     "confidence": 0.69
   },
   "zhuyansen/awesome-claude-video-skills": {
-    "pushedAt": "2026-12-21T17:00:15Z",
+    "pushedAt": "2026-12-22T15:35:13Z",
     "problemSolved": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video: HyperFrames, Remotion…",
     "problemSolvedSource": "ai_summary",
-    "sourceSnippet": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video: HyperFrames, Remotion, motion graphics, editing, explainers, avatars. 724 repos, each one read and security-graded by AgentSkillsHub (agentskillshub.top). Live page with",
+    "sourceSnippet": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video: HyperFrames, Remotion, motion graphics, editing, explainers, avatars. 730 repos, each one read and security-graded by AgentSkillsHub (agentskillshub.top). Live page with",
     "confidence": 0.75
   },
   "davepoon/buildwithclaude": {
@@ -504,7 +504,7 @@
     "confidence": 0.82
   },
   "Natively-AI-assistant/natively-cluely-ai-assistant": {
-    "pushedAt": "2026-12-22T04:58:06Z",
+    "pushedAt": "2026-12-22T11:26:35Z",
     "problemSolved": "Natively is free for personal use with your own API keys, or ready in a minute with no keys on a 30-minute free trial a…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Natively is free for personal use with your own API keys, or ready in a minute with no keys on a 30-minute free trial and plans from $8/month. It stores your meetings on your machine, works with any LLM or fully offline with Ollama, and inclu",
@@ -602,7 +602,7 @@
     "confidence": 0.75
   },
   "romainsimon/paperasse": {
-    "pushedAt": "2026-11-12T15:12:52Z",
+    "pushedAt": "2026-12-22T13:57:01Z",
     "problemSolved": "Des skills pour agents IA spécialisés dans la bureaucratie française.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Des skills pour agents IA spécialisés dans la bureaucratie française. Parce que quelqu'un devait le faire, et ce quelqu'un n'a pas besoin de pause café.",
@@ -700,7 +700,7 @@
     "confidence": 0.75
   },
   "morluto/rea": {
-    "pushedAt": "2026-12-22T05:57:43Z",
+    "pushedAt": "2026-12-22T15:33:30Z",
     "problemSolved": "Understand how it works, down to the binary level. Ask your coding agent about an app, a game or a website.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "See a feature you like. Understand how it works, down to the binary level. Ask your coding agent about an app, a game or a website. REA lets it look inside, explain how a fea",
@@ -721,21 +721,21 @@
     "confidence": 0.82
   },
   "garrytan/gstack": {
-    "pushedAt": "2026-12-22T05:45:28Z",
+    "pushedAt": "2026-12-22T15:40:15Z",
     "problemSolved": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, f…",
     "problemSolvedSource": "description_fallback",
     "sourceSnippet": "",
     "confidence": 0
   },
   "Leonxlnx/taste-skill": {
-    "pushedAt": "2026-12-22T05:48:37Z",
+    "pushedAt": "2026-12-22T13:22:26Z",
     "problemSolved": "English · 한국어 · 简体中文 · Français · Deutsch &nbsp; &nbsp; &nbsp; Taste Skill 2.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "English · 한국어 · 简体中文 · Français · Deutsch &nbsp; &nbsp; &nbsp; Taste Skill 2.6 helps your coding agent design and build websites, portfolios and dashboards. Give it a brief and your assets. It picks a layout, writes the copy and checks the result in a brow",
     "confidence": 0.89
   },
   "pbakaus/impeccable": {
-    "pushedAt": "2026-12-22T05:26:10Z",
+    "pushedAt": "2026-12-22T15:06:34Z",
     "problemSolved": "Cards nested in cards, gray text on colored backgrounds, a rounded-square icon tile above every heading.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "ng. Purple-to-blue gradients. Cards nested in cards, gray text on colored backgrounds, a rounded-square icon tile above every heading. Ask an agent for a page with no other guidance and these show up again and again, across models and",
@@ -756,21 +756,21 @@
     "confidence": 0.95
   },
   "heygen-com/hyperframes": {
-    "pushedAt": "2026-12-22T06:00:57Z",
+    "pushedAt": "2026-12-22T15:38:10Z",
     "problemSolved": "HyperFrames is HeyGen's AI video editor for people and agents.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a video you love, and get a real project you ca",
     "confidence": 0.95
   },
   "career-ops-hq/career-ops": {
-    "pushedAt": "2026-12-22T06:00:40Z",
+    "pushedAt": "2026-12-22T15:32:51Z",
     "problemSolved": "I'm Santiago Fernández de Valderrama Aparicio (santifer), a former founder: I built and sold a business that still runs…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "I'm Santiago Fernández de Valderrama Aparicio (santifer), a former founder: I built and sold a business that still runs with my name on it. I built career-ops to manage my own job search, and it worked: it landed me a Head of Applied AI ro",
     "confidence": 0.82
   },
   "mvanhorn/last30days-skill": {
-    "pushedAt": "2026-12-21T14:21:27Z",
+    "pushedAt": "2026-12-22T06:28:06Z",
     "problemSolved": "The runtime skill spec lives in skills/last30days/SKILL.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "acks the current v5 pipeline. The runtime skill spec lives in skills/last30days/SKILL.md, which is the source of truth for the latest command and setup behavior. Claude Code (recommended — auto-updates via marketplace): Codex, Cursor, Copilot, Gemini CLI, or an",
@@ -805,21 +805,21 @@
     "confidence": 0.95
   },
   "hesreallyhim/awesome-claude-code": {
-    "pushedAt": "2026-12-22T03:07:04Z",
+    "pushedAt": "2026-12-22T15:06:00Z",
     "problemSolved": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champio…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC. A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notc",
     "confidence": 0.75
   },
   "alibaba/open-code-review": {
-    "pushedAt": "2026-12-22T02:33:58Z",
+    "pushedAt": "2026-12-22T12:09:08Z",
     "problemSolved": "Open Code Review is an AI-powered code review CLI tool.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Open Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's internal official AI code review assistant — over the past two yea",
     "confidence": 0.95
   },
   "CherryHQ/cherry-studio": {
-    "pushedAt": "2026-12-22T06:05:07Z",
+    "pushedAt": "2026-12-22T15:32:56Z",
     "problemSolved": "Cherry Studio is an AI workstation for Windows, macOS, and Linux.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Cherry Studio is an AI workstation for Windows, macOS, and Linux. Chat with multiple models, work with agents, build knowledge bases, create images, and automate eve",
@@ -833,7 +833,7 @@
     "confidence": 0.8
   },
   "sickn33/agentic-awesome-skills": {
-    "pushedAt": "2026-12-21T21:21:43Z",
+    "pushedAt": "2026-12-22T13:29:22Z",
     "problemSolved": "Agentic Awesome Skills is a library of 3,899+ installable skills for AI coding agents.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Agentic Awesome Skills is a library of 3,899+ installable skills for AI coding agents. Each file gives your agent a repeatable way to tackle a task, from reviewing a pull request to plan",
@@ -861,14 +861,14 @@
     "confidence": 0.75
   },
   "davila7/claude-code-templates": {
-    "pushedAt": "2026-12-22T03:50:59Z",
+    "pushedAt": "2026-12-22T15:30:02Z",
     "problemSolved": "Claude Code is configured through small files: skills, subagents, slash commands, hooks, MCP servers and settings.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Claude Code is configured through small files: skills, subagents, slash commands, hooks, MCP servers and settings. Claude Code Templates collects more than 1,980 of them in one catalog at aitmpl.com, where you can ",
     "confidence": 0.82
   },
   "topoteretes/cognee": {
-    "pushedAt": "2026-12-21T17:42:37Z",
+    "pushedAt": "2026-12-22T15:39:58Z",
     "problemSolved": "Bring documentation, conversations, tickets, code, and agent work into shared memory.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Build a Company Brain. Bring documentation, conversations, tickets, code, and agent work into shared memory. Help your team and agents connect a decision to the discussion and implementation behind it. Explor",
@@ -917,7 +917,7 @@
     "confidence": 0.95
   },
   "citrolabs/ego-lite": {
-    "pushedAt": "2026-12-22T04:23:54Z",
+    "pushedAt": "2026-12-22T14:49:26Z",
     "problemSolved": "The fastest browser for AI agents to run web automation English · ego (lite) is a browser where you and your AI agents…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "The fastest browser for AI agents to run web automation English · ego (lite) is a browser where you and your AI agents work in parallel. Your agents run their browser tasks in their own Spaces, isolated workspaces inside the same browse",
@@ -938,7 +938,7 @@
     "confidence": 0.69
   },
   "eclipse-theia/theia": {
-    "pushedAt": "2026-12-22T00:27:56Z",
+    "pushedAt": "2026-12-22T15:35:58Z",
     "problemSolved": "Eclipse Theia is an extensible framework to develop full-fledged multi-language Cloud & Desktop IDEs and tools with sta…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Eclipse Theia is an extensible framework to develop full-fledged multi-language Cloud & Desktop IDEs and tools with state-of-the-art web technologies.",
@@ -987,28 +987,28 @@
     "confidence": 0.95
   },
   "kajisho5/ffmpeg-skill": {
-    "pushedAt": "2026-12-22T05:14:13Z",
+    "pushedAt": "2026-12-22T09:25:08Z",
     "problemSolved": "SPEC (Self-Producing Execution Contract) is the name this project's author, kajisho5, gave the pattern the tool layer i…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "SPEC (Self-Producing Execution Contract) is the name this project's author, kajisho5, gave the pattern the tool layer is built on: each tool's — the part of its contract that has to track the CLI exactly, flag for flag — is never hand-authored side by side with the code.",
     "confidence": 0.95
   },
   "erkamyaman/rust-anything": {
-    "pushedAt": "2026-12-21T22:52:17Z",
+    "pushedAt": "2026-12-22T10:05:35Z",
     "problemSolved": "The two calls above exercised every line of the TypeScript function.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "The two calls above exercised every line of the TypeScript function. Replace with and the wrong port passes both cases with the same line coverage. The hard part of a m",
     "confidence": 0.8
   },
   "alibaba/zvec": {
-    "pushedAt": "2026-12-22T04:00:52Z",
+    "pushedAt": "2026-12-22T09:42:50Z",
     "problemSolved": "English 中文 Zvec is an open-source, in-process vector database — lightweight, lightning-fast, and designed to embed dire…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "English 中文 Zvec is an open-source, in-process vector database — lightweight, lightning-fast, and designed to embed directly into applications. Battle-tested within Alibaba Group, it delivers production-grade, low-latency and scalable similari",
     "confidence": 0.95
   },
   "eigent-ai/eigent": {
-    "pushedAt": "2026-12-21T17:53:14Z",
+    "pushedAt": "2026-12-22T15:21:23Z",
     "problemSolved": "[Official Site][eigent-site] · Eigent CLI · Demos · [Documents][docs-site] · [Feedback][github-issue-link] English · Po…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "[Official Site][eigent-site] · Eigent CLI · Demos · [Documents][docs-site] · [Feedback][github-issue-link] English · Português · 简体中文 · 日本語 · Español · Deutsch Eigent is an open-source AI workspace. Start with Single Agent to research a topic, edit files, or debug code. Switch to Multi-Agent Workf",
@@ -1057,7 +1057,7 @@
     "confidence": 0
   },
   "Agents365-ai/drawio-skill": {
-    "pushedAt": "2026-12-18T14:35:29Z",
+    "pushedAt": "2026-12-22T13:02:06Z",
     "problemSolved": "English · 中文 · 日本語 · 📖 Online Docs A skill that turns natural language and real system sources into maintainable archi…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "English · 中文 · 日本語 · 📖 Online Docs A skill that turns natural language and real system sources into maintainable architecture models. Beyond generation and export, it incrementally synchronizes without discarding manual layout, proje",
@@ -1078,14 +1078,14 @@
     "confidence": 0.69
   },
   "Gentleman-Programming/gentle-ai": {
-    "pushedAt": "2026-12-20T07:54:41Z",
+    "pushedAt": "2026-12-22T15:31:36Z",
     "problemSolved": "Built by Alan Buscaglia (Gentleman Programming): 15 years of enterprise architecture, a community of thousands of devel…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Built by Alan Buscaglia (Gentleman Programming): 15 years of enterprise architecture, a community of thousands of developers testing these tools daily, and one rule for AI-assisted work — verifying beats generating.",
     "confidence": 0.78
   },
   "mvschwarz/openrig": {
-    "pushedAt": "2026-12-22T05:34:17Z",
+    "pushedAt": "2026-12-22T15:38:18Z",
     "problemSolved": "Define your agent team in YAML, boot it with one command. Claude Code and Codex in the same rig, managed as one system.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": ". A rig wraps your harnesses. Define your agent team in YAML, boot it with one command. Claude Code and Codex in the same rig, managed as one system. OpenRig is open-source software for b",
@@ -1113,7 +1113,7 @@
     "confidence": 0
   },
   "JetBrains/thinkrail": {
-    "pushedAt": "2026-12-21T11:14:06Z",
+    "pushedAt": "2026-12-22T13:46:34Z",
     "problemSolved": "ThinkRail is an agentic IDE that gets better every time you use it.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "ThinkRail is an agentic IDE that gets better every time you use it. With Spec-Driven Development support, it learns your project as you work, becoming more capable and",
@@ -1211,7 +1211,7 @@
     "confidence": 0.75
   },
   "n8n-io/n8n": {
-    "pushedAt": "2026-12-22T06:00:53Z",
+    "pushedAt": "2026-12-22T15:40:10Z",
     "problemSolved": "Fair-code platform to build and deploy AI agents and workflows.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Fair-code platform to build and deploy AI agents and workflows. Combine a visual canvas with custom code, run it self-hosted or in the cloud, and connect to 1500+ ",
@@ -1232,21 +1232,21 @@
     "confidence": 0.95
   },
   "koala73/worldmonitor": {
-    "pushedAt": "2026-12-21T22:28:58Z",
+    "pushedAt": "2026-12-22T14:54:29Z",
     "problemSolved": "Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure trac…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. Curated news & OSINT feeds from attributed global providers, live conflict, maritime, aviation, mar",
     "confidence": 0.75
   },
   "ruvnet/ruflo": {
-    "pushedAt": "2026-12-21T09:17:17Z",
+    "pushedAt": "2026-12-22T07:34:23Z",
     "problemSolved": "An agent meta-harness for Claude Code and Codex.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "An agent meta-harness for Claude Code and Codex.",
     "confidence": 0.7
   },
   "upstash/context7": {
-    "pushedAt": "2026-12-21T21:20:48Z",
+    "pushedAt": "2026-12-22T14:23:12Z",
     "problemSolved": "LLMs rely on outdated or generic information about the libraries you use.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "LLMs rely on outdated or generic information about the libraries you use. You get: ❌ Code examples are outdated and based on year-old training data ❌ Hallucinated APIs that ",
@@ -1260,21 +1260,21 @@
     "confidence": 0.89
   },
   "ChromeDevTools/chrome-devtools-mcp": {
-    "pushedAt": "2026-12-21T12:59:10Z",
+    "pushedAt": "2026-12-22T15:19:12Z",
     "problemSolved": "It is available as a Model-Context-Protocol (MCP) server and as a [CLI][cli].",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "nspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a [CLI][cli]. Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automat",
     "confidence": 0.95
   },
   "DeusData/codebase-memory-mcp": {
-    "pushedAt": "2026-12-22T06:05:24Z",
+    "pushedAt": "2026-12-22T06:30:28Z",
     "problemSolved": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with…",
     "problemSolvedSource": "description_fallback",
     "sourceSnippet": "",
     "confidence": 0
   },
   "mksglu/context-mode": {
-    "pushedAt": "2026-12-22T03:26:47Z",
+    "pushedAt": "2026-12-22T13:54:46Z",
     "problemSolved": "A coding agent reads files, runs commands and fetches pages, and every result goes into its context window.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "A coding agent reads files, runs commands and fetches pages, and every result goes into its context window. The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index ",
@@ -1288,21 +1288,21 @@
     "confidence": 0.95
   },
   "DayuanJiang/next-ai-draw-io": {
-    "pushedAt": "2026-12-22T00:50:43Z",
+    "pushedAt": "2026-12-22T08:15:03Z",
     "problemSolved": "Every AI change is a version you can compare, restore or undo, and the result exports as , or .",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "d tell the AI what to change. Every AI change is a version you can compare, restore or undo, and the result exports as , or . Available as a web app, a desktop app for Windows, macOS and Linux, and an MCP server for AI agents",
     "confidence": 0.95
   },
   "github/github-mcp-server": {
-    "pushedAt": "2026-12-22T05:52:41Z",
+    "pushedAt": "2026-12-22T15:40:56Z",
     "problemSolved": "The GitHub MCP Server connects AI tools directly to GitHub's platform.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "The GitHub MCP Server connects AI tools directly to GitHub's platform. This gives AI agents, assistants, and chatbots the ability to read repositories and code files, man",
     "confidence": 0.75
   },
   "oraios/serena": {
-    "pushedAt": "2026-12-22T01:00:04Z",
+    "pushedAt": "2026-12-22T13:34:24Z",
     "problemSolved": "There are two alternative technologies powering these capabilities: Language servers implementing the language server p…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "y large and complex projects! There are two alternative technologies powering these capabilities: Language servers implementing the language server protocol (LSP) — the free/open-source alternative which is used by default.",
@@ -1316,14 +1316,14 @@
     "confidence": 0.95
   },
   "xerj-org/xerj": {
-    "pushedAt": "2026-12-22T04:36:44Z",
+    "pushedAt": "2026-12-22T14:32:18Z",
     "problemSolved": "Grep does not solve this either, because a grep hit is a line, and judging that line means opening the whole file.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": " agent cannot simply read it. Grep does not solve this either, because a grep hit is a line, and judging that line means opening the whole file. Querying an index with passages and a projected source costs kilobytes per question (a default sear",
     "confidence": 0.95
   },
   "activepieces/activepieces": {
-    "pushedAt": "2026-12-21T20:47:41Z",
+    "pushedAt": "2026-12-22T15:16:59Z",
     "problemSolved": "💖 Loved by Everyone: Intuitive interface and great experience for both technical and non-technical users with a quick…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "💖 Loved by Everyone: Intuitive interface and great experience for both technical and non-technical users with a quick learning curve. 🌐 Open Ecosystem: All pieces are open source and available on npmjs.com, 60% of the pieces are con",
@@ -1337,7 +1337,7 @@
     "confidence": 0.95
   },
   "zhouxiaoka/autoclip": {
-    "pushedAt": "2026-12-22T06:02:11Z",
+    "pushedAt": "2026-12-22T13:32:50Z",
     "problemSolved": "Drop in a link, local video, or live stream replay — AutoClip finds the best moments, tracks the speaker, burns in capt…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Drop in a link, local video, or live stream replay — AutoClip finds the best moments, tracks the speaker, burns in captions, generates covers, and exports ready-to-post clips for TikTok, Shorts, Reels, YouTube, Douyin, Xiaohongshu, and Bilibili.",
@@ -1351,7 +1351,7 @@
     "confidence": 0
   },
   "1Panel-dev/MaxKB": {
-    "pushedAt": "2026-12-22T03:52:10Z",
+    "pushedAt": "2026-12-22T11:55:13Z",
     "problemSolved": "[ 中文(简体) ] [ English ] MaxKB = Max Knowledge Brain, it is an open-source platform for building enterprise-grade agents.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "[ 中文(简体) ] [ English ] MaxKB = Max Knowledge Brain, it is an open-source platform for building enterprise-grade agents. MaxKB integrates Retrieval-Augmented Generation (RAG) pipelines, supports robust workflows, and pro",
@@ -1365,14 +1365,14 @@
     "confidence": 0.75
   },
   "modelscope/FunASR": {
-    "pushedAt": "2026-12-21T03:53:18Z",
+    "pushedAt": "2026-12-22T15:29:14Z",
     "problemSolved": "FunASR is a toolkit: choose the task, checkpoint, and runtime separately.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "FunASR is a toolkit: choose the task, checkpoint, and runtime separately. Support in one model or adapter does not imply support in every serving backend. See the Model Zoo ",
     "confidence": 0.95
   },
   "apify/apify-mcp-server": {
-    "pushedAt": "2026-12-21T23:21:37Z",
+    "pushedAt": "2026-12-22T15:40:04Z",
     "problemSolved": "Apify is the marketplace of ready-to-run tools for AI agents.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Actors from Apify Store, at . Apify is the marketplace of ready-to-run tools for AI agents. One connection to the Apify MCP server gives your agent thousands of tools to choose from, for jobs",
@@ -1386,7 +1386,7 @@
     "confidence": 0.95
   },
   "rocketride-org/rocketride-server": {
-    "pushedAt": "2026-12-22T04:18:14Z",
+    "pushedAt": "2026-12-22T15:03:59Z",
     "problemSolved": "RocketRide is an open source AI meta-harness with an enterprise-grade runtime built on C++, for companies and pro-build…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "RocketRide is an open source AI meta-harness with an enterprise-grade runtime built on C++, for companies and pro-builders building durable AI at production scale. RocketRide gives you one place to build, run, debug and deploy AI agents, alone or as multi-agent s",
@@ -1414,7 +1414,7 @@
     "confidence": 0.82
   },
   "MODSetter/SurfSense": {
-    "pushedAt": "2026-12-19T00:34:28Z",
+    "pushedAt": "2026-12-22T09:26:10Z",
     "problemSolved": "Air-gapped, private AI for confidential documents.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. English العربية Deutsch Español Fran",
@@ -1442,14 +1442,14 @@
     "confidence": 0.95
   },
   "open-metadata/OpenMetadata": {
-    "pushedAt": "2026-12-22T06:05:06Z",
+    "pushedAt": "2026-12-22T15:38:58Z",
     "problemSolved": "OpenMetadata is the open platform for trusted data context, organizational memory, and business semantics for every dat…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "ing, and metadata management. OpenMetadata is the open platform for trusted data context, organizational memory, and business semantics for every data user, AI assistant, and agent. OpenMetadata connects technical metadata, data quality signals, lineage, column-level lineage, owne",
     "confidence": 0.95
   },
   "spree/spree": {
-    "pushedAt": "2026-12-21T20:20:24Z",
+    "pushedAt": "2026-12-22T15:39:22Z",
     "problemSolved": "Spree is an open-source headless commerce platform with complete REST APIs, TypeScript SDKs, an MCP server, a React adm…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "commerce the way you want it. Spree is an open-source headless commerce platform with complete REST APIs, TypeScript SDKs, an MCP server, a React admin dashboard, and a production-ready Next.js storefront. BSD 3-Clause licensed — keep full ownership of your code, data, and infrastructure.",
@@ -1477,7 +1477,7 @@
     "confidence": 0.75
   },
   "modelcontextprotocol/typescript-sdk": {
-    "pushedAt": "2026-12-22T00:28:26Z",
+    "pushedAt": "2026-12-22T15:13:17Z",
     "problemSolved": "The Model Context Protocol (MCP) allows applications to provide context for LLMs in a standardized way, separating the…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "The Model Context Protocol (MCP) allows applications to provide context for LLMs in a standardized way, separating the concerns of providing context from the actual LLM interaction. This repository contains the TypeScript SDK implementation of the MCP specification. It runs on Nod",
@@ -1498,7 +1498,7 @@
     "confidence": 0
   },
   "ccfos/nightingale": {
-    "pushedAt": "2026-12-21T09:12:07Z",
+    "pushedAt": "2026-12-22T10:27:25Z",
     "problemSolved": "Organize rules into business groups, assign team permissions, and manage rules and notification settings through the UI…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "ms ownership of their alerts. Organize rules into business groups, assign team permissions, and manage rules and notification settings through the UI and API. Bring scattered alerting into one place. Evaluate rules against metrics, logs, and SQL data sources",
@@ -1512,7 +1512,7 @@
     "confidence": 0.66
   },
   "0xJacky/nginx-ui": {
-    "pushedAt": "2026-12-22T06:03:57Z",
+    "pushedAt": "2026-12-22T11:55:33Z",
     "problemSolved": "Yet another Nginx Web UI, developed by 0xJacky, Hintay and Akino.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Yet another Nginx Web UI, developed by 0xJacky, Hintay and Akino. &nbsp;Proudly hosted on AtomGit — a part of the G-Star program.",
@@ -1526,7 +1526,7 @@
     "confidence": 0.75
   },
   "xinnan-tech/xiaozhi-esp32-server": {
-    "pushedAt": "2026-12-22T01:44:02Z",
+    "pushedAt": "2026-12-22T07:06:44Z",
     "problemSolved": "本项目基于人机共生智能理论和技术研发智能终端软硬件体系 为开源智能硬件项目 根据 小智通信协议 使用Python、Java、Vue实现 支持MQTT+UDP协议、Websocket协议、MCP接入点、声纹识别、知识库 · 反馈问题 · 部…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "本项目基于人机共生智能理论和技术研发智能终端软硬件体系 为开源智能硬件项目 根据 小智通信协议 使用Python、Java、Vue实现 支持MQTT+UDP协议、Websocket协议、MCP接入点、声纹识别、知识库 · 反馈问题 · 部署文档 · 更新日志 Spearheaded by Professor Siyuan Liu's Team (South China University of Technology) 刘思源教授团队主导研发（华南理工大学）",
@@ -1554,7 +1554,7 @@
     "confidence": 0.95
   },
   "openstatusHQ/openstatus": {
-    "pushedAt": "2026-12-21T22:17:57Z",
+    "pushedAt": "2026-12-22T14:25:17Z",
     "problemSolved": "Open-source status page, incident response and uptime monitoring",
     "problemSolvedSource": "description_fallback",
     "sourceSnippet": "",
@@ -1589,21 +1589,21 @@
     "confidence": 0.95
   },
   "repowise-dev/repowise": {
-    "pushedAt": "2026-12-22T05:24:25Z",
+    "pushedAt": "2026-12-22T06:44:32Z",
     "problemSolved": "It gives them one index of your code that knows who calls each function, what tests it, why it was built that way, how…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "It gives them one index of your code that knows who calls each function, what tests it, why it was built that way, how fast it runs and where it fails in production. Open source, runs on your machine. Graph, risk, health, tests and dead code make zero LLM calls · n",
     "confidence": 0.75
   },
   "gary23w/f-ck_data_brokers": {
-    "pushedAt": "2026-12-22T00:02:11Z",
+    "pushedAt": "2026-12-22T15:36:48Z",
     "problemSolved": "🌐 Language guides English · 简体中文 · 繁體中文 · Português · Español · Français Opt out of all eligible brokers where you liv…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "🌐 Language guides English · 简体中文 · 繁體中文 · Português · Español · Français Opt out of all eligible brokers where you live · Coverage by location · Broker-by-broker sources Are you a data broker? Read this Free and open source, for anyone to use. By using it you accept the policy: you send the ",
     "confidence": 0.71
   },
   "osaurus-ai/osaurus": {
-    "pushedAt": "2026-12-22T04:51:49Z",
+    "pushedAt": "2026-12-22T15:33:45Z",
     "problemSolved": "Models are getting cheaper, better, and more interchangeable every month.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Models are getting cheaper, better, and more interchangeable every month. The model you use today will not be the one you use next year. What doesn't get replaced is everyth",
@@ -1617,7 +1617,7 @@
     "confidence": 0.75
   },
   "firecrawl/firecrawl-mcp-server": {
-    "pushedAt": "2026-12-22T05:50:51Z",
+    "pushedAt": "2026-12-22T15:12:20Z",
     "problemSolved": "Use when you have a known URL and want its content as markdown, then extract the requested fields yourself.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Use when you have a known URL and want its content as markdown, then extract the requested fields yourself. Use when you need to discover URLs on a site without fetching their content. Use when you need cont",
@@ -1631,7 +1631,7 @@
     "confidence": 0.82
   },
   "Zipstack/unstract": {
-    "pushedAt": "2026-12-22T05:17:27Z",
+    "pushedAt": "2026-12-22T12:23:25Z",
     "problemSolved": "Unstract Document Studio uses LLMs to extract structured JSON from documents — PDFs, images, scans, you name it.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Unstract Document Studio uses LLMs to extract structured JSON from documents — PDFs, images, scans, you name it. Define what you want to extract using natural language prompts, and deploy as an API or ETL pipelin",
@@ -1659,7 +1659,7 @@
     "confidence": 0.75
   },
   "Marker-Inc-Korea/AutoRAG": {
-    "pushedAt": "2026-12-22T03:04:45Z",
+    "pushedAt": "2026-12-22T10:38:44Z",
     "problemSolved": "Coding agents are great at searching code, and web search covers the public internet — but they struggle to search insi…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Coding agents are great at searching code, and web search covers the public internet — but they struggle to search inside your PDFs, Office docs, audio, emails, and chats. AutoRAG lets your AI agent find what's inside all of them — locally, without uploading a single byt",
@@ -1680,14 +1680,14 @@
     "confidence": 0.95
   },
   "bethington/ghidra-mcp": {
-    "pushedAt": "2026-12-18T10:53:19Z",
+    "pushedAt": "2026-12-22T11:44:31Z",
     "problemSolved": "This project is different — it was built by a reverse engineer who uses it daily on real binaries, not as a demo.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "only tools and call it a day. This project is different — it was built by a reverse engineer who uses it daily on real binaries, not as a demo. 227 MCP tools — 3x more than any competing implementation. Not just read operations — full write ac",
     "confidence": 0.75
   },
   "lemonade-sdk/lemonade": {
-    "pushedAt": "2026-12-22T04:49:21Z",
+    "pushedAt": "2026-12-22T15:40:17Z",
     "problemSolved": "Lemonade is the local AI server that gives you the same capabilities as cloud APIs, except 100% free and private.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Lemonade is the local AI server that gives you the same capabilities as cloud APIs, except 100% free and private. Use the latest models for chat, coding, speech, and image generation on your own NPU and GPU. Lemon",
@@ -1708,14 +1708,14 @@
     "confidence": 0.95
   },
   "onehumanbeing/esp32-iphone-agent": {
-    "pushedAt": "2026-12-21T18:21:50Z",
+    "pushedAt": "2026-12-22T14:20:08Z",
     "problemSolved": "Most iPhone agents tether your phone to a Mac running Xcode, Developer Mode, and WebDriverAgent.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Most iPhone agents tether your phone to a Mac running Xcode, Developer Mode, and WebDriverAgent. Here the $7 ESP32-S3 board replaces the computer—once flashed, the iPhone runs tasks completely on ",
     "confidence": 0.8
   },
   "alpkeskin/mosint": {
-    "pushedAt": "2026-12-19T10:47:52Z",
+    "pushedAt": "2026-12-22T08:53:05Z",
     "problemSolved": "Evidence-graph email OSINT for investigators and AI agents: cited findings from 14 sources, breach and infostealer expo…",
     "problemSolvedSource": "description_fallback",
     "sourceSnippet": "",
@@ -1729,7 +1729,7 @@
     "confidence": 0.69
   },
   "TabularisDB/tabularis": {
-    "pushedAt": "2026-12-22T02:57:08Z",
+    "pushedAt": "2026-12-22T14:53:53Z",
     "problemSolved": "Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and PostgreSQL, with 30+ additional drivers availab…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and PostgreSQL, with 30+ additional drivers available through plugins. Its MCP server lets AI agents explore schemas and run queries, with approval required for writes by",
@@ -1743,21 +1743,21 @@
     "confidence": 0.8
   },
   "JerBouma/FinanceToolkit": {
-    "pushedAt": "2026-12-22T00:06:20Z",
+    "pushedAt": "2026-12-22T09:12:55Z",
     "problemSolved": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performan…",
     "problemSolvedSource": "description_fallback",
     "sourceSnippet": "",
     "confidence": 0
   },
   "KnockOutEZ/wigolo": {
-    "pushedAt": "2026-12-21T12:55:07Z",
+    "pushedAt": "2026-12-22T12:38:26Z",
     "problemSolved": "The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP.",
     "problemSolvedSource": "description_fallback",
     "sourceSnippet": "",
     "confidence": 0
   },
   "vitali87/code-graph-rag": {
-    "pushedAt": "2026-12-22T04:35:44Z",
+    "pushedAt": "2026-12-22T15:40:52Z",
     "problemSolved": "Code-Graph-RAG parses a multi-language codebase with Tree-sitter, sharpened by compiler-grade frontends and runtime tra…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Code-Graph-RAG parses a multi-language codebase with Tree-sitter, sharpened by compiler-grade frontends and runtime traces where available, builds a knowledge graph of its structure in an embedded graph database that needs no server, and lets you query, edit, and optimise that code in plain English.",
@@ -1806,7 +1806,7 @@
     "confidence": 0
   },
   "3441293738/creatorhub": {
-    "pushedAt": "2026-12-22T04:55:45Z",
+    "pushedAt": "2026-12-22T14:56:57Z",
     "problemSolved": "简体中文 · English 本地优先的 11 平台内容监控采集与矩阵运营工作台，支持 抖音 / 小红书 / 海外小红书 (RedNote) / 快手 / 视频号 / 哔哩哔哩 / TikTok / Instagram / X (Twit…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "简体中文 · English 本地优先的 11 平台内容监控采集与矩阵运营工作台，支持 抖音 / 小红书 / 海外小红书 (RedNote) / 快手 / 视频号 / 哔哩哔哩 / TikTok / Instagram / X (Twitter) / Facebook / YouTube 。 一站打通多平台账号矩阵与 AdsPower 指纹托管、关键词与首页个性化推荐流采集、主页作品 / 评论 / 弹幕监控与爆款增长预警、三层视频图文文案提取与 AI 爆款拆解、跨平台错峰矩阵群发与私信互",
@@ -1834,14 +1834,14 @@
     "confidence": 0.95
   },
   "Minglink/dsh-infinite-gen-5": {
-    "pushedAt": "2026-12-21T20:59:02Z",
+    "pushedAt": "2026-12-22T08:12:46Z",
     "problemSolved": "五个决定性差异： 生态内唯一全链路 — 静态分析、原生调试、单函数仿真、流量采集、解密恢复、协议还原、去混淆研究与子代理协作，一个插件全覆盖，不需要在多个工具之间搬运上下文。",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "五个决定性差异： 生态内唯一全链路 — 静态分析、原生调试、单函数仿真、流量采集、解密恢复、协议还原、去混淆研究与子代理协作，一个插件全覆盖，不需要在多个工具之间搬运上下文。 AI 原生证据链 — 单函数 dossier（伪代码 + CFG + 调用关系 + 栈帧，同一数据库修订）、持久调查任务、stale 证据标记、共享调用预算——把\"模型推测\"与\"已验证结论\"分开，这",
     "confidence": 0.8
   },
   "affaan-m/ECC": {
-    "pushedAt": "2026-12-22T00:03:02Z",
+    "pushedAt": "2026-12-22T11:17:20Z",
     "problemSolved": "Won the Anthropic x Forum Ventures hackathon in Sep 2025 with @DRodriguezFX, built zenith.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "nce the experimental rollout. Won the Anthropic x Forum Ventures hackathon in Sep 2025 with @DRodriguezFX, built zenith.chat entirely with agentic workflows. These configs are battle-tested across multiple production applications.",
@@ -1869,14 +1869,14 @@
     "confidence": 0.75
   },
   "Imbad0202/academic-research-skills": {
-    "pushedAt": "2026-12-22T06:05:36Z",
+    "pushedAt": "2026-12-22T09:20:34Z",
     "problemSolved": "ARS is built on the premise that a human researcher augmented by AI avoids these failure modes better than either alone.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "ock, citation hallucinations. ARS is built on the premise that a human researcher augmented by AI avoids these failure modes better than either alone. Stage 2.5 and Stage 4.5 integrity gates run a 7-mode blocking checklist (see ); the reviewer offers",
     "confidence": 0.95
   },
   "LibreChat-AI/LibreChat": {
-    "pushedAt": "2026-12-22T06:02:19Z",
+    "pushedAt": "2026-12-22T15:37:08Z",
     "problemSolved": "🖥️ UI & Experience inspired by ChatGPT with enhanced design and features 🤖 AI Model Selection: Anthropic (Claude), AW…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "🖥️ UI & Experience inspired by ChatGPT with enhanced design and features 🤖 AI Model Selection: Anthropic (Claude), AWS Bedrock, OpenAI, Azure OpenAI, Google, Vertex AI, OpenAI Responses API (incl. Azure) Custom Endpoints: Use any OpenAI-compatible API with LibreChat, no proxy required Compatible",
@@ -1946,14 +1946,14 @@
     "confidence": 0
   },
   "NanmiCoder/cc-haha": {
-    "pushedAt": "2026-12-21T22:24:14Z",
+    "pushedAt": "2026-12-22T15:31:21Z",
     "problemSolved": "简体中文 · English cc-haha 是一个桌面端 Claude Code 工作台：多会话与全局搜索、分支 / Worktree 启动、Diff 审阅、内置浏览器预览、图形化权限审批、模型自选（Claude / ChatGPT /…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "简体中文 · English cc-haha 是一个桌面端 Claude Code 工作台：多会话与全局搜索、分支 / Worktree 启动、Diff 审阅、内置浏览器预览、图形化权限审批、模型自选（Claude / ChatGPT / Grok / 预设 / 本地端点）、图片生成、MCP 与 SubAgent 可视化管理、Agent Teams 协作工作台、动态 Workflow 编排、模型请求追踪、Computer Use、技能市场、多主题、桌面宠物、手机 App 与 H5 远程访问、IM 接入和定时任务，集中在一个 macOS / Windows / Linux APP 里。",
     "confidence": 0.71
   },
   "genspark-ai/genoffice": {
-    "pushedAt": "2026-12-22T06:03:06Z",
+    "pushedAt": "2026-12-22T06:16:09Z",
     "problemSolved": "GenOffice is a free, open-source alternative to Microsoft Office for macOS, Windows and Linux.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "rimental, and off by default. GenOffice is a free, open-source alternative to Microsoft Office for macOS, Windows and Linux. It opens and saves native , and files, edits PDF, Markdown and HTML, and puts an AI agent next to e",
@@ -1967,14 +1967,14 @@
     "confidence": 0.75
   },
   "zubair-trabzada/geo-seo-claude": {
-    "pushedAt": "2026-12-21T06:34:36Z",
+    "pushedAt": "2026-12-22T06:28:25Z",
     "problemSolved": "Optimize websites for AI-powered search engines (ChatGPT, Claude, Perplexity, Gemini, Google AI Overviews) while mainta…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "GEO-first, SEO-supported. Optimize websites for AI-powered search engines (ChatGPT, Claude, Perplexity, Gemini, Google AI Overviews) while maintaining traditional SEO foundations. AI search is eating traditional search. This tool optimizes for where traffic is going, not where i",
     "confidence": 0.69
   },
   "tradermonty/claude-trading-skills": {
-    "pushedAt": "2026-12-22T05:55:37Z",
+    "pushedAt": "2026-12-22T15:35:14Z",
     "problemSolved": "Claude Trading Skills is a Claude Skills-based toolkit for individual investors and traders.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "prove my own trading process. Claude Trading Skills is a Claude Skills-based toolkit for individual investors and traders. It has two pillars: Investing and discretionary trading: long-term investing, ETFs, and dividend st",
@@ -2002,7 +2002,7 @@
     "confidence": 0.95
   },
   "rehan-remade/universal-modder": {
-    "pushedAt": "2026-12-22T00:35:22Z",
+    "pushedAt": "2026-12-22T12:23:42Z",
     "problemSolved": "Skills, tools and a shared knowledge base that let any AI coding agent mod almost any PC game you own.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Skills, tools and a shared knowledge base that let any AI coding agent mod almost any PC game you own. The agent finds the game, works out the engine and the route, reads the real code, builds the mod, ",
@@ -2058,7 +2058,7 @@
     "confidence": 0.95
   },
   "xingkongliang/skills-manager": {
-    "pushedAt": "2026-12-20T01:47:58Z",
+    "pushedAt": "2026-12-22T13:06:10Z",
     "problemSolved": "One app to manage AI agent skills across all your coding tools.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "One app to manage AI agent skills across all your coding tools. skillsmanager.dev 🎬 1.5-min intro (YouTube) &nbsp;·&nbsp; &nbsp;·&nbsp; &nbsp;·&nbsp; &nbsp;·&nbsp",
@@ -2114,7 +2114,7 @@
     "confidence": 0.8
   },
   "tech-leads-club/agent-skills": {
-    "pushedAt": "2026-12-10T21:48:15Z",
+    "pushedAt": "2026-12-22T10:23:43Z",
     "problemSolved": "Skills are packaged instructions and resources that extend AI agent capabilities.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Skills are packaged instructions and resources that extend AI agent capabilities. Think of them as plugins for your AI assistant — they teach your agent new workflows, patterns, and",
@@ -2156,7 +2156,7 @@
     "confidence": 0
   },
   "conorbronsdon/avoid-ai-writing": {
-    "pushedAt": "2026-12-22T04:41:45Z",
+    "pushedAt": "2026-12-22T09:06:37Z",
     "problemSolved": "A one-shot \"make this sound human\" prompt catches the obvious stuff.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "A one-shot \"make this sound human\" prompt catches the obvious stuff. This skill is different: Single final rewrite — completes its audit, correction, and available veri",
@@ -2352,7 +2352,7 @@
     "confidence": 0.8
   },
   "openclaw/agent-skills": {
-    "pushedAt": "2026-12-22T05:46:27Z",
+    "pushedAt": "2026-12-22T15:40:22Z",
     "problemSolved": "This repo is the public canonical source for common workflows such as review closeout and remote validation.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "at work on OpenClaw projects. This repo is the public canonical source for common workflows such as review closeout and remote validation. The goal is simple: write a workflow once, reuse it everywhere, and avoid hand-copying long files a",
@@ -2436,7 +2436,7 @@
     "confidence": 0.95
   },
   "darkrishabh/agent-skills-eval": {
-    "pushedAt": "2026-12-16T15:23:20Z",
+    "pushedAt": "2026-12-22T08:50:10Z",
     "problemSolved": "Agent Skills — the open standard from Anthropic for giving agents domain knowledge — make it easy to ship a and assume…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Agent Skills — the open standard from Anthropic for giving agents domain knowledge — make it easy to ship a and assume your agent is now better at the task. The hard part is proving it. is the missing piece. It runs your skill against the same prompts twic",
@@ -2492,7 +2492,7 @@
     "confidence": 0.75
   },
   "elastic/agent-skills": {
-    "pushedAt": "2026-12-21T19:47:35Z",
+    "pushedAt": "2026-12-22T09:58:51Z",
     "problemSolved": "Skills are self-contained packages that give AI agents the knowledge and tools to complete specific tasks in a repeatab…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Skills are self-contained packages that give AI agents the knowledge and tools to complete specific tasks in a repeatable way. Each skill lives in its own folder with a file containing metadata and instructions the agent follo",
@@ -2513,7 +2513,7 @@
     "confidence": 0.75
   },
   "HoangNguyen0403/agent-skills-standard": {
-    "pushedAt": "2026-12-22T03:40:19Z",
+    "pushedAt": "2026-12-22T11:10:17Z",
     "problemSolved": "Agent Skills Standard is the portable coding standards and workflow layer for AI coding agents — sync once with , then…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Agent Skills Standard is the portable coding standards and workflow layer for AI coding agents — sync once with , then work in your existing IDE or CLI runtime. It provides a modular, version-controlled catalog of engineering rules, architectural guidelines, a",
@@ -2541,7 +2541,7 @@
     "confidence": 0.95
   },
   "zhuyansen/agent-skills-hub": {
-    "pushedAt": "2026-12-21T17:00:10Z",
+    "pushedAt": "2026-12-22T15:35:09Z",
     "problemSolved": "AgentSkillsHub — also referred to as Agent Skills Hub, the Claude Skills Hub, or the Claude Skills Marketplace / Librar…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "AgentSkillsHub — also referred to as Agent Skills Hub, the Claude Skills Hub, or the Claude Skills Marketplace / Library — is a continuously updated directory that collects every meaningful open-source AI agent skill, MCP server, Codex skill, AI coding assistant, and agent framework from GitHub.",
@@ -2618,7 +2618,7 @@
     "confidence": 0.75
   },
   "databricks/databricks-agent-skills": {
-    "pushedAt": "2026-12-21T08:25:09Z",
+    "pushedAt": "2026-12-22T08:22:39Z",
     "problemSolved": "Build on Databricks with AI coding agents such as Claude Code, Cursor, Codex, GitHub Copilot, and many others.",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Build on Databricks with AI coding agents such as Claude Code, Cursor, Codex, GitHub Copilot, and many others. This repository provides the skills and agent plugins for Databricks AI Tools. Skills give your age",
@@ -2632,7 +2632,7 @@
     "confidence": 0.8
   },
   "LambdaTest/agent-skills": {
-    "pushedAt": "2026-12-21T16:41:36Z",
+    "pushedAt": "2026-12-22T10:09:53Z",
     "problemSolved": "TestMu AI is the world's first full-stack AI Agentic Quality Engineering platform that empowers teams to test intellige…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "TestMu AI is the world's first full-stack AI Agentic Quality Engineering platform that empowers teams to test intelligently, smarter, and ship faster. Built for scale, it offers a full-stack testing cloud with 50,000+ real devices and 3,000+ browsers",
@@ -2800,7 +2800,7 @@
     "confidence": 0.82
   },
   "cafe3310/public-agent-skills": {
-    "pushedAt": "2026-12-14T06:57:44Z",
+    "pushedAt": "2026-12-22T06:41:17Z",
     "problemSolved": "检索 Obsidian 知识库中关于目标项目的最新记录，快速输出包含目标与交付物、关键时间节点、当前现状、上下游依赖及下一步动作的极简进度汇总。",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "检索 Obsidian 知识库中关于目标项目的最新记录，快速输出包含目标与交付物、关键时间节点、当前现状、上下游依赖及下一步动作的极简进度汇总。",
@@ -2940,7 +2940,7 @@
     "confidence": 0.75
   },
   "firecrawl/firecrawl": {
-    "pushedAt": "2026-12-22T06:06:24Z",
+    "pushedAt": "2026-12-22T13:03:36Z",
     "problemSolved": "Firecrawl is the knowledge infrastructure to make your agents smarter.",
     "problemSolvedSource": "description_fallback",
     "sourceSnippet": "",
@@ -2954,7 +2954,7 @@
     "confidence": 0.95
   },
   "crewAIInc/crewAI": {
-    "pushedAt": "2026-12-22T05:57:07Z",
+    "pushedAt": "2026-12-22T15:10:51Z",
     "problemSolved": "CrewAI is an open-source Python framework with high-level abstractions and low-level APIs for building production-ready…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "CrewAI is an open-source Python framework with high-level abstractions and low-level APIs for building production-ready multi-agent workflows. It gives developers autonomous agent collaboration through Crews and precise, event-driven control ",
@@ -2996,7 +2996,7 @@
     "confidence": 0.95
   },
   "nexu-io/opengame": {
-    "pushedAt": "2026-12-22T06:04:54Z",
+    "pushedAt": "2026-12-22T15:39:52Z",
     "problemSolved": "The Super Game Agent — ship your first $100K game with AI.",
     "problemSolvedSource": "description_fallback",
     "sourceSnippet": "",
@@ -3010,14 +3010,14 @@
     "confidence": 0.69
   },
   "PopostAI/popost": {
-    "pushedAt": "2026-12-20T14:35:37Z",
+    "pushedAt": "2026-12-22T13:42:02Z",
     "problemSolved": "Popost is a social content remake and creation Skill for 20+ AI agents, including Codex, Claude Code (CC), DSH, and Wor…",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Popost is a social content remake and creation Skill for 20+ AI agents, including Codex, Claude Code (CC), DSH, and WorkBuddy. Describe what you want in your agent and share the reference link, your topic, and your assets. For",
     "confidence": 0.95
   },
   "zenstory-ai/oh-story": {
-    "pushedAt": "2026-12-22T02:04:49Z",
+    "pushedAt": "2026-12-22T10:40:56Z",
     "problemSolved": "Oh Story 覆盖长篇与短篇网文全流程：扫榜选材 → 拆解爆款 → 搭大纲写正文 → 去AI味 → 生成封面图。",
     "problemSolvedSource": "ai_summary",
     "sourceSnippet": "Oh Story 覆盖长篇与短篇网文全流程：扫榜选材 → 拆解爆款 → 搭大纲写正文 → 去AI味 → 生成封面图。它以 14 个 skill 的形式装进你正在用的编程 Agent，直接复用该工具的模型。 用文件系统当记忆 — 设定、大纲、正文、追踪分目录保存，追踪数据统一记在 里，自动生成状态卡、伏笔清单、角色状",
