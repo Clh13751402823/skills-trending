@@ -1715,5 +1715,21 @@
   "nexu-io/opengame": {
     "description": "超级游戏代理（Super Game Agent）——用 AI 做出你的第一款赚 10 万美元的游戏。支持 Unity 与虚幻引擎，适配 20+ 编程助手（Claude Code、Codex、DeepSeek），内含 100+ 可二次创作的爆款游戏。可把 3D 与小游戏发布到 TapTap、微信、抖音、Telegram、itch.io，并把可玩广告投放到 9 大网络（AppLovin、Meta、TikTok 等）。",
     "problemSolved": "超级游戏代理——用 AI 做出你的第一款赚 10 万美元的游戏。"
+  },
+  "zenstory-ai/oh-story": {
+    "description": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去 AI 味与封面生成，适配 Claude Code / Codex 等。",
+    "problemSolved": "Oh Story 覆盖长篇与短篇网文全流程：扫榜选材 → 拆解爆款 → 搭大纲写正文 → 去 AI 味 → 生成封面图。"
+  },
+  "PopostAI/popost": {
+    "description": "用 AI 代理复刻爆款视频和图文。把 TikTok、Instagram、YouTube 等 10 多个平台的链接变成可编辑的项目。内置 200+ 模板，支持 Codex、Claude Code 等 20+ 代理，本地免费运行。",
+    "problemSolved": "Popost 是面向 20+ AI 代理（Codex、Claude Code、DSH 等）的社交内容复刻与创作技能。"
+  },
+  "darkzOGx/youtube-automation-agent": {
+    "description": "自托管的 YouTube 自动化与 AI 视频生成器。把一个主题、文章或 GitHub 仓库变成带旁白、字幕、缩略图和 YouTube SEO 的视频与 Shorts。可审阅分镜、定时上传并从数据中学习。支持 Ollama、Gemini 和 OpenAI，提供面板、命令行和 MCP 服务。",
+    "problemSolved": "把一个主题、文章或 GitHub 仓库变成带旁白的 YouTube 视频和竖屏 Shorts。"
+  },
+  "mblode/agent-skills": {
+    "description": "没人想故意做出 AI 垃圾。这些技能确保你不会。",
+    "problemSolved": "界面审查、排版、文档、PR 评审与发布。没人想故意做出 AI 垃圾，这些技能确保你不会。"
   }
 }

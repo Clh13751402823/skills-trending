@@ -399,6 +399,13 @@ var I18N = {
 var currentLang = localStorage.getItem('skilltrends_lang') || 'zh';
 var t = function(key) { return I18N[currentLang][key] || key; };
 var L = function(zh, en) { return currentLang === 'zh' ? zh : en; };
+var CAT_ZH = {
+  'Coding & Dev': '编码与开发', 'AI & ML': 'AI 与机器学习', 'Other': '其他',
+  'DevOps & Infra': 'DevOps 与基础设施', 'Data & Analytics': '数据与分析',
+  'Design & Creative': '设计与创意', 'Web & API': 'Web 与 API',
+  'Knowledge & Docs': '知识与文档', 'Productivity': '效率工具'
+};
+var catZh = function(name) { return currentLang === 'zh' ? (CAT_ZH[name] || name) : name; };
 var DATA = null;
 var ZH = {};
 var SEARCH_QUERIES = [
@@ -557,7 +564,7 @@ async function refreshData() {
 
     var output = {
       meta: { updatedAt: new Date().toISOString(), version: '1.1', source: 'GitHub Search API', authenticated: false, compositeWeights: { stars: 0.45, starsPerDay: 0.25, forks: 0.2, recencyScore: 0.1 } },
-      stats: { totalSkills: skills.length, totalStars: totalStars, totalForks: totalForks, totalCategories: Object.keys(byCategory).length },
+      stats: { totalSkills: skills.length, totalStars: totalStars, totalForks: totalForks, categories: Object.keys(byCategory).length },
       categories: Object.keys(byCategory).map(function(k) {
         var catSkills = skills.filter(function(s) { return s.category === k; });
         return { name: k, count: catSkills.length, totalStars: catSkills.reduce(function(a, s) { return a + s.stars; }, 0) };
@@ -629,21 +636,26 @@ function renderCoverage() {
 
 function loadData() {
   loadTranslations();
-  // Try localStorage first (newer data)
-  var cached = localStorage.getItem('skilltrends_data');
-  if (cached) {
-    try {
-      DATA = JSON.parse(cached);
-      log((currentLang==='zh'?'已加载本地缓存数据: ':'Loaded cached data: ') + fmtTime(new Date(DATA.meta.updatedAt)), 'info');
-      renderAll();
-      return;
-    } catch (e) {}
-  }
-  // Fall back to server JSON
+  // 缓存与服务器数据都拿到后，取 updatedAt 较新的那份（避免旧缓存盖过新数据）
+  var cached = null;
+  try {
+    var raw = localStorage.getItem('skilltrends_data');
+    if (raw) cached = JSON.parse(raw);
+  } catch (e) {}
   fetch('data/skills.json')
     .then(function(r) { return r.json(); })
-    .then(function(d) { DATA = d; renderAll(); })
-    .catch(function(e) { log(L('加载数据失败: ', 'Failed to load data: ') + e.message, 'error'); });
+    .then(function(d) {
+      var useCached = cached && cached.meta && d && d.meta && new Date(cached.meta.updatedAt) > new Date(d.meta.updatedAt);
+      DATA = useCached ? cached : d;
+      if (useCached) {
+        log((currentLang==='zh'?'已加载本地缓存数据: ':'Loaded cached data: ') + fmtTime(new Date(DATA.meta.updatedAt)), 'info');
+      }
+      renderAll();
+    })
+    .catch(function(e) {
+      if (cached) { DATA = cached; renderAll(); return; }
+      log(L('加载数据失败: ', 'Failed to load data: ') + e.message, 'error');
+    });
 }
 
 function renderAll() {
@@ -667,14 +679,14 @@ function renderAll() {
   document.getElementById('statSkills').textContent = fmtNum(stats.totalSkills);
   document.getElementById('statStars').textContent = fmtNum(stats.totalStars);
   document.getElementById('statForks').textContent = fmtNum(stats.totalForks);
-  document.getElementById('statCats').textContent = stats.totalCategories;
+  document.getElementById('statCats').textContent = stats.categories != null ? stats.categories : (stats.totalCategories != null ? stats.totalCategories : (DATA.categories ? DATA.categories.length : '—'));
 
   // Category list
   var maxCount = Math.max.apply(null, DATA.categories.map(function(c) { return c.count; }));
   var html = DATA.categories.map(function(c) {
     var pct = (c.count / maxCount * 100).toFixed(1);
     return '<div class="cat-row">' +
-      '<div class="cat-name">' + esc(c.name) + '</div>' +
+      '<div class="cat-name">' + esc(catZh(c.name)) + '</div>' +
       '<div><div class="progress-bar"><div class="progress-fill" style="width:' + pct + '%"></div></div></div>' +
       '<div class="cat-count">' + c.count + L(' 个技能', ' skills') + '</div>' +
       '<div class="cat-stars">' + fmtNum(c.totalStars) + ' ★</div>' +
