@@ -529,6 +529,7 @@ function fetchReadme(skill) {
     })
     .then(function(html) {
       el.innerHTML = html;
+      fixReadmeImages(el, skill.fullName);
     })
     .catch(function() {
       // Fallback: try to get description + topics
@@ -541,6 +542,22 @@ function fetchReadme(skill) {
       el.innerHTML = fallback || '<p data-i18n="readmeNA">' + L('README 不可用', 'README unavailable') + '</p>';
       applyI18n();
     });
+}
+
+// 把 README 里相对仓库根目录的图片地址改写为可公开访问的 raw 地址
+function fixReadmeImages(root, fullName) {
+  var base = 'https://raw.githubusercontent.com/' + fullName + '/HEAD/';
+  root.querySelectorAll('img').forEach(function(img) {
+    var raw = img.getAttribute('src') || '';
+    if (!raw || /^(https?:)?\/\//i.test(raw) || /^data:/i.test(raw)) return;
+    img.setAttribute('src', base + raw.replace(/^\.?\//, ''));
+    img.setAttribute('loading', 'lazy');
+  });
+  root.querySelectorAll('source[srcset]').forEach(function(src) {
+    var raw = src.getAttribute('srcset') || '';
+    if (!raw || /^(https?:)?\/\//i.test(raw) || /^data:/i.test(raw)) return;
+    src.setAttribute('srcset', base + raw.replace(/^\.?\//, ''));
+  });
 }
 
 // ============================================================
