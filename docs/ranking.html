@@ -246,7 +246,7 @@ footer { border-top: 1px solid var(--border); padding: 24px; text-align: center;
     <div class="trend-tabs">
       <button class="trend-tab composite active" data-type="composite" data-i18n="tabComposite">综合分榜</button>
       <button class="trend-tab stars" data-type="stars" data-i18n="tabStars">Stars 榜</button>
-      <button class="trend-tab downloads" data-type="downloads" data-i18n="tabDownloads">下载榜</button>
+      <button class="trend-tab downloads" data-type="downloads" data-i18n="tabDownloads">Fork 榜</button>
       <button class="trend-tab rising" data-type="rising" data-i18n="tabRising">上升榜</button>
     </div>
   </div>
@@ -275,7 +275,7 @@ var I18N = {
     labelCat: '分类', labelLang: '语言',
     allCats: '全部分类', allLangs: '全部语言',
     results: '条结果', loading: '加载中...', loadFailed: '加载失败',
-    tabStars: 'Stars 榜', tabDownloads: '下载榜', tabRising: '上升榜',
+    tabStars: 'Stars 榜', tabDownloads: 'Fork 榜', tabRising: '上升榜',
     tabComposite: '综合分榜',
     formulaNote: '综合分 = 0.45×星数 + 0.25×日增速度 + 0.20×Fork + 0.10×新鲜度（各维度先归一化；缺失指标按剩余权重重新归一，不填 0）',
     colScore: '综合分',
@@ -293,7 +293,7 @@ var I18N = {
     labelCat: 'Category', labelLang: 'Language',
     allCats: 'All Categories', allLangs: 'All Languages',
     results: 'results', loading: 'Loading...', loadFailed: 'Failed to load',
-    tabStars: 'Most Starred', tabDownloads: 'Most Downloaded', tabRising: 'Rising Fast',
+    tabStars: 'Most Starred', tabDownloads: 'Most Forked', tabRising: 'Rising Fast',
     tabComposite: 'Comprehensive',
     formulaNote: 'Score = 0.45×stars + 0.25×stars/day + 0.20×forks + 0.10×recency (each normalized; missing metrics are re-weighted, not zero-filled)',
     colScore: 'Score',

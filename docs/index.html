@@ -326,7 +326,7 @@ footer { border-top: 1px solid var(--border); padding: 24px; text-align: center;
   <section class="hero">
     <div class="hero-badge"><span class="pulse"></span><span data-i18n="liveBadge">实时同步 · 每 2 小时更新</span></div>
     <h1 data-i18n="heroTitle">发现 GitHub 上最热门的 Agent Skills</h1>
-    <p data-i18n="heroSub">追踪 Stars、下载量、增长率等核心指标的热门 Skills 仓库，覆盖 Claude、MCP、AI Agent 全生态</p>
+    <p data-i18n="heroSub">追踪 Stars、Forks、增长率等核心指标的热门 Skills 仓库，覆盖 Claude、MCP、AI Agent 全生态</p>
     <div class="hero-search">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
       <input type="text" id="heroSearch" data-i18n-placeholder="searchPlaceholder" placeholder="搜索技能名称、描述、主题...">
@@ -344,12 +344,12 @@ footer { border-top: 1px solid var(--border); padding: 24px; text-align: center;
     <div class="section-header">
       <div>
         <div class="section-title" data-i18n="trendsTitle">趋势榜单</div>
-        <div class="section-sub" data-i18n="trendsSub">按综合分、Stars、下载量、上升速度四个维度排名</div>
+        <div class="section-sub" data-i18n="trendsSub">按综合分、Stars、Forks、上升速度四个维度排名</div>
       </div>
       <div class="trend-tabs">
         <button class="trend-tab composite active" data-type="composite" data-i18n="tabComposite">综合分榜</button>
         <button class="trend-tab stars" data-type="stars" data-i18n="tabStars">Stars 榜</button>
-        <button class="trend-tab downloads" data-type="downloads" data-i18n="tabDownloads">下载榜</button>
+        <button class="trend-tab downloads" data-type="downloads" data-i18n="tabDownloads">Fork 榜</button>
         <button class="trend-tab rising" data-type="rising" data-i18n="tabRising">上升榜</button>
       </div>
     </div>
@@ -411,11 +411,11 @@ var I18N = {
     navHome: '首页', navRanking: '排行榜',
     liveBadge: '实时同步 · 每 2 小时更新',
     heroTitle: '发现 GitHub 上最热门的 Agent Skills',
-    heroSub: '追踪 Stars、下载量、增长率等核心指标的热门 Skills 仓库，覆盖 Claude、MCP、AI Agent 全生态',
+    heroSub: '追踪 Stars、Forks、增长率等核心指标的热门 Skills 仓库，覆盖 Claude、MCP、AI Agent 全生态',
     searchPlaceholder: '搜索技能名称、描述、主题...', searchBtn: '搜索',
     statSkills: 'Skills', statStars: '总 Stars', statForks: '总 Forks', statCats: '分类',
-    trendsTitle: '趋势榜单', trendsSub: '按综合分、Stars、下载量、上升速度四个维度排名',
-    tabStars: 'Stars 榜', tabDownloads: '下载榜', tabRising: '上升榜', tabComposite: '综合分榜',
+    trendsTitle: '趋势榜单', trendsSub: '按综合分、Stars、Forks、上升速度四个维度排名',
+    tabStars: 'Stars 榜', tabDownloads: 'Fork 榜', tabRising: '上升榜', tabComposite: '综合分榜',
     compositeNote: '综合分 = 0.45×星数 + 0.25×日增速度 + 0.20×Fork + 0.10×新鲜度，各维度先归一化；缺失指标按剩余权重重新归一，不填 0。',
     catTitle: '分类浏览', catSub: '按领域探索 Skills',
     growthTitle: '生态增长', growthSub: '基于 stars/天反推的 30 天增长曲线',
@@ -432,11 +432,11 @@ var I18N = {
     navHome: 'Home', navRanking: 'Ranking',
     liveBadge: 'Live · Updated every 2 hours',
     heroTitle: 'Discover the Hottest Agent Skills on GitHub',
-    heroSub: 'Track trending Skills repositories by Stars, downloads, and growth rate. Covering Claude, MCP, and the AI Agent ecosystem.',
+    heroSub: 'Track trending Skills repositories by Stars, forks, and growth rate. Covering Claude, MCP, and the AI Agent ecosystem.',
     searchPlaceholder: 'Search skills, descriptions, topics...', searchBtn: 'Search',
     statSkills: 'Skills', statStars: 'Total Stars', statForks: 'Total Forks', statCats: 'Categories',
-    trendsTitle: 'Trending Rankings', trendsSub: 'Ranked by composite score, stars, downloads, and rising velocity',
-    tabStars: 'Most Starred', tabDownloads: 'Most Downloaded', tabRising: 'Rising Fast', tabComposite: 'Comprehensive',
+    trendsTitle: 'Trending Rankings', trendsSub: 'Ranked by composite score, stars, forks, and rising velocity',
+    tabStars: 'Most Starred', tabDownloads: 'Most Forked', tabRising: 'Rising Fast', tabComposite: 'Comprehensive',
     compositeNote: 'Score = 0.45×stars + 0.25×stars/day + 0.20×forks + 0.10×recency, each normalized; missing metrics are re-weighted, not zero-filled.',
     catTitle: 'Browse by Category', catSub: 'Explore skills by domain',
     growthTitle: 'Ecosystem Growth', growthSub: '30-day growth curve derived from stars/day',
@@ -601,7 +601,7 @@ function renderCategories() {
     return '<a href="ranking.html?cat=' + encodeURIComponent(c.name) + '" class="category-card">' +
       '<div class="category-icon">📂</div>' +
       '<div class="category-name">' + esc(catZh(c.name)) + '</div>' +
-      '<div class="category-count">' + c.count.toLocaleString() + ' 个技能 · ' + fmtStars(c.totalStars) + ' 星</div>' +
+      '<div class="category-count">' + L(c.count.toLocaleString() + ' 个技能 · ' + fmtStars(c.totalStars) + ' 星', c.count.toLocaleString() + ' skills · ' + fmtStars(c.totalStars) + ' stars') + '</div>' +
       '<div class="category-top">' + (c.top || []).slice(0, 4).map(function(n) { return '<div class="category-top-item">· ' + esc(n) + '</div>'; }).join('') + '</div>' +
     '</a>';
   }).join('');
