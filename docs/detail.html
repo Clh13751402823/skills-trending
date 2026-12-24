@@ -544,19 +544,33 @@ function fetchReadme(skill) {
     });
 }
 
-// 把 README 里相对仓库根目录的图片地址改写为可公开访问的 raw 地址
+// 把 README 里相对仓库根目录的图片/链接改写为可公开访问的 GitHub 地址
 function fixReadmeImages(root, fullName) {
-  var base = 'https://raw.githubusercontent.com/' + fullName + '/HEAD/';
+  var rawBase = 'https://raw.githubusercontent.com/' + fullName + '/HEAD/';
+  var blobBase = 'https://github.com/' + fullName + '/blob/HEAD/';
+  function isRelative(u) {
+    return u && !/^(https?:)?\/\//i.test(u) && !/^(data:|mailto:|javascript:|#)/i.test(u);
+  }
   root.querySelectorAll('img').forEach(function(img) {
-    var raw = img.getAttribute('src') || '';
-    if (!raw || /^(https?:)?\/\//i.test(raw) || /^data:/i.test(raw)) return;
-    img.setAttribute('src', base + raw.replace(/^\.?\//, ''));
+    var raw = (img.getAttribute('src') || '').trim();
+    if (!isRelative(raw)) return;
+    img.setAttribute('src', rawBase + raw.replace(/^\.?\//, ''));
     img.setAttribute('loading', 'lazy');
   });
   root.querySelectorAll('source[srcset]').forEach(function(src) {
-    var raw = src.getAttribute('srcset') || '';
-    if (!raw || /^(https?:)?\/\//i.test(raw) || /^data:/i.test(raw)) return;
-    src.setAttribute('srcset', base + raw.replace(/^\.?\//, ''));
+    var raw = (src.getAttribute('srcset') || '').trim();
+    if (!isRelative(raw)) return;
+    src.setAttribute('srcset', rawBase + raw.replace(/^\.?\//, ''));
+  });
+  root.querySelectorAll('a[href]').forEach(function(a) {
+    var href = (a.getAttribute('href') || '').trim();
+    if (!isRelative(href)) return;
+    var parts = href.split('#');
+    var path = parts[0].replace(/^\.?\//, '');
+    var hash = parts.length > 1 ? '#' + parts.slice(1).join('#') : '';
+    a.setAttribute('href', blobBase + path + hash);
+    a.setAttribute('target', '_blank');
+    a.setAttribute('rel', 'noopener noreferrer');
   });
 }
 

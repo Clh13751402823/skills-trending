@@ -394,7 +394,13 @@ function applyFilters() {
   var q = (document.getElementById('searchInput').value || '').toLowerCase().trim();
   var cat = document.getElementById('catFilter').value;
   var lang = document.getElementById('langFilter').value;
-  var list = currentRankings[currentTab] || [];
+  // 搜索/筛选时基于全量 allSkills，否则只展示当前榜单 Top50
+  var hasFilter = !!(q || cat || lang);
+  var list = hasFilter ? (DATA.allSkills || []) : (currentRankings[currentTab] || []);
+  if (hasFilter) {
+    var sortKey = { composite: 'compositeScore', stars: 'stars', downloads: 'forks', rising: 'starsPerDay' }[currentTab] || 'stars';
+    list = list.slice().sort(function(a, b) { return (b[sortKey] || 0) - (a[sortKey] || 0); });
+  }
   filtered = list.filter(function(s) {
     if (cat && s.category !== cat) return false;
     if (lang && s.language !== lang) return false;

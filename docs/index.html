@@ -88,13 +88,20 @@ body {
   max-width: 640px; margin: 0 auto 32px; position: relative;
 }
 .hero-search input {
-  width: 100%; padding: 14px 20px 14px 48px; font-size: 15px;
+  width: 100%; padding: 14px 110px 14px 48px; font-size: 15px;
   background: var(--bg-surface); border: 1px solid var(--border);
   border-radius: 10px; color: var(--text-primary); font-family: var(--font-sans);
-  transition: all 0.2s;
+  transition: all 0.2s; box-sizing: border-box;
 }
 .hero-search input:focus { outline: none; border-color: var(--accent-blue); box-shadow: 0 0 0 3px rgba(88,166,255,0.1); }
 .hero-search svg { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 20px; height: 20px; color: var(--text-muted); }
+.hero-search-btn {
+  position: absolute; right: 8px; top: 50%; transform: translateY(-50%);
+  padding: 9px 18px; border: none; border-radius: 7px; cursor: pointer;
+  background: var(--accent-blue); color: #fff; font-size: 14px; font-weight: 600;
+  font-family: var(--font-sans);
+}
+.hero-search-btn:hover { filter: brightness(1.1); }
 
 /* Stats */
 .stats {
@@ -323,6 +330,7 @@ footer { border-top: 1px solid var(--border); padding: 24px; text-align: center;
     <div class="hero-search">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
       <input type="text" id="heroSearch" data-i18n-placeholder="searchPlaceholder" placeholder="搜索技能名称、描述、主题...">
+      <button type="button" class="hero-search-btn" id="heroSearchBtn" data-i18n="searchBtn">搜索</button>
     </div>
     <div class="stats" id="statsGrid">
       <div class="stat-card"><div class="stat-value gold" id="statSkills">—</div><div class="stat-label" data-i18n="statSkills">Skills</div></div>
@@ -404,7 +412,7 @@ var I18N = {
     liveBadge: '实时同步 · 每 2 小时更新',
     heroTitle: '发现 GitHub 上最热门的 Agent Skills',
     heroSub: '追踪 Stars、下载量、增长率等核心指标的热门 Skills 仓库，覆盖 Claude、MCP、AI Agent 全生态',
-    searchPlaceholder: '搜索技能名称、描述、主题...',
+    searchPlaceholder: '搜索技能名称、描述、主题...', searchBtn: '搜索',
     statSkills: 'Skills', statStars: '总 Stars', statForks: '总 Forks', statCats: '分类',
     trendsTitle: '趋势榜单', trendsSub: '按综合分、Stars、下载量、上升速度四个维度排名',
     tabStars: 'Stars 榜', tabDownloads: '下载榜', tabRising: '上升榜', tabComposite: '综合分榜',
@@ -425,7 +433,7 @@ var I18N = {
     liveBadge: 'Live · Updated every 2 hours',
     heroTitle: 'Discover the Hottest Agent Skills on GitHub',
     heroSub: 'Track trending Skills repositories by Stars, downloads, and growth rate. Covering Claude, MCP, and the AI Agent ecosystem.',
-    searchPlaceholder: 'Search skills, descriptions, topics...',
+    searchPlaceholder: 'Search skills, descriptions, topics...', searchBtn: 'Search',
     statSkills: 'Skills', statStars: 'Total Stars', statForks: 'Total Forks', statCats: 'Categories',
     trendsTitle: 'Trending Rankings', trendsSub: 'Ranked by composite score, stars, downloads, and rising velocity',
     tabStars: 'Most Starred', tabDownloads: 'Most Downloaded', tabRising: 'Rising Fast', tabComposite: 'Comprehensive',
@@ -509,14 +517,6 @@ var CAT_ZH = {
 function catZh(name) {
   if (currentLang !== 'zh') return name;
   return CAT_ZH[name] || name;
-}
-function debounce(fn, ms) {
-  var timer;
-  return function() {
-    var args = arguments, ctx = this;
-    clearTimeout(timer);
-    timer = setTimeout(function() { fn.apply(ctx, args); }, ms);
-  };
 }
 
 function createSparkline(perDay, color) {
@@ -792,19 +792,16 @@ function init() {
     });
   });
 
-  // Hero search -> ranking
+  // Hero search -> ranking（仅在回车或点按钮时跳转，避免输入中途被打断）
   var searchInput = document.getElementById('heroSearch');
-  var handleSearch = debounce(function() {
+  function goSearch() {
     var q = searchInput.value.trim();
     if (q) window.location.href = 'ranking.html?q=' + encodeURIComponent(q);
-  }, 600);
+  }
   searchInput.addEventListener('keydown', function(e) {
-    if (e.key === 'Enter') {
-      var q = searchInput.value.trim();
-      if (q) window.location.href = 'ranking.html?q=' + encodeURIComponent(q);
-    }
+    if (e.key === 'Enter') goSearch();
   });
-  searchInput.addEventListener('input', handleSearch);
+  document.getElementById('heroSearchBtn').addEventListener('click', goSearch);
 
   // Resize
   window.addEventListener('resize', function() {
